@@ -315,11 +315,11 @@
     },
     {
       "paper_id": "P05",
-      "title": "Physical Second Scaling Law",
+      "title": "The Second Scaling Law in Physical Worlds: Why Architecture Determines Robot Learning Ability",
       "doi": "10.5281/zenodo.20028053",
       "doi_url": "https://doi.org/10.5281/zenodo.20028053",
       "current_public_status": "PUBLIC_ZENODO_RECORD",
-      "evidence_level": "corl_public_asset",
+      "evidence_level": "public_preprint",
       "public_evidence_links": {
         "main_site_paper_card": "https://mianzhang.org/papers/public_index/P05.md",
         "github_paper_card": "https://github.com/mmjbds/mianzhang.org/blob/main/papers/public_index/P05.md",
@@ -355,15 +355,18 @@
         "zenodo_api_record": "https://zenodo.org/api/records/20028053",
         "public_evidence_condition": "public Zenodo metadata description or related_identifiers includes mianzhang.org, github.com/mmjbds, and huggingface.co or static.hf.space routes"
       },
-      "boundary": "Do not add restricted material, credentials, customer data, private logs, real account records, or non-public execution traces to Zenodo metadata."
+      "boundary": "Do not add restricted material, credentials, customer data, private logs, real account records, or non-public execution traces to Zenodo metadata.",
+      "resource_type": "Preprint",
+      "version": "v2",
+      "publication_date": "2026-05-05"
     },
     {
       "paper_id": "P06",
-      "title": "WisdomBench-Embodied RLBench",
+      "title": "WisdomBench-Embodied: A Longitudinal Benchmark for Measuring Learning Ability in Physical Agents",
       "doi": "10.5281/zenodo.20028470",
       "doi_url": "https://doi.org/10.5281/zenodo.20028470",
       "current_public_status": "PUBLIC_ZENODO_RECORD",
-      "evidence_level": "corl_public_asset",
+      "evidence_level": "public_preprint",
       "public_evidence_links": {
         "main_site_paper_card": "https://mianzhang.org/papers/public_index/P06.md",
         "github_paper_card": "https://github.com/mmjbds/mianzhang.org/blob/main/papers/public_index/P06.md",
@@ -399,15 +402,18 @@
         "zenodo_api_record": "https://zenodo.org/api/records/20028470",
         "public_evidence_condition": "public Zenodo metadata description or related_identifiers includes mianzhang.org, github.com/mmjbds, and huggingface.co or static.hf.space routes"
       },
-      "boundary": "Do not add restricted material, credentials, customer data, private logs, real account records, or non-public execution traces to Zenodo metadata."
+      "boundary": "Do not add restricted material, credentials, customer data, private logs, real account records, or non-public execution traces to Zenodo metadata.",
+      "resource_type": "Preprint",
+      "version": null,
+      "publication_date": "2026-05-05"
     },
     {
       "paper_id": "P07",
-      "title": "WisdomBench-Embodied LIBERO / VLA",
+      "title": "WisdomBench-Embodied in Practice: Measuring Learning Ability in Vision-Language-Action Agents on LIBERO",
       "doi": "10.5281/zenodo.20028518",
       "doi_url": "https://doi.org/10.5281/zenodo.20028518",
       "current_public_status": "PUBLIC_ZENODO_RECORD",
-      "evidence_level": "corl_priority_asset",
+      "evidence_level": "public_preprint",
       "public_evidence_links": {
         "main_site_paper_card": "https://mianzhang.org/papers/public_index/P07.md",
         "github_paper_card": "https://github.com/mmjbds/mianzhang.org/blob/main/papers/public_index/P07.md",
@@ -443,7 +449,10 @@
         "zenodo_api_record": "https://zenodo.org/api/records/20028518",
         "public_evidence_condition": "public Zenodo metadata description or related_identifiers includes mianzhang.org, github.com/mmjbds, and huggingface.co or static.hf.space routes"
       },
-      "boundary": "Do not add restricted material, credentials, customer data, private logs, real account records, or non-public execution traces to Zenodo metadata."
+      "boundary": "Do not add restricted material, credentials, customer data, private logs, real account records, or non-public execution traces to Zenodo metadata.",
+      "resource_type": "Preprint",
+      "version": null,
+      "publication_date": "2026-05-05"
     },
     {
       "paper_id": "P08",
@@ -667,11 +676,11 @@
     },
     {
       "paper_id": "P13",
-      "title": "Reflexive Counter-Autonomy",
+      "title": "Reflexive Counter-Autonomy: From Guidance to Recursive Safety in Embodied Multi-Agent Systems",
       "doi": "10.5281/zenodo.20096812",
       "doi_url": "https://doi.org/10.5281/zenodo.20096812",
       "current_public_status": "PUBLIC_ZENODO_RECORD",
-      "evidence_level": "public_preprint_with_corl_boundary",
+      "evidence_level": "public_preprint",
       "public_evidence_links": {
         "main_site_paper_card": "https://mianzhang.org/papers/public_index/P13.md",
         "github_paper_card": "https://github.com/mmjbds/mianzhang.org/blob/main/papers/public_index/P13.md",
@@ -707,7 +716,10 @@
         "zenodo_api_record": "https://zenodo.org/api/records/20096812",
         "public_evidence_condition": "public Zenodo metadata description or related_identifiers includes mianzhang.org, github.com/mmjbds, and huggingface.co or static.hf.space routes"
       },
-      "boundary": "Do not add restricted material, credentials, customer data, private logs, real account records, or non-public execution traces to Zenodo metadata."
+      "boundary": "Do not add restricted material, credentials, customer data, private logs, real account records, or non-public execution traces to Zenodo metadata.",
+      "resource_type": "Preprint",
+      "version": null,
+      "publication_date": "2026-05-07"
     },
     {
       "paper_id": "P14",

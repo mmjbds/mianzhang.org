@@ -1,0 +1,10 @@
+
+main .preprints{margin:44px 0 60px;padding:clamp(18px,4vw,54px);background:#f3ecdf;color:#34271d}
+main .preprints :is(h2,h3,p,a){color:inherit}
+main .preprints article{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;border-top:1px solid #bead93;padding:22px 0;align-items:start}
+main .preprints article h3,main .preprints article p{margin:0}
+main .preprints article h3 span{display:block;margin-bottom:8px}
+main .preprints article h3 a{font:normal clamp(19px,1.6vw,25px)/1.38 Georgia,serif;text-decoration:none;overflow-wrap:anywhere}
+main .preprints article a:hover{text-decoration:underline}
+main .preprints article p{font:15px/1.65 Georgia,var(--hei);color:#705030}
+@media(max-width:900px){main .preprints article{display:block}main .preprints article p{margin-top:14px}}

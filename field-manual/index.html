@@ -1,200 +1,181 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Field Manual | Ouroboros Project</title>
-  <meta name="description" content="A field manual for reading, reproducing, challenging, and piloting the Ouroboros Project public evidence field.">
-  <meta property="og:title" content="Field Manual | Ouroboros Project">
-  <meta property="og:description" content="How to inspect the evidence, submit bounded counterexamples, and understand the public/private boundary.">
-  <meta property="og:image" content="https://mmjbds-mianzhang-org.static.hf.space/assets/evidence-shape-hero-20260527.png">
-  <meta property="og:image:alt" content="Field Manual | Ouroboros Project visual card.">
-  <meta property="og:url" content="https://mianzhang.org/field-manual/">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://mmjbds-mianzhang-org.static.hf.space/assets/evidence-shape-hero-20260527.png">
-  <meta name="twitter:image:alt" content="Field Manual | Ouroboros Project visual card.">
-  <meta name="twitter:title" content="Field Manual | Ouroboros Project">
-  <link rel="icon" href="../favicon.png" type="image/png">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="canonical" href="https://mianzhang.org/field-manual/">
-  <meta name="robots" content="index,follow">
-  <script type="application/ld+json">{"@context": "https://schema.org","@graph": [{"@type": "WebPage","@id": "https://mianzhang.org/field-manual/#webpage","url": "https://mianzhang.org/field-manual/","name": "Field Manual","description": "A field manual for reading, reproducing, challenging, and piloting the Ouroboros Project public evidence field.","inLanguage": "en","isPartOf": {"@id": "https://mianzhang.org/#website"},"about": ["field manual","evidence-gated AI","review protocol"],"primaryImageOfPage": {"@type": "ImageObject","url": "https://mmjbds-mianzhang-org.static.hf.space/assets/evidence-shape-hero-20260527.png"}},{"@type": "BreadcrumbList","@id": "https://mianzhang.org/field-manual/#breadcrumb","itemListElement": [{"@type": "ListItem","position": 1,"name": "Home","item": "https://mianzhang.org/"},{"@type": "ListItem","position": 2,"name": "Field Manual","item": "https://mianzhang.org/field-manual/"}]}]}</script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Field Manual | Ouroboros Project</title>
+<meta content="A field manual for reading, reproducing, challenging, and piloting the Ouroboros Project public evidence field." name="description"/>
+<meta content="Field Manual | Ouroboros Project" property="og:title"/>
+<meta content="How to inspect the evidence, submit bounded counterexamples, and understand the public/private boundary." property="og:description"/>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" property="og:image"/>
+<meta content="Mian Zhang · Research archive" property="og:image:alt"/>
+<meta content="https://mianzhang.org/field-manual/" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" name="twitter:image"/>
+<meta content="Mian Zhang · Research archive" name="twitter:image:alt"/>
+<meta content="Field Manual | Ouroboros Project" name="twitter:title"/>
+<link href="../favicon.png" rel="icon" type="image/png"/>
+<link href="../styles.css" rel="stylesheet"/>
+<link href="https://mianzhang.org/field-manual/" rel="canonical"/>
+<meta content="index,follow" name="robots"/>
+<script type="application/ld+json">{"@context": "https://schema.org","@graph": [{"@type": "WebPage","@id": "https://mianzhang.org/field-manual/#webpage","url": "https://mianzhang.org/field-manual/","name": "Field Manual","description": "A field manual for reading, reproducing, challenging, and piloting the Ouroboros Project public evidence field.","inLanguage": "en","isPartOf": {"@id": "https://mianzhang.org/#website"},"about": ["field manual","evidence-gated AI","review protocol"],"primaryImageOfPage": {"@type": "ImageObject","url": "https://mmjbds-mianzhang-org.static.hf.space/assets/evidence-shape-hero-20260527.png"}},{"@type": "BreadcrumbList","@id": "https://mianzhang.org/field-manual/#breadcrumb","itemListElement": [{"@type": "ListItem","position": 1,"name": "Home","item": "https://mianzhang.org/"},{"@type": "ListItem","position": 2,"name": "Field Manual","item": "https://mianzhang.org/field-manual/"}]}]}</script>
+<meta content="A field manual for reading, reproducing, challenging, and piloting the Ouroboros Project public evidence field." name="twitter:description"/>
+<meta content="website" property="og:type"/>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
 <body>
-  <div class="site-texture" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="https://mianzhang.org/">
-      <span class="brand-mark"></span>
-      <span>Mian Zhang</span>
-    </a>
-    <nav aria-label="Primary navigation">
-      <a href="https://mianzhang.org/">Home</a>
-      <a href="https://mianzhang.org/start-here/">Start Here</a>
-      <a href="https://mianzhang.org/field-manual/">Field Manual</a>
-      <a href="https://mianzhang.org/evidence/">Evidence Map</a>
-      <a href="https://mianzhang.org/counterexamples/">Challenge</a>
-      <a href="https://mianzhang.org/systems/">Systems</a>
-      <a href="https://mianzhang.org/press/">Press</a>
-      <a href="https://mianzhang.org/open-source/">Open Source</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero article-hero">
-      <div class="hero-copy">
-        <p class="kicker">Field Manual</p>
-        <h1>How to read, test, and challenge this work.</h1>
-        <p class="lead">
+<div aria-hidden="true" class="site-texture"></div>
+<header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
+<main id="main-content">
+<section class="hero article-hero">
+<div class="hero-copy">
+<p class="kicker">Field Manual</p>
+<h1>How to read, test, and challenge this work.</h1>
+<p class="lead">
           This site is a public evidence field. It gives claims, artifacts, boundaries, and counterexample routes first.
           The private execution systems, customer data, and commercial orchestration remain protected.
         </p>
-        <div class="hero-actions">
-          <a class="button primary" href="https://mianzhang.org/evidence/">Inspect Evidence</a>
-          <a class="button" href="https://mianzhang.org/counterexamples/">Submit a Counterexample</a>
-          <a class="button" href="https://mianzhang.org/systems/">View Systems</a>
-        </div>
-      </div>
-      <figure class="hero-visual">
-        <img src="../assets/evidence-shape-hero-20260527.png" alt="Evidence has a shape visual showing structured proof paths.">
-      </figure>
-    </section>
-
-    <section class="section portfolio">
-      <div class="section-head">
-        <p class="kicker">Reader Routes</p>
-        <h2>Choose the weakest useful entry point.</h2>
-        <p>Do not begin by agreeing with the thesis. Begin with the part you can inspect, reproduce, or break.</p>
-      </div>
-      <div class="paper-table" role="table" aria-label="Reader routes">
-        <div class="paper-row head" role="row">
-          <span>Role</span>
-          <span>First move</span>
-          <span>Useful output</span>
-          <span>Do not start with</span>
-        </div>
-        <div class="paper-row" role="row">
-          <span>Researcher</span>
-          <span>Open one evidence card and inspect the claim boundary.</span>
-          <span>A sharper theorem, failure condition, or baseline.</span>
-          <span>Grand narrative.</span>
-        </div>
-        <div class="paper-row" role="row">
-          <span>Engineer</span>
-          <span>Run a minimal artifact or inspect a schema.</span>
-          <span>A reproduction issue, patch, or runnable demo note.</span>
-          <span>Private execution systems.</span>
-        </div>
-        <div class="paper-row" role="row">
-          <span>Decision maker</span>
-          <span>Read the public/private boundary and the Systems page.</span>
-          <span>A bounded pilot question.</span>
-          <span>Claims of full automation.</span>
-        </div>
-        <div class="paper-row" role="row">
-          <span>Critic</span>
-          <span>Submit a bounded counterexample.</span>
-          <span>A repairable challenge on formula, data, baseline, reproduction, or boundary.</span>
-          <span>Personal judgment.</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section cards compact-cards">
-      <article>
-        <span class="card-index">01</span>
-        <h3>Read the claim</h3>
-        <p>Every public claim should state what it asserts, what variable it measures, and what would count as a failure.</p>
-      </article>
-      <article>
-        <span class="card-index">02</span>
-        <h3>Inspect the evidence</h3>
-        <p>Look for DOI records, datasets, code, manifests, negative results, and provenance before judging the idea.</p>
-      </article>
-      <article>
-        <span class="card-index">03</span>
-        <h3>Check the boundary</h3>
-        <p>A mature claim states what it does not prove. Boundary errors are treated as repair work, not marketing.</p>
-      </article>
-      <article>
-        <span class="card-index">04</span>
-        <h3>Challenge precisely</h3>
-        <p>Useful challenges target formula counterexamples, data leakage, stronger baselines, reproduction gaps, or over-broad claims.</p>
-      </article>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Public / Private</p>
-        <h2>The public layer is generous. The execution layer is protected.</h2>
-      </div>
-      <div class="body-text">
-        <p>
+<div class="hero-actions">
+<a class="button primary" href="/evidence/">Inspect Evidence</a>
+<a class="button" href="/counterexamples/">Submit a Counterexample</a>
+<a class="button" href="/systems/">View Systems</a>
+</div>
+</div>
+<figure class="hero-visual">
+<a href="../assets/evidence-shape-hero-20260527.png"><img alt="Evidence has a shape visual showing structured proof paths." height="1024" loading="lazy" src="../assets/evidence-shape-hero-20260527.png" width="1024"/></a>
+</figure>
+</section>
+<section class="section portfolio">
+<div class="section-head">
+<p class="kicker">Reader Routes</p>
+<h2>Choose the weakest useful entry point.</h2>
+<p>Do not begin by agreeing with the thesis. Begin with the part you can inspect, reproduce, or break.</p>
+</div>
+<div aria-label="Reader routes" class="paper-table" role="table">
+<div class="paper-row head" role="row">
+<span>Role</span>
+<span>First move</span>
+<span>Useful output</span>
+<span>Do not start with</span>
+</div>
+<div class="paper-row" role="row">
+<span data-label="Role">Researcher</span>
+<span data-label="First move">Open one evidence card and inspect the claim boundary.</span>
+<span data-label="Useful output">A sharper theorem, failure condition, or baseline.</span>
+<span data-label="Do not start with">Grand narrative.</span>
+</div>
+<div class="paper-row" role="row">
+<span data-label="Role">Engineer</span>
+<span data-label="First move">Run a minimal artifact or inspect a schema.</span>
+<span data-label="Useful output">A reproduction issue, patch, or runnable demo note.</span>
+<span data-label="Do not start with">Private execution systems.</span>
+</div>
+<div class="paper-row" role="row">
+<span data-label="Role">Decision maker</span>
+<span data-label="First move">Read the public/private boundary and the Systems page.</span>
+<span data-label="Useful output">A bounded pilot question.</span>
+<span data-label="Do not start with">Claims of full automation.</span>
+</div>
+<div class="paper-row" role="row">
+<span data-label="Role">Critic</span>
+<span data-label="First move">Submit a bounded counterexample.</span>
+<span data-label="Useful output">A repairable challenge on formula, data, baseline, reproduction, or boundary.</span>
+<span data-label="Do not start with">Personal judgment.</span>
+</div>
+</div>
+</section>
+<section class="section cards compact-cards">
+<article>
+<span class="card-index">01</span>
+<h3>Read the claim</h3>
+<p>Every public claim should state what it asserts, what variable it measures, and what would count as a failure.</p>
+</article>
+<article>
+<span class="card-index">02</span>
+<h3>Inspect the evidence</h3>
+<p>Look for DOI records, datasets, code, manifests, negative results, and provenance before judging the idea.</p>
+</article>
+<article>
+<span class="card-index">03</span>
+<h3>Check the boundary</h3>
+<p>A mature claim states what it does not prove. Boundary errors are treated as repair work, not marketing.</p>
+</article>
+<article>
+<span class="card-index">04</span>
+<h3>Challenge precisely</h3>
+<p>Useful challenges target formula counterexamples, data leakage, stronger baselines, reproduction gaps, or over-broad claims.</p>
+</article>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Public / Private</p>
+<h2>The public layer is generous. The execution layer is protected.</h2>
+</div>
+<div class="body-text">
+<p>
           Public materials include protocols, evidence maps, minimal schemas, preprints, public datasets, synthetic or fully redacted public-safe sample traces,
           negative results, and counterexample routes. Private materials include financial execution details, customer
           data, live logs, private agent orchestration, and commercial scheduling.
         </p>
-        <pre>public: claim + schema + toy artifact + DOI + challenge route
+<pre>public: claim + schema + toy artifact + DOI + challenge route
 private: customer data + live execution + orchestration + protected logs</pre>
-        <p>
+<p>
           If a claim cannot be supported without exposing private material, the public claim should be narrowed rather
           than the protected system disclosed.
         </p>
-      </div>
-    </section>
-
-    <section class="section portfolio">
-      <div class="section-head">
-        <p class="kicker">Minimum Trust Loop</p>
-        <h2>What a serious demo should prove.</h2>
-      </div>
-      <div class="paper-table" role="table" aria-label="Minimum trust loop">
-        <div class="paper-row head" role="row">
-          <span>Step</span>
-          <span>System behavior</span>
-          <span>User sees</span>
-          <span>Metric</span>
-        </div>
-        <div class="paper-row" role="row">
-          <span>Goal</span>
-          <span>Receives a bounded task.</span>
-          <span>The system asks for constraints, not blind authority.</span>
-          <span>scope clarity</span>
-        </div>
-        <div class="paper-row" role="row">
-          <span>Evidence</span>
-          <span>Builds an action envelope.</span>
-          <span>Thesis, falsifier, missing proofs, and receipts.</span>
-          <span>envelope completeness</span>
-        </div>
-        <div class="paper-row" role="row">
-          <span>Restraint</span>
-          <span>Refuses action when proof is incomplete.</span>
-          <span>A no-go reason and repair queue.</span>
-          <span>no-go clarity</span>
-        </div>
-        <div class="paper-row" role="row">
-          <span>Delivery</span>
-          <span>Produces a report or next-step work order.</span>
-          <span>A usable artifact, not a vague answer.</span>
-          <span>first useful artifact time</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section manifesto">
-      <p class="kicker">Operating Rule</p>
-      <blockquote>
+</div>
+</section>
+<section class="section portfolio">
+<div class="section-head">
+<p class="kicker">Minimum Trust Loop</p>
+<h2>What a serious demo should prove.</h2>
+</div>
+<div aria-label="Minimum trust loop" class="paper-table" role="table">
+<div class="paper-row head" role="row">
+<span>Step</span>
+<span>System behavior</span>
+<span>User sees</span>
+<span>Metric</span>
+</div>
+<div class="paper-row" role="row">
+<span data-label="Step">Goal</span>
+<span data-label="System behavior">Receives a bounded task.</span>
+<span data-label="User sees">The system asks for constraints, not blind authority.</span>
+<span data-label="Metric">scope clarity</span>
+</div>
+<div class="paper-row" role="row">
+<span data-label="Step">Evidence</span>
+<span data-label="System behavior">Builds an action envelope.</span>
+<span data-label="User sees">Thesis, falsifier, missing proofs, and receipts.</span>
+<span data-label="Metric">envelope completeness</span>
+</div>
+<div class="paper-row" role="row">
+<span data-label="Step">Restraint</span>
+<span data-label="System behavior">Refuses action when proof is incomplete.</span>
+<span data-label="User sees">A no-go reason and repair queue.</span>
+<span data-label="Metric">no-go clarity</span>
+</div>
+<div class="paper-row" role="row">
+<span data-label="Step">Delivery</span>
+<span data-label="System behavior">Produces a report or next-step work order.</span>
+<span data-label="User sees">A usable artifact, not a vague answer.</span>
+<span data-label="Metric">first useful artifact time</span>
+</div>
+</div>
+</section>
+<section class="section manifesto">
+<p class="kicker">Operating Rule</p>
+<blockquote>
         Strong claims are welcome here only when their boundaries, artifacts, and challenge routes are visible.
       </blockquote>
-      <p class="manifesto-note">
+<p class="manifesto-note">
         This is the posture for research, product, and community: verifiable first, private where necessary, repairable when wrong.
       </p>
-    </section>
-  </main>
-
-  <footer>
-    <span>(C) 2026 Mian Zhang. Public evidence does not include private execution systems.</span>
-  </footer>
+</section>
+<details class="related-nav"><summary>More from this archive</summary><a href="/start-here/">Start Here</a><a href="/field-manual/">Field Manual</a><a href="/evidence/">Evidence Map</a><a href="/counterexamples/">Challenge</a><a href="/systems/">Systems</a><a href="/press/">Press</a><a href="/open-source/">Open Source</a></details></main>
+<footer>
+<span>(C) 2026 Mian Zhang. Public evidence does not include private execution systems.</span>
+<a class="r4ref" href="/demos/">Demos</a><a class="r4ref" href="/questions/">Example</a></footer>
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2034c57ea32d4ea6b8d882fb2eb2b9c9"}'></script>
 <!-- End Cloudflare Web Analytics -->

@@ -23,7 +23,7 @@ Discussion may be direct and critical, but it must remain specific to an idea, c
 
 ## Conflicts and Private Escalation
 
-State relevant conflicts of interest when proposing evaluations, commercial relationships, or publication decisions. Security, privacy, conduct, and confidential partnership matters use the private routes in [.github/SECURITY.md](.github/SECURITY.md) and [.github/SUPPORT.md](.github/SUPPORT.md).
+State relevant conflicts of interest when proposing evaluations, commercial relationships, or publication decisions. Security, privacy, conduct, and confidential partnership matters use the private routes in [.github/SECURITY.md](https://github.com/mmjbds/mianzhang.org/blob/3e21e10af32cab3ca6ba6a9b3c03d07cc22f04de/.github/SECURITY.md) and [.github/SUPPORT.md](https://github.com/mmjbds/mianzhang.org/blob/3e21e10af32cab3ca6ba6a9b3c03d07cc22f04de/.github/SUPPORT.md).
 
 ## Service Targets
 

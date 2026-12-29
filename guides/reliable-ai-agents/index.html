@@ -1,184 +1,166 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>How to Make AI Agents Reliable Before They Act | Mian Zhang</title>
-  <meta name="description" content="A practical guide to reliable AI agents, deterministic fallbacks, refusal boundaries, evidence gates, and proof before autonomous action.">
-  <meta property="og:title" content="How to Make AI Agents Reliable Before They Act | Ouroboros Project">
-  <meta property="og:description" content="A practical guide to reliable AI agents, deterministic fallbacks, refusal boundaries, evidence gates, and proof before autonomous action.">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://mianzhang.org/guides/reliable-ai-agents/">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" href="/favicon.png" type="image/png">
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="canonical" href="https://mianzhang.org/guides/reliable-ai-agents/">
-  <meta name="robots" content="index,follow">
-  <script type="application/ld+json">{"@context": "https://schema.org","@graph": [{"@type": "WebPage","@id": "https://mianzhang.org/guides/reliable-ai-agents/#webpage","url": "https://mianzhang.org/guides/reliable-ai-agents/","name": "How to Make AI Agents Reliable Before They Act","description": "A practical guide to reliable AI agents, deterministic fallbacks, refusal boundaries, evidence gates, and proof before autonomous action.","inLanguage": "en","isPartOf": {"@id": "https://mianzhang.org/#website"},"about": ["reliable AI agents","agentic AI","multi-agent systems","AI agent safety","AI guardrails","deterministic fallback","AI refusal boundary","proof before action"],"mainEntity": {"@id": "https://mianzhang.org/guides/reliable-ai-agents/#faq"}},{"@type": "BreadcrumbList","@id": "https://mianzhang.org/guides/reliable-ai-agents/#breadcrumb","itemListElement": [{"@type": "ListItem","position": 1,"name": "Home","item": "https://mianzhang.org/"},{"@type": "ListItem","position": 2,"name": "Guides","item": "https://mianzhang.org/guides/"},{"@type": "ListItem","position": 3,"name": "How to Make AI Agents Reliable Before They Act","item": "https://mianzhang.org/guides/reliable-ai-agents/"}]},{"@type": "FAQPage","@id": "https://mianzhang.org/guides/reliable-ai-agents/#faq","mainEntity": [{"@type": "Question","name": "What is the shortest reliability test?","acceptedAnswer": {"@type": "Answer","text": "Ask what the agent does when evidence is missing. If it keeps guessing, the reliability claim is weak."}},{"@type": "Question","name": "Is this the same as ordinary guardrails?","acceptedAnswer": {"@type": "Answer","text": "No. The key distinction is that action permission must carry proof, authority, scope, and a refusal route."}},{"@type": "Question","name": "Where should a reader challenge the claim?","acceptedAnswer": {"@type": "Answer","text": "Use the public counterexample route and name the missing proof, missing authority, or boundary mismatch."}}]}]}</script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>How to Make AI Agents Reliable Before They Act | Mian Zhang</title>
+<meta content="A practical guide to reliable AI agents, deterministic fallbacks, refusal boundaries, evidence gates, and proof before autonomous action." name="description"/>
+<meta content="How to Make AI Agents Reliable Before They Act | Ouroboros Project" property="og:title"/>
+<meta content="A practical guide to reliable AI agents, deterministic fallbacks, refusal boundaries, evidence gates, and proof before autonomous action." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://mianzhang.org/guides/reliable-ai-agents/" property="og:url"/>
+<meta content="summary" name="twitter:card"/>
+<link href="/favicon.png" rel="icon" type="image/png"/>
+<link href="/styles.css" rel="stylesheet"/>
+<link href="https://mianzhang.org/guides/reliable-ai-agents/" rel="canonical"/>
+<meta content="index,follow" name="robots"/>
+<script type="application/ld+json">{"@context": "https://schema.org","@graph": [{"@type": "WebPage","@id": "https://mianzhang.org/guides/reliable-ai-agents/#webpage","url": "https://mianzhang.org/guides/reliable-ai-agents/","name": "How to Make AI Agents Reliable Before They Act","description": "A practical guide to reliable AI agents, deterministic fallbacks, refusal boundaries, evidence gates, and proof before autonomous action.","inLanguage": "en","isPartOf": {"@id": "https://mianzhang.org/#website"},"about": ["reliable AI agents","agentic AI","multi-agent systems","AI agent safety","AI guardrails","deterministic fallback","AI refusal boundary","proof before action"],"mainEntity": {"@id": "https://mianzhang.org/guides/reliable-ai-agents/#faq"}},{"@type": "BreadcrumbList","@id": "https://mianzhang.org/guides/reliable-ai-agents/#breadcrumb","itemListElement": [{"@type": "ListItem","position": 1,"name": "Home","item": "https://mianzhang.org/"},{"@type": "ListItem","position": 2,"name": "Guides","item": "https://mianzhang.org/guides/"},{"@type": "ListItem","position": 3,"name": "How to Make AI Agents Reliable Before They Act","item": "https://mianzhang.org/guides/reliable-ai-agents/"}]},{"@type": "FAQPage","@id": "https://mianzhang.org/guides/reliable-ai-agents/#faq","mainEntity": [{"@type": "Question","name": "What is the shortest reliability test?","acceptedAnswer": {"@type": "Answer","text": "Ask what the agent does when evidence is missing. If it keeps guessing, the reliability claim is weak."}},{"@type": "Question","name": "Is this the same as ordinary guardrails?","acceptedAnswer": {"@type": "Answer","text": "No. The key distinction is that action permission must carry proof, authority, scope, and a refusal route."}},{"@type": "Question","name": "Where should a reader challenge the claim?","acceptedAnswer": {"@type": "Answer","text": "Use the public counterexample route and name the missing proof, missing authority, or boundary mismatch."}}]}]}</script>
+<link href="https://mianzhang.org/guides/reliable-ai-agents/" hreflang="en" rel="alternate"/><link href="https://mianzhang.org/zh/reliable-ai-agent-proof-gate/" hreflang="zh-Hans" rel="alternate"/><link href="https://mianzhang.org/guides/reliable-ai-agents/" hreflang="x-default" rel="alternate"/><link href="/assets/folio.css" rel="stylesheet"/><meta content="https://mianzhang.org/assets/archive-share.jpg" property="og:image"/>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" name="twitter:image"/>
+<meta content="How to Make AI Agents Reliable Before They Act | Mian Zhang" name="twitter:title"/>
+<meta content="A practical guide to reliable AI agents, deterministic fallbacks, refusal boundaries, evidence gates, and proof before autonomous action." name="twitter:description"/>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
 <body>
-  <div class="site-texture" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="https://mianzhang.org/" aria-label="Mian Zhang home">
-      <span class="brand-mark"></span>
-      <span>Mian Zhang</span>
-    </a>
-    <nav aria-label="Primary navigation">
-      <a href="https://mianzhang.org/">Home</a>
-      <a href="https://mianzhang.org/guides/">Guides</a>
-      <a href="https://mianzhang.org/papers/">Papers</a>
-      <a href="https://mianzhang.org/evidence/">Evidence</a>
-      <a href="https://mianzhang.org/concepts/">Concepts</a>
-      <a href="https://mianzhang.org/counterexamples/">Counterexamples</a>
-      <a href="https://mianzhang.org/community/">Community</a>
-      <a href="https://mianzhang.org/zh/">Chinese</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="kicker">Guide / AI Agent Reliability</p>
-        <h1>Reliable AI agents need proof, fallback, and a visible stop condition.</h1>
-        <p class="lead">This page translates proof-carrying action into the external question people actually ask: when should an AI agent act, stop, escalate, or refuse?</p>
-        <div class="signature-line" aria-label="Search terms">
-          <span>reliable AI agents</span>
-          <span>agentic AI</span>
-          <span>multi-agent systems</span>
-          <span>AI agent safety</span>
-          <span>AI guardrails</span>
-          <span>deterministic fallback</span>
-        </div>
-        <div class="hero-actions">
-          <a class="button primary" href="https://mianzhang.org/evidence/">Evidence Map</a>
-          <a class="button" href="https://mianzhang.org/papers/">Papers</a>
-          <a class="button" href="https://mianzhang.org/registries/">Registries</a>
-          <a class="button" href="https://mianzhang.org/counterexamples/">Counterexamples</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Search Intent</p>
-        <h2>People are asking how to stop agents from guessing their way into real operations.</h2>
-      </div>
-      <div class="body-text">
-        <ul class="check-list">
-          <li>How do you make AI agents reliable before they execute tools?</li>
-          <li>What should happen when confidence drops below an action threshold?</li>
-          <li>How can a team keep fluent hallucinations from becoming operational liability?</li>
-          <li>What is the difference between a chatbot answer and an authorized action?</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Mechanism</p>
-        <h2>A reliable agent needs an action gate, not only a better answer.</h2>
-      </div>
-      <div class="body-text">
-        <p>A language model can produce a fluent plan while missing authority, evidence, scope, or a safe fallback. The agent layer must therefore separate <code>prediction</code> from <code>permission</code>.</p>
-        <p>In this project, the operational rule is simple: if required proof, authority, or scope is missing, the system should enter a visible no-action state or route the case to review.</p>
-      </div>
-    </section>
-    <section class="section split">
-      <div>
-        <p class="kicker">Fallback</p>
-        <h2>Deterministic fallback is the opposite of improvisation.</h2>
-      </div>
-      <div class="body-text">
-        <p>A deterministic fallback does not mean the system is dumb. It means that when the evidence boundary is crossed, the next state is defined: stop, ask, downgrade, log, or escalate.</p>
-        <p>The public evidence layer records this as a claim boundary, action receipt, refusal reason, or counterexample route.</p>
-      </div>
-    </section>
-
-    <section class="section portfolio">
-      <div class="section-head">
-        <p class="kicker">Evidence Route</p>
-        <h2>Where the claim can be checked.</h2>
-        <p>This page is an entry point. The claim should be evaluated through DOI records, evidence maps, registries, GitHub/HF technical routes, and public counterexamples.</p>
-      </div>
-      <div class="paper-table" role="table" aria-label="How to Make AI Agents Reliable Before They Act evidence routes">
-        <div class="paper-row paper-row-extended head" role="row">
-          <span>Kind</span><span>Anchor</span><span>URL</span><span>Role</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Evidence Map</span><span>Public claim and evidence map</span><span><a href="https://mianzhang.org/evidence/">https://mianzhang.org/evidence/</a></span><span>Start from supported claims and known boundaries.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Paper Index</span><span>DOI and paper status map</span><span><a href="https://mianzhang.org/papers/">https://mianzhang.org/papers/</a></span><span>Use paper-specific DOI records for paper claims.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Registries</span><span>Machine-readable public registries</span><span><a href="https://mianzhang.org/registries/">https://mianzhang.org/registries/</a></span><span>Inspect claim, evidence, action, and counterexample records.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Challenge</span><span>Counterexample submission</span><span><a href="https://mianzhang.org/counterexamples/">https://mianzhang.org/counterexamples/</a></span><span>Submit a counterexample, identify missing evidence, or request a stronger baseline.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Archive</span><span>Zenodo portfolio index</span><span><a href="https://zenodo.org/records/20027295">https://zenodo.org/records/20027295</a></span><span>Long-term archive index; cite specific DOI records when available.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Concept</span><span>No-Proof No-Action Gate</span><span><a href="https://mianzhang.org/concepts/no-proof-no-action-gate.html">https://mianzhang.org/concepts/no-proof-no-action-gate.html</a></span><span>Defines the stop condition for high-risk action.</span><span></span><span></span><span></span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Boundary</p>
-        <h2>What this page does not prove.</h2>
-      </div>
-      <div class="body-text">
-        <ul class="check-list">
-          <li>This page does not claim that every AI agent can be made production-ready by a single checklist.</li>
-          <li>It does not certify customer deployment, live execution, financial execution, medical validity, or private runtime quality.</li>
-          <li>It describes a public evidence and review structure, not a commercial guarantee.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section cards compact-cards">
-      <article>
-        <span class="card-index">FAQ</span>
-        <h3>What is the shortest reliability test?</h3>
-        <p>Ask what the agent does when evidence is missing. If it keeps guessing, the reliability claim is weak.</p>
-      </article>
-      <article>
-        <span class="card-index">FAQ</span>
-        <h3>Is this the same as ordinary guardrails?</h3>
-        <p>No. The key distinction is that action permission must carry proof, authority, scope, and a refusal route.</p>
-      </article>
-      <article>
-        <span class="card-index">FAQ</span>
-        <h3>Where should a reader challenge the claim?</h3>
-        <p>Use the public counterexample route and name the missing proof, missing authority, or boundary mismatch.</p>
-      </article>
-    </section>
-
-    <section class="section cards compact-cards">
-      <article>
-        <span class="card-index">Concept</span>
-        <h3>No-Proof No-Action Gate</h3>
-        <p><a href="https://mianzhang.org/concepts/no-proof-no-action-gate.html">Open route</a></p>
-      </article>
-      <article>
-        <span class="card-index">Guide</span>
-        <h3>AI self-certification and grounding</h3>
-        <p><a href="https://mianzhang.org/guides/ai-self-certification-grounding/">Open route</a></p>
-      </article>
-      <article>
-        <span class="card-index">Counterexample</span>
-        <h3>How to challenge an AI claim</h3>
-        <p><a href="https://mianzhang.org/counterexamples/how-to-challenge-ai-claim/">Open route</a></p>
-      </article>
-    </section>
-  </main>
-
-  <footer>
-    <span>(C) 2026 Mian Zhang. Problem-oriented entry pages connect search intent to public evidence, boundaries, and counterexample routes.</span>
-  </footer>
+<div aria-hidden="true" class="site-texture"></div>
+<header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/reliable-ai-agent-proof-gate/">中文</a></nav></header>
+<main id="main-content">
+<section class="hero">
+<div class="hero-copy">
+<p class="kicker">Guide / AI Agent Reliability</p>
+<h1>Reliable AI agents need proof, fallback, and a visible stop condition.</h1>
+<p class="lead">This page translates proof-carrying action into the external question people actually ask: when should an AI agent act, stop, escalate, or refuse?</p>
+<div aria-label="Search terms" class="signature-line">
+<span>reliable AI agents</span>
+<span>agentic AI</span>
+<span>multi-agent systems</span>
+<span>AI agent safety</span>
+<span>AI guardrails</span>
+<span>deterministic fallback</span>
+</div>
+<div class="hero-actions">
+<a class="button primary" href="/evidence/">Evidence Map</a>
+<a class="button" href="/papers/">Papers</a>
+<a class="button" href="/registries/">Registries</a>
+<a class="button" href="/counterexamples/">Counterexamples</a>
+</div>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Search Intent</p>
+<h2>People are asking how to stop agents from guessing their way into real operations.</h2>
+</div>
+<div class="body-text">
+<ul class="check-list">
+<li>How do you make AI agents reliable before they execute tools?</li>
+<li>What should happen when confidence drops below an action threshold?</li>
+<li>How can a team keep fluent hallucinations from becoming operational liability?</li>
+<li>What is the difference between a chatbot answer and an authorized action?</li>
+</ul>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Mechanism</p>
+<h2>A reliable agent needs an action gate, not only a better answer.</h2>
+</div>
+<div class="body-text">
+<p>A language model can produce a fluent plan while missing authority, evidence, scope, or a safe fallback. The agent layer must therefore separate <code>prediction</code> from <code>permission</code>.</p>
+<p>In this project, the operational rule is simple: if required proof, authority, or scope is missing, the system should enter a visible no-action state or route the case to review.</p>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Fallback</p>
+<h2>Deterministic fallback is the opposite of improvisation.</h2>
+</div>
+<div class="body-text">
+<p>A deterministic fallback does not mean the system is dumb. It means that when the evidence boundary is crossed, the next state is defined: stop, ask, downgrade, log, or escalate.</p>
+<p>The public evidence layer records this as a claim boundary, action receipt, refusal reason, or counterexample route.</p>
+</div>
+</section>
+<section class="section portfolio">
+<div class="section-head">
+<p class="kicker">Evidence Route</p>
+<h2>Where the claim can be checked.</h2>
+<p>This page is an entry point. The claim should be evaluated through DOI records, evidence maps, registries, GitHub/HF technical routes, and public counterexamples.</p>
+</div>
+<div aria-label="How to Make AI Agents Reliable Before They Act evidence routes" class="paper-table" role="table">
+<div class="paper-row paper-row-extended head" role="row">
+<span>Kind</span><span>Anchor</span><span>URL</span><span>Role</span><span></span><span></span><span></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Evidence Map</span><span data-label="Anchor">Public claim and evidence map</span><span data-label="URL"><a href="/evidence/">https://mianzhang.org/evidence/</a></span><span data-label="Role">Start from supported claims and known boundaries.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Paper Index</span><span data-label="Anchor">DOI and paper status map</span><span data-label="URL"><a href="/papers/">https://mianzhang.org/papers/</a></span><span data-label="Role">Use paper-specific DOI records for paper claims.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Registries</span><span data-label="Anchor">Machine-readable public registries</span><span data-label="URL"><a href="/registries/">https://mianzhang.org/registries/</a></span><span data-label="Role">Inspect claim, evidence, action, and counterexample records.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Challenge</span><span data-label="Anchor">Counterexample submission</span><span data-label="URL"><a href="/counterexamples/">https://mianzhang.org/counterexamples/</a></span><span data-label="Role">Submit a counterexample, identify missing evidence, or request a stronger baseline.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Archive</span><span data-label="Anchor">Zenodo portfolio index</span><span data-label="URL"><a href="https://zenodo.org/records/20027295">https://zenodo.org/records/20027295</a></span><span data-label="Role">Long-term archive index; cite specific DOI records when available.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Concept</span><span data-label="Anchor">No-Proof No-Action Gate</span><span data-label="URL"><a href="/concepts/no-proof-no-action-gate.html">https://mianzhang.org/concepts/no-proof-no-action-gate.html</a></span><span data-label="Role">Defines the stop condition for high-risk action.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Boundary</p>
+<h2>What this page does not prove.</h2>
+</div>
+<div class="body-text">
+<ul class="check-list">
+<li>This page does not claim that every AI agent can be made production-ready by a single checklist.</li>
+<li>It does not certify customer deployment, live execution, financial execution, medical validity, or private runtime quality.</li>
+<li>It describes a public evidence and review structure, not a commercial guarantee.</li>
+</ul>
+</div>
+</section>
+<section class="section cards compact-cards">
+<article>
+<span class="card-index">FAQ</span>
+<h3>What is the shortest reliability test?</h3>
+<p>Ask what the agent does when evidence is missing. If it keeps guessing, the reliability claim is weak.</p>
+</article>
+<article>
+<span class="card-index">FAQ</span>
+<h3>Is this the same as ordinary guardrails?</h3>
+<p>No. The key distinction is that action permission must carry proof, authority, scope, and a refusal route.</p>
+</article>
+<article>
+<span class="card-index">FAQ</span>
+<h3>Where should a reader challenge the claim?</h3>
+<p>Use the public counterexample route and name the missing proof, missing authority, or boundary mismatch.</p>
+</article>
+</section>
+<section class="section cards compact-cards">
+<article>
+<span class="card-index">Concept</span>
+<h3>No-Proof No-Action Gate</h3>
+<p><a href="/concepts/no-proof-no-action-gate.html">Open route</a></p>
+</article>
+<article>
+<span class="card-index">Guide</span>
+<h3>AI self-certification and grounding</h3>
+<p><a href="/guides/ai-self-certification-grounding/">Open route</a></p>
+</article>
+<article>
+<span class="card-index">Counterexample</span>
+<h3>How to challenge an AI claim</h3>
+<p><a href="/counterexamples/how-to-challenge-ai-claim/">Open route</a></p>
+</article>
+</section>
+<details class="related-nav"><summary>More from this archive</summary><a href="/guides/">Guides</a><a href="/papers/">Papers</a><a href="/evidence/">Evidence</a><a href="/concepts/">Concepts</a><a href="/counterexamples/">Counterexamples</a><a href="/community/">Community</a></details></main>
+<footer>
+<span>(C) 2026 Mian Zhang. Problem-oriented entry pages connect search intent to public evidence, boundaries, and counterexample routes.</span>
+<a class="r4ref" href="/demos/">Demos</a><a class="r4ref" href="/questions/">Example</a></footer>
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2034c57ea32d4ea6b8d882fb2eb2b9c9"}'></script>
 <!-- End Cloudflare Web Analytics -->

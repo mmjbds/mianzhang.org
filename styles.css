@@ -947,3 +947,22 @@ html[lang="zh-Hans"] .community-hero h1 {
 .research-paths article{padding:24px 0;border-top:1px solid rgba(190,163,98,.25)}.research-paths article p{max-width:850px}.research-paths .hero-actions{gap:24px;flex-wrap:wrap}.research-paths h3{font-size:25px}
 
 @media(max-width:600px){.hero h1{font-size:38px;line-height:1.12}.hero .lead{font-size:17px;line-height:1.6}.hero{padding-top:28px}.signature-line{display:none}.hero-actions{gap:10px}}
+
+/* Long identifiers and natural image ratios in the historical archive. */
+img[width][height]{height:auto}
+main :is(.signature-line,.metrics,.split,.hero,.cards,.manifesto)>*{min-width:0;overflow-wrap:anywhere}
+main .signature-line span{display:block;white-space:normal;padding:12px 5px;overflow-wrap:anywhere}
+main .metrics strong{overflow-wrap:anywhere}
+main .body-text a{overflow-wrap:anywhere}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(max-width:960px){
+  main :is(.split,.hero,.cards,.metrics,.manifesto){grid-template-columns:minmax(0,1fr)}
+  main .hero-copy{min-width:0;max-width:100%}
+  main .hero-actions a{white-space:normal;max-width:100%}
+  main .manifesto blockquote{margin-inline:0;overflow-wrap:anywhere}
+  main .signature-line{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .site-header{position:relative}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+main .system-grid>*{min-width:0;overflow-wrap:anywhere}
+@media(max-width:960px){main .system-grid{grid-template-columns:minmax(0,1fr)}}

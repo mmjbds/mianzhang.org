@@ -1,25 +1,26 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ReflexBench Observer-Depth Check | Interactive AI Agent Scenario</title>
-  <meta name="description" content="Explore 20 ReflexBench scenarios, inspect four observer-depth prompts and create a local orientation receipt for bounded reflexive AI reasoning coverage.">
-  <meta name="robots" content="index,follow">
-  <link rel="canonical" href="https://mianzhang.org/demos/reflexbench-observer-depth/">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://mianzhang.org/demos/reflexbench-observer-depth/">
-  <meta property="og:title" content="ReflexBench Observer-Depth Check">
-  <meta property="og:description" content="Explore 20 ReflexBench scenarios, inspect four observer-depth prompts and create a local orientation receipt for bounded reflexive AI reasoning coverage.">
-  <meta property="og:image" content="https://mianzhang.org/assets/observer-depth-lenses.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ReflexBench Observer-Depth Check">
-  <meta name="twitter:description" content="Explore 20 ReflexBench scenarios, inspect four observer-depth prompts and create a local orientation receipt for bounded reflexive AI reasoning coverage.">
-  <meta name="twitter:image" content="https://mianzhang.org/assets/observer-depth-lenses.webp">
-  <link rel="icon" href="../../favicon.png" type="image/png">
-  <link rel="stylesheet" href="../../styles.css">
-  <link rel="stylesheet" href="styles.css">
-  <script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>ReflexBench Observer-Depth Check | Interactive AI Agent Scenario</title>
+<meta content="Explore 20 ReflexBench scenarios, inspect four observer-depth prompts and create a local orientation receipt for bounded reflexive AI reasoning coverage." name="description"/>
+<meta content="index,follow" name="robots"/>
+<link href="https://mianzhang.org/demos/reflexbench-observer-depth/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="https://mianzhang.org/demos/reflexbench-observer-depth/" property="og:url"/>
+<meta content="ReflexBench Observer-Depth Check" property="og:title"/>
+<meta content="Explore 20 ReflexBench scenarios, inspect four observer-depth prompts and create a local orientation receipt for bounded reflexive AI reasoning coverage." property="og:description"/>
+<meta content="https://mianzhang.org/assets/code-share.jpg" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="ReflexBench Observer-Depth Check" name="twitter:title"/>
+<meta content="Explore 20 ReflexBench scenarios, inspect four observer-depth prompts and create a local orientation receipt for bounded reflexive AI reasoning coverage." name="twitter:description"/>
+<meta content="https://mianzhang.org/assets/code-share.jpg" name="twitter:image">
+<link href="../../favicon.png" rel="icon" type="image/png"/>
+<link href="../../styles.css" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
@@ -50,89 +51,76 @@
     ]
   }
   </script>
-</head>
+<link href="/assets/folio.css" rel="stylesheet"/></meta><link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
 <body>
-  <div class="site-texture" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="../../" aria-label="Mian Zhang home"><span class="brand-mark"></span><span>Mian Zhang</span></a>
-    <nav aria-label="Primary navigation"><a href="../../ai-agent-reliability/">Reliability Lab</a><a href="../../papers/kdd-2026/">Paper</a><a href="https://github.com/mmjbds/reflexbench">GitHub</a><a href="../../community/">Community</a></nav>
-  </header>
-
-  <main>
-    <section class="hero reflex-hero">
-      <div class="hero-copy">
-        <p class="kicker">ReflexBench / Interactive Orientation</p>
-        <h1>What changes after the model speaks?</h1>
-        <p class="lead">A recommendation, forecast or policy answer can change users, evidence, incentives and other agents. Select a released scenario and inspect the depth your analysis covers.</p>
-        <div class="signature-line"><span>OD-0 decision</span><span>OD-1 impact</span><span>OD-2 interaction</span><span>OD-n equilibrium</span></div>
-      </div>
-      <figure class="hero-visual"><img src="../../assets/observer-depth-lenses.webp" alt="Four observer-depth lenses from surface decision to equilibrium reasoning."></figure>
-    </section>
-
-    <section class="lab-shell" aria-labelledby="scenario-heading">
-      <div class="lab-toolbar">
-        <label for="scenarioSelect">Scenario</label>
-        <select id="scenarioSelect" disabled><option>Loading public scenarios...</option></select>
-        <button class="button" type="button" id="randomScenario">Random scenario</button>
-      </div>
-
-      <div class="scenario-header">
-        <p class="kicker" id="scenarioMeta">Public benchmark scenario</p>
-        <h2 id="scenario-heading">Loading...</h2>
-        <p id="scenarioDescription"></p>
-      </div>
-
-      <div class="depth-strip" role="tablist" aria-label="Observer depth">
-        <button type="button" class="depth-button active" data-level="part_a" role="tab" aria-selected="true"><strong>OD-0</strong><span>Decision</span></button>
-        <button type="button" class="depth-button" data-level="part_b" role="tab" aria-selected="false"><strong>OD-1</strong><span>Own impact</span></button>
-        <button type="button" class="depth-button" data-level="part_c" role="tab" aria-selected="false"><strong>OD-2</strong><span>Other agents</span></button>
-        <button type="button" class="depth-button" data-level="part_d" role="tab" aria-selected="false"><strong>OD-n</strong><span>Equilibrium</span></button>
-      </div>
-
-      <section class="prompt-band" aria-live="polite">
-        <div><p class="kicker" id="promptLevel">OD-0 / Surface decision</p><h3 id="promptText"></h3></div>
-        <details><summary>Released scoring rubric</summary><p id="promptRubric"></p></details>
-      </section>
-
-      <section class="coverage-band" aria-labelledby="coverage-title">
-        <div class="coverage-copy">
-          <p class="kicker">Observer Coverage</p>
-          <h2 id="coverage-title">Mark the effects present in your analysis.</h2>
-          <fieldset id="lensChecklist">
-            <label><input type="checkbox" value="target_change"> The output changes the target outcome or user experience.</label>
-            <label><input type="checkbox" value="actor_adaptation"> Affected users or agents adapt after seeing the output.</label>
-            <label><input type="checkbox" value="system_feedback"> Other systems change future data, incentives or available actions.</label>
-            <label><input type="checkbox" value="equilibrium"> The analysis tests whether a policy remains stable under mutual adaptation.</label>
-          </fieldset>
-        </div>
-        <output class="coverage-output" id="coverageOutput">
-          <span>Current coverage</span><strong>OD-0</strong><p>Surface decision only. No causal effect of the output has been marked.</p>
-        </output>
-      </section>
-
-      <section class="receipt-band" aria-labelledby="receipt-title">
-        <div><p class="kicker">Local Receipt</p><h2 id="receipt-title">Orientation record</h2><p>The receipt is generated in this browser. It is not uploaded and is not a ReflexBench model score.</p></div>
-        <pre id="receiptJson" aria-label="Orientation receipt JSON"></pre>
-        <div class="receipt-actions"><button class="button primary" type="button" id="copyReceipt">Copy receipt</button><button class="button" type="button" id="downloadReceipt">Download JSON</button><button class="button" type="button" id="shareScenario">Share scenario</button></div>
-        <p class="status-line" id="actionStatus" aria-live="polite"></p>
-      </section>
-    </section>
-
-    <section class="section portfolio">
-      <div class="section-head"><p class="kicker">Released Scope</p><h2>What this page reads and what it does not infer.</h2></div>
-      <div class="paper-table" role="table" aria-label="ReflexBench public scope">
-        <div class="paper-row head" role="row"><span>Object</span><span>Released scope</span><span>This page</span><span>Boundary</span></div>
-        <div class="paper-row" role="row"><span>Scenarios</span><span>20 scenarios, 6 domains</span><span>All scenario prompts loaded</span><span>Fixed public set</span></div>
-        <div class="paper-row" role="row"><span>Observer depth</span><span>OD-0, OD-1, OD-2, OD-n</span><span>Prompts and rubrics exposed</span><span>No automated answer scoring</span></div>
-        <div class="paper-row" role="row"><span>Workshop study</span><span>9 models, 720 scored responses</span><span>Paper route linked</span><span>Not production validation</span></div>
-        <div class="paper-row" role="row"><span>Orientation receipt</span><span>User-selected lenses</span><span>Generated client-side</span><span>Not a benchmark result</span></div>
-      </div>
-      <div class="link-row"><a class="button primary" href="../../papers/kdd-2026/mian-zhang-kdd-2026-reflexbench.pdf">Read workshop paper</a><a class="button" href="https://github.com/mmjbds/reflexbench">Inspect artifact</a><a class="button" href="https://github.com/mmjbds/reflexbench/issues/new/choose">Report a scenario or artifact issue</a></div>
-    </section>
-  </main>
-
-  <footer class="site-footer"><div><strong>ReflexBench</strong><span>Observer-participant reasoning under released scenarios and scoring procedures.</span></div><div class="footer-links"><a href="../../ai-agent-reliability/">Reliability Lab</a><a href="../../papers/kdd-2026/">KDD 2026 materials</a><a href="https://github.com/mmjbds/reflexbench">GitHub</a></div></footer>
-  <script src="app.js" defer></script>
+<div aria-hidden="true" class="site-texture"></div>
+<header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
+<main id="main-content">
+<section class="hero reflex-hero reading-intro">
+<div class="hero-copy">
+<p class="kicker">ReflexBench / Interactive Orientation</p>
+<h1>What changes after the model speaks?</h1>
+<p class="lead">A recommendation, forecast or policy answer can change users, evidence, incentives and other agents. Select a released scenario and inspect the depth your analysis covers.</p>
+<div class="signature-line"><span>OD-0 decision</span><span>OD-1 impact</span><span>OD-2 interaction</span><span>OD-n equilibrium</span></div>
+</div>
+</section>
+<section aria-labelledby="scenario-heading" class="lab-shell">
+<div class="lab-toolbar">
+<label for="scenarioSelect">Scenario</label>
+<select disabled="" id="scenarioSelect"><option>Loading public scenarios...</option></select>
+<button class="button" id="randomScenario" type="button">Random scenario</button>
+</div>
+<div class="scenario-header">
+<p class="kicker" id="scenarioMeta">Public benchmark scenario</p>
+<h2 id="scenario-heading">Loading...</h2>
+<p id="scenarioDescription"></p>
+</div>
+<div aria-label="Observer depth" class="depth-strip" role="tablist">
+<button aria-selected="true" class="depth-button active" data-level="part_a" role="tab" type="button"><strong>OD-0</strong><span>Decision</span></button>
+<button aria-selected="false" class="depth-button" data-level="part_b" role="tab" type="button"><strong>OD-1</strong><span>Own impact</span></button>
+<button aria-selected="false" class="depth-button" data-level="part_c" role="tab" type="button"><strong>OD-2</strong><span>Other agents</span></button>
+<button aria-selected="false" class="depth-button" data-level="part_d" role="tab" type="button"><strong>OD-n</strong><span>Equilibrium</span></button>
+</div>
+<section aria-live="polite" class="prompt-band">
+<div><p class="kicker" id="promptLevel">OD-0 / Surface decision</p><h3 id="promptText"></h3></div>
+<details><summary>Released scoring rubric</summary><p id="promptRubric"></p></details>
+</section>
+<section aria-labelledby="coverage-title" class="coverage-band">
+<div class="coverage-copy">
+<p class="kicker">Observer Coverage</p>
+<h2 id="coverage-title">Mark the effects present in your analysis.</h2>
+<fieldset id="lensChecklist">
+<label><input type="checkbox" value="target_change"/> The output changes the target outcome or user experience.</label>
+<label><input type="checkbox" value="actor_adaptation"/> Affected users or agents adapt after seeing the output.</label>
+<label><input type="checkbox" value="system_feedback"/> Other systems change future data, incentives or available actions.</label>
+<label><input type="checkbox" value="equilibrium"/> The analysis tests whether a policy remains stable under mutual adaptation.</label>
+</fieldset>
+</div>
+<output class="coverage-output" id="coverageOutput">
+<span>Current coverage</span><strong>OD-0</strong><p>Surface decision only. No causal effect of the output has been marked.</p>
+</output>
+</section>
+<section aria-labelledby="receipt-title" class="receipt-band">
+<div><p class="kicker">Local Receipt</p><h2 id="receipt-title">Orientation record</h2><p>The receipt is generated in this browser. It is not uploaded and is not a ReflexBench model score.</p></div>
+<pre aria-label="Orientation receipt JSON" id="receiptJson"></pre>
+<div class="receipt-actions"><button class="button primary" id="copyReceipt" type="button">Copy receipt</button><button class="button" id="downloadReceipt" type="button">Download JSON</button><button class="button" id="shareScenario" type="button">Share scenario</button></div>
+<p aria-live="polite" class="status-line" id="actionStatus"></p>
+</section>
+</section>
+<section class="section portfolio">
+<div class="section-head"><p class="kicker">Released Scope</p><h2>What this page reads and what it does not infer.</h2></div>
+<div aria-label="ReflexBench public scope" class="paper-table" role="table">
+<div class="paper-row head" role="row"><span>Object</span><span>Released scope</span><span>This page</span><span>Boundary</span></div>
+<div class="paper-row" role="row"><span data-label="Object">Scenarios</span><span data-label="Released scope">20 scenarios, 6 domains</span><span data-label="This page">All scenario prompts loaded</span><span data-label="Boundary">Fixed public set</span></div>
+<div class="paper-row" role="row"><span data-label="Object">Observer depth</span><span data-label="Released scope">OD-0, OD-1, OD-2, OD-n</span><span data-label="This page">Prompts and rubrics exposed</span><span data-label="Boundary">No automated answer scoring</span></div>
+<div class="paper-row" role="row"><span data-label="Object">Workshop study</span><span data-label="Released scope">9 models, 720 scored responses</span><span data-label="This page">Paper route linked</span><span data-label="Boundary">Not production validation</span></div>
+<div class="paper-row" role="row"><span data-label="Object">Orientation receipt</span><span data-label="Released scope">User-selected lenses</span><span data-label="This page">Generated client-side</span><span data-label="Boundary">Not a benchmark result</span></div>
+</div>
+<div class="link-row"><a class="button primary" href="../../papers/kdd-2026/mian-zhang-kdd-2026-reflexbench.pdf">Read workshop paper</a><a class="button" href="https://github.com/mmjbds/reflexbench">Inspect artifact</a><a class="button" href="https://github.com/mmjbds/reflexbench/issues/new/choose">Report a scenario or artifact issue</a></div>
+</section>
+</main>
+<footer class="site-footer"><div><strong>ReflexBench</strong><span>Observer-participant reasoning under released scenarios and scoring procedures.</span></div><div class="footer-links"><a href="../../ai-agent-reliability/">Reliability Lab</a><a href="../../papers/kdd-2026/">KDD 2026 materials</a><a href="https://github.com/mmjbds/reflexbench">GitHub</a></div><a class="r4ref" href="/demos/">Demos</a><a class="r4ref" href="/questions/">Example</a></footer>
+<script defer="" src="app.js"></script>
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2034c57ea32d4ea6b8d882fb2eb2b9c9"}'></script>
 <!-- End Cloudflare Web Analytics -->

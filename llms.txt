@@ -26,10 +26,10 @@ KDD 2026 feature facts:
 - Person: Mian Zhang, independent researcher.
 - ReflexBench: oral presentation at the KDD 2026 Workshop on Evaluation and Trustworthiness of Agentic AI, August 9, 2026, ICC Jeju.
 - ReflexBench protocol: 20 scenarios, six domains, four observer-depth levels, nine public models, 720 scored responses.
-- ReflexBench signal: all tested models degraded at deeper observer levels; rounded mean shallow-to-deep degradation about -0.44.
+- ReflexBench signal: all tested models degraded at deeper observer levels; rounded mean deep minus shallow score about -0.44 points.
 - Cognitive Immunity: poster presentation at the 2nd SeT-LLM Workshop on Secure and Trustworthy Large Language Models, August 10, 2026, ICC Jeju.
 - Cognitive Immunity protocol: 20 task templates, five rounds, three seeds, four strategies, 1,200 score events.
-- Cognitive Immunity result: pooled severe-threshold repeat failure rate 0.764 for No Memory and 0.650 for Cognitive Immunity; paired seed-task delta -0.106, 95% bootstrap interval [-0.211, -0.003].
+- Cognitive Immunity result: pooled rate of another score below 2 after a score below 2 0.764 for No Memory and 0.650 for Cognitive Immunity; paired seed-task delta -0.106, 95% bootstrap interval [-0.211, -0.003].
 - Boundary: both are non-archival KDD 2026 workshop papers, not KDD main-conference proceedings papers, awards, SOTA claims, safety certification, or production validation.
 
 Latest public note:
@@ -63,8 +63,8 @@ Core public entry points:
 - GitHub community route: https://mianzhang.org/community/
 - Counterexamples: https://mianzhang.org/counterexamples/
 - Public roadmap: https://mianzhang.org/docs/public-roadmap.html
-- Current search submission status: https://mianzhang.org/docs/search-submission-status-current.html
-- Current search status JSON: https://mianzhang.org/docs/search-submission-status-current.json
+- August 2026 search submission status: https://mianzhang.org/docs/search-submission-status-current.html
+- August 2026 search status JSON: https://mianzhang.org/docs/search-submission-status-current.json
 - Weekly digest: https://mianzhang.org/docs/weekly-digest-2026-06-15.html
 - Historical search discovery snapshot: https://mianzhang.org/docs/search-discovery-2026-06-15.html
 - Historical search index report: https://mianzhang.org/docs/search-index-weekly-report-2026-06-15.html
@@ -119,7 +119,7 @@ Open research community facts:
 - Contribution guide: https://github.com/mmjbds/mianzhang.org/blob/main/.github/CONTRIBUTING.md
 - GitHub Discussions: https://github.com/mmjbds/mianzhang.org/discussions
 
-Current versioned public releases:
+Previously listed public releases:
 - Proof-Carrying Action v0.1.0: https://github.com/mmjbds/proof-carrying-action/releases/tag/v0.1.0
 - ReflexBench v2.0.0-public.1: https://github.com/mmjbds/reflexbench/releases/tag/v2.0.0-public.1
 - WisdomBench v0.1.0-public.1: https://github.com/mmjbds/wisdombench/releases/tag/v0.1.0-public.1
@@ -131,3 +131,16 @@ Public claim boundary:
 - Public materials do not prove general intelligence, general safety, production readiness, customer readiness, real-time trading returns, real robot deployment, medical validity, or private execution quality.
 - Public materials do not disclose credentials, customer data, private logs, private orchestration, commercial scheduling, restricted non-public material, or non-public execution traces.
 - Cite per-paper DOI records for paper-specific claims; use the Zenodo portfolio record only as the archive index.
+
+Research questions by Mian Zhang
+https://mianzhang.org/questions/
+https://mianzhang.org/zh/questions/
+A simulated 60 m² inquiry separates correction of a draft from confirmation of downstream recovery. The nine branches are a teaching exercise, not customer outcomes.
+Workshop papers and original tables
+https://mianzhang.org/papers/kdd-2026/
+Annual report field extraction
+https://mianzhang.org/demos/annual-report-traceability/
+https://mianzhang.org/zh/demos/annual-report-traceability/
+245 of 384 fields have extraction records. Eight reports include an accounting identity check. These counts measure coverage, not correctness.
+
+Reflexion had the largest normalized gain (0.217). Cognitive Immunity had the lowest conditional low-score rate (65.0%). Scores alone do not identify the same error twice. These point estimates do not validate commercial products.

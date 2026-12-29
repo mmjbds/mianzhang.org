@@ -1,144 +1,123 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Benchmark Transfer Value Profile v1, 2026-07-21 | Mian Zhang</title>
-  <meta name="description" content="A public review packet for model benchmarks, task transfer, failure recovery, constraint retention, human review cost, and failure cost: benchmark score, task transfer, failure recovery, constraint retention, human review cost, and failure cost.">
-  <meta property="og:title" content="Benchmark Transfer Value Profile v1 | Ouroboros Project">
-  <meta property="og:description" content="A public review packet for model benchmarks, task transfer, failure recovery, constraint retention, human review cost, and failure cost: benchmark score, task transfer, failure recovery, constraint retention, human review cost, and failure cost.">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://mianzhang.org/press/public-launch-2026-07-21.html">
-  <meta property="og:image" content="https://mianzhang.org/assets/benchmark-transfer-value-profile-square-20260721.png">
-  <meta property="og:image:alt" content="Benchmark Transfer Value Profile v1 public evidence visual.">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="1024">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Benchmark Transfer Value Profile v1">
-  <meta name="twitter:description" content="A public review packet for model benchmarks, task transfer, failure recovery, constraint retention, human review cost, and failure cost: benchmark score, task transfer, failure recovery, constraint retention, human review cost, and failure cost.">
-  <meta name="twitter:image" content="https://mianzhang.org/assets/benchmark-transfer-value-profile-square-20260721.png">
-  <meta name="twitter:image:alt" content="Benchmark Transfer Value Profile v1 public evidence visual.">
-  <link rel="icon" href="../favicon.png" type="image/png">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="canonical" href="https://mianzhang.org/press/public-launch-2026-07-21.html">
-  <meta name="robots" content="index,follow">
-  <script type="application/ld+json">{"@context": "https://schema.org","@type": "TechArticle","headline": "Benchmark Transfer Value Profile v1","description": "A public review packet for model benchmarks, task transfer, failure recovery, constraint retention, human review cost, and failure cost: benchmark score, task transfer, failure recovery, constraint retention, human review cost, and failure cost.","datePublished": "2026-07-21","dateModified": "2026-07-21","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-07-21.html","image": "https://mianzhang.org/assets/benchmark-transfer-value-profile-square-20260721.png","about": ["AI benchmarks","model leaderboard","model evaluation","enterprise AI","task transfer","failure recovery","constraint retention","human review cost","failure cost","AI procurement"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Benchmark Transfer Value Profile v1, 2026-07-21 | Mian Zhang</title>
+<meta content="A public review packet for model benchmarks, task transfer, failure recovery, constraint retention, human review cost, and failure cost: benchmark score, task transfer, failure recovery, constraint retention, human review cost, and failure cost." name="description"/>
+<meta content="Benchmark Transfer Value Profile v1 | Ouroboros Project" property="og:title"/>
+<meta content="A public review packet for model benchmarks, task transfer, failure recovery, constraint retention, human review cost, and failure cost: benchmark score, task transfer, failure recovery, constraint retention, human review cost, and failure cost." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://mianzhang.org/press/public-launch-2026-07-21.html" property="og:url"/>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" property="og:image"/>
+<meta content="Mian Zhang · Research archive" property="og:image:alt"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Benchmark Transfer Value Profile v1" name="twitter:title"/>
+<meta content="A public review packet for model benchmarks, task transfer, failure recovery, constraint retention, human review cost, and failure cost: benchmark score, task transfer, failure recovery, constraint retention, human review cost, and failure cost." name="twitter:description"/>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" name="twitter:image"/>
+<meta content="Mian Zhang · Research archive" name="twitter:image:alt"/>
+<link href="../favicon.png" rel="icon" type="image/png"/>
+<link href="../styles.css" rel="stylesheet"/>
+<link href="https://mianzhang.org/press/public-launch-2026-07-21.html" rel="canonical"/>
+<meta content="index,follow" name="robots"/>
+<script type="application/ld+json">{"@context": "https://schema.org","@type": "TechArticle","headline": "Benchmark Transfer Value Profile v1","description": "A public review packet for model benchmarks, task transfer, failure recovery, constraint retention, human review cost, and failure cost: benchmark score, task transfer, failure recovery, constraint retention, human review cost, and failure cost.","datePublished": "2026-07-21","dateModified": "2026-07-21","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-07-21.html","image": "https://mianzhang.org/assets/benchmark-transfer-value-profile-square-20260721.png","about": ["AI benchmarks","model leaderboard","model evaluation","enterprise AI","task transfer","failure recovery","constraint retention","human review cost","failure cost","AI procurement"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
 <body>
-  <div class="site-texture" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="https://mianzhang.org/index.html" aria-label="Mian Zhang home">
-      <span class="brand-mark"></span>
-      <span>Mian Zhang</span>
-    </a>
-    <nav aria-label="Primary navigation">
-      <a href="https://mianzhang.org/index.html">Home</a>
-      <a href="https://mianzhang.org/papers/index.html">Papers</a>
-      <a href="https://mianzhang.org/evidence/index.html">Evidence</a>
-      <a href="https://mianzhang.org/concepts/index.html">Concepts</a>
-      <a href="https://mianzhang.org/technology/index.html">Technology</a>
-      <a href="https://mianzhang.org/counterexamples/index.html">Counterexamples</a>
-      <a href="https://mianzhang.org/systems/index.html">Systems</a>
-      <a href="https://mianzhang.org/zh/">Chinese</a>
-      <a href="https://mianzhang.org/open-source/index.html">Open Source</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero article-hero">
-      <div class="hero-copy">
-        <p class="kicker">Public Release - 2026-07-21</p>
-        <h1>A higher benchmark score is not a deployment certificate.</h1>
-        <p class="lead">Artifact: reward_entropy_profile_v1. This note treats a benchmark score as one procurement input, not a business outcome: transfer to the operating task, recovery after failure, retained constraints, human review cost, and failure cost remain separate review fields.</p>
-        <div class="signature-line" aria-label="reward_entropy_profile_v1 fields">
-          <span>benchmark_score</span>
-          <span>task_transfer</span>
-          <span>failure_recovery</span>
-          <span>constraint_retention</span>
-          <span>human_review_cost</span>
-          <span>failure_cost</span>
-        </div>
-        <div class="hero-actions">
-          <a class="button primary" href="https://mianzhang.org/evidence/index.html">Evidence Map</a>
-          <a class="button" href="https://mianzhang.org/registries/index.html">Registries</a>
-          <a class="button" href="https://mianzhang.org/boundaries/index.html">Boundaries</a>
-          <a class="button" href="https://mianzhang.org/counterexamples/index.html">Counterexamples</a>
-        </div>
-      </div>
-      <figure class="hero-visual">
-        <img src="../assets/benchmark-transfer-value-profile-square-20260721.png" alt="Benchmark Transfer Value Profile v1 public evidence visual.">
-      </figure>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Artifact</p>
-        <h2>A leaderboard position is a filter, not a purchase order.</h2>
-      </div>
-      <div class="body-text">
-        <p>Model rankings can narrow a candidate set, but an enterprise deploys a workflow on its own data, permissions, review capacity, and failure surface. The review object keeps the reported score separate from the evidence that the score transfers to that operating environment.</p>
-      </div>
-    </section>
-
-    <section class="section split reverse">
-      <figure class="feature-visual">
-        <img src="../assets/task-transfer-constraint-retention-20260721.png" alt="A clean test does not price recovery or review.">
-      </figure>
-      <div class="body-text">
-        <p class="kicker">Transfer</p>
-        <h2>A clean test does not price recovery or review.</h2>
-        <p>Two models with similar benchmark scores can create different business value when one preserves constraints, exposes uncertainty, and recovers from failure with less human work. Task transfer, review cost, and failure cost therefore remain independent fields.</p>
-      </div>
-    </section>
-
-    <section class="section split reverse">
-      <figure class="feature-visual">
-        <img src="../assets/failure-cost-deployment-boundary-20260721.png" alt="If failure cost is absent, the score is not decision-complete.">
-      </figure>
-      <div class="body-text">
-        <p class="kicker">Review</p>
-        <h2>If failure cost is absent, the score is not decision-complete.</h2>
-        <p>A useful challenge should identify a missing field, an unsupported transfer claim, a hidden review burden, or a condition under which constraints fail to persist. The protocol does not certify a model, guarantee deployment value, or replace task-specific evaluation.</p>
-      </div>
-    </section>
-
-    <section class="section cards compact-cards">
-      <article>
-        <span class="card-index">1</span>
-        <h3>benchmark_score</h3>
-        <p>The reported score, benchmark version, task split, and evaluation conditions.</p>
-      </article>
-      <article>
-        <span class="card-index">2</span>
-        <h3>task_transfer</h3>
-        <p>The observed transfer from the benchmark task to the actual operating task and data.</p>
-      </article>
-      <article>
-        <span class="card-index">3</span>
-        <h3>failure_recovery</h3>
-        <p>The route by which the workflow detects, contains, and recovers from a failed output.</p>
-      </article>
-      <article>
-        <span class="card-index">4</span>
-        <h3>constraint_retention</h3>
-        <p>The constraints that remain active when the context, tool chain, or task distribution changes.</p>
-      </article>
-      <article>
-        <span class="card-index">5</span>
-        <h3>human_review_cost</h3>
-        <p>The time and expertise required to inspect, correct, or approve the model&#x27;s work.</p>
-      </article>
-      <article>
-        <span class="card-index">6</span>
-        <h3>failure_cost</h3>
-        <p>The operational, financial, legal, or safety cost when an accepted output is wrong.</p>
-      </article>
-    </section>
-  </main>
-
-  <footer>
-    <span>(C) 2026 Mian Zhang. Public evidence notes for Wisdom Science and the Ouroboros Project.</span>
-  </footer>
+<div aria-hidden="true" class="site-texture"></div>
+<header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
+<main id="main-content">
+<section class="hero article-hero">
+<div class="hero-copy">
+<p class="kicker">Public Release - 2026-07-21</p>
+<aside class="rc-record">Historical record · 2026-07-21</aside><h1>A higher benchmark score is not a deployment certificate.</h1>
+<p class="lead">Artifact: reward_entropy_profile_v1. This note treats a benchmark score as one procurement input, not a business outcome: transfer to the operating task, recovery after failure, retained constraints, human review cost, and failure cost remain separate review fields.</p>
+<div aria-label="reward_entropy_profile_v1 fields" class="signature-line">
+<span>Benchmark score</span>
+<span>Task transfer</span>
+<span>Failure recovery</span>
+<span>Constraint retention</span>
+<span>Human review cost</span>
+<span>Failure cost</span>
+</div>
+<div class="hero-actions">
+<a class="button primary" href="/evidence/index.html">Evidence Map</a>
+<a class="button" href="/registries/index.html">Registries</a>
+<a class="button" href="/boundaries/index.html">Boundaries</a>
+<a class="button" href="/counterexamples/index.html">Counterexamples</a>
+</div>
+</div>
+<figure class="hero-visual">
+<a href="../assets/benchmark-transfer-value-profile-square-20260721.png"><img alt="Benchmark Transfer Value Profile v1 public evidence visual." height="1024" loading="lazy" src="../assets/benchmark-transfer-value-profile-square-20260721.png" width="1024"/></a>
+</figure>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Artifact</p>
+<h2>A leaderboard position is a filter, not a purchase order.</h2>
+</div>
+<div class="body-text">
+<p>Model rankings can narrow a candidate set, but an enterprise deploys a workflow on its own data, permissions, review capacity, and failure surface. The review object keeps the reported score separate from the evidence that the score transfers to that operating environment.</p>
+</div>
+</section>
+<section class="section split reverse">
+<figure class="feature-visual">
+<a href="../assets/task-transfer-constraint-retention-20260721.png"><img alt="A clean test does not price recovery or review." height="1024" loading="lazy" src="../assets/task-transfer-constraint-retention-20260721.png" width="1024"/></a>
+</figure>
+<div class="body-text">
+<p class="kicker">Transfer</p>
+<h2>A clean test does not price recovery or review.</h2>
+<p>Two models with similar benchmark scores can create different business value when one preserves constraints, exposes uncertainty, and recovers from failure with less human work. Task transfer, review cost, and failure cost therefore remain independent fields.</p>
+</div>
+</section>
+<section class="section split reverse">
+<figure class="feature-visual">
+<a href="../assets/failure-cost-deployment-boundary-20260721.png"><img alt="If failure cost is absent, the score is not decision-complete." height="1024" loading="lazy" src="../assets/failure-cost-deployment-boundary-20260721.png" width="1024"/></a>
+</figure>
+<div class="body-text">
+<p class="kicker">Review</p>
+<h2>If failure cost is absent, the score is not decision-complete.</h2>
+<p>A useful challenge should identify a missing field, an unsupported transfer claim, a hidden review burden, or a condition under which constraints fail to persist. The protocol does not certify a model, guarantee deployment value, or replace task-specific evaluation.</p>
+</div>
+</section>
+<section class="section cards compact-cards">
+<article>
+<span class="card-index">1</span>
+<h3>Benchmark score</h3>
+<p>The reported score, benchmark version, task split, and evaluation conditions.</p>
+</article>
+<article>
+<span class="card-index">2</span>
+<h3>Task transfer</h3>
+<p>The observed transfer from the benchmark task to the actual operating task and data.</p>
+</article>
+<article>
+<span class="card-index">3</span>
+<h3>Failure recovery</h3>
+<p>The route by which the workflow detects, contains, and recovers from a failed output.</p>
+</article>
+<article>
+<span class="card-index">4</span>
+<h3>Constraint retention</h3>
+<p>The constraints that remain active when the context, tool chain, or task distribution changes.</p>
+</article>
+<article>
+<span class="card-index">5</span>
+<h3>Human review cost</h3>
+<p>The time and expertise required to inspect, correct, or approve the model's work.</p>
+</article>
+<article>
+<span class="card-index">6</span>
+<h3>Failure cost</h3>
+<p>The operational, financial, legal, or safety cost when an accepted output is wrong.</p>
+</article>
+</section>
+<details class="related-nav"><summary>More from this archive</summary><a href="/papers/index.html">Papers</a><a href="/evidence/index.html">Evidence</a><a href="/concepts/index.html">Concepts</a><a href="/technology/index.html">Technology</a><a href="/counterexamples/index.html">Counterexamples</a><a href="/systems/index.html">Systems</a><a href="/open-source/index.html">Open Source</a></details><nav aria-label="Related research" class="rc-path"><a href="/#portfolio">Findings</a><a href="/#research">Open questions</a></nav></main>
+<footer>
+<span>(C) 2026 Mian Zhang. Public evidence notes for Wisdom Science and the Ouroboros Project.</span>
+<a class="r4ref" href="/demos/">Demos</a><a class="r4ref" href="/questions/">Example</a></footer>
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2034c57ea32d4ea6b8d882fb2eb2b9c9"}'></script>
 <!-- End Cloudflare Web Analytics -->

@@ -1,73 +1,64 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI Agent 可靠性实验入口 | ReflexBench、WisdomBench 与行动证据门</title>
-  <meta name="description" content="面向 AI Agent 可靠性的公开技术入口：用 ReflexBench 检查观察者效应，用 WisdomBench 检查重复失败，并连接行动证据门、失败记忆、论文、代码、可运行工具与明确的适用边界。">
-  <meta name="robots" content="index,follow">
-  <link rel="canonical" href="https://mianzhang.org/zh/ai-agent-reliability/">
-  <link rel="alternate" hreflang="zh-CN" href="https://mianzhang.org/zh/ai-agent-reliability/">
-  <link rel="alternate" hreflang="en" href="https://mianzhang.org/ai-agent-reliability/">
-  <link rel="alternate" hreflang="x-default" href="https://mianzhang.org/ai-agent-reliability/">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://mianzhang.org/zh/ai-agent-reliability/">
-  <meta property="og:title" content="AI Agent 可靠性实验入口">
-  <meta property="og:description" content="面向 AI Agent 可靠性的公开技术入口：用 ReflexBench 检查观察者效应，用 WisdomBench 检查重复失败，并连接行动证据门、失败记忆、论文、代码、可运行工具与明确的适用边界。">
-  <meta property="og:image" content="https://mianzhang.org/assets/observer-depth-lenses.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AI Agent 可靠性实验入口">
-  <meta name="twitter:description" content="面向 AI Agent 可靠性的公开技术入口：用 ReflexBench 检查观察者效应，用 WisdomBench 检查重复失败，并连接行动证据门、失败记忆、论文、代码、可运行工具与明确的适用边界。">
-  <meta name="twitter:image" content="https://mianzhang.org/assets/observer-depth-lenses.webp">
-  <link rel="icon" href="../../favicon.png" type="image/png">
-  <link rel="stylesheet" href="../../styles.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","url":"https://mianzhang.org/zh/ai-agent-reliability/","name":"AI Agent 可靠性实验入口","description":"用 ReflexBench、WisdomBench、行动证据门和失败记忆接口检查 AI Agent 可靠性。","inLanguage":"zh-CN","isPartOf":{"@id":"https://mianzhang.org/#website"},"about":["AI Agent 可靠性","ReflexBench","WisdomBench","Proof-Carrying Action","Cognitive Immunity"]}</script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>行动的依据与后果 | 张勉的智能体可靠性研究</title>
+<meta content="我把行动前的依据、行动后的反馈和下一轮的表现分开看。一条建议可能理由充分，却没有考虑到别人的回应。连续两次得分低，也可能各有原因。这里汇集四项研究的观察对象、依据与局限。" name="description"/>
+<meta content="index,follow" name="robots"/>
+<link href="https://mianzhang.org/zh/ai-agent-reliability/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="https://mianzhang.org/zh/ai-agent-reliability/" property="og:url"/>
+<meta content="行动的依据与后果 | 张勉的智能体可靠性研究" property="og:title"/>
+<meta content="我把行动前的依据、行动后的反馈和下一轮的表现分开看。一条建议可能理由充分，却没有考虑到别人的回应。连续两次得分低，也可能各有原因。这里汇集四项研究的观察对象、依据与局限。" property="og:description"/>
+<meta content="https://mianzhang.org/assets/code-share.jpg" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="行动的依据与后果 | 张勉的智能体可靠性研究" name="twitter:title"/>
+<meta content="我把行动前的依据、行动后的反馈和下一轮的表现分开看。一条建议可能理由充分，却没有考虑到别人的回应。连续两次得分低，也可能各有原因。这里汇集四项研究的观察对象、依据与局限。" name="twitter:description"/>
+<meta content="https://mianzhang.org/assets/code-share.jpg" name="twitter:image">
+<link href="../../favicon.png" rel="icon" type="image/png"/>
+<link href="../../styles.css" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "url": "https://mianzhang.org/zh/ai-agent-reliability/", "name": "行动的依据与后果 | 张勉的智能体可靠性研究", "description": "我把行动前的依据、行动后的反馈和下一轮的表现分开看。一条建议可能理由充分，却没有考虑到别人的回应。连续两次得分低，也可能各有原因。这里汇集四项研究的观察对象、依据与局限。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://mianzhang.org/#website"}, "about": ["AI Agent 可靠性", "ReflexBench", "WisdomBench", "Proof-Carrying Action", "Cognitive Immunity"]}</script>
+<link href="https://mianzhang.org/ai-agent-reliability/" hreflang="en" rel="alternate"/><link href="https://mianzhang.org/zh/ai-agent-reliability/" hreflang="zh-Hans" rel="alternate"/><link href="https://mianzhang.org/ai-agent-reliability/" hreflang="x-default" rel="alternate"/><link href="/assets/folio.css" rel="stylesheet"/></meta><link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
 <body>
-  <div class="site-texture" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="../../"><span class="brand-mark"></span><span>Mian Zhang</span></a>
-    <nav aria-label="主导航"><a href="../">中文首页</a><a href="../../papers/">论文</a><a href="../../evidence/">证据</a><a href="../../community/">社区</a><a href="../../ai-agent-reliability/">English</a></nav>
-  </header>
-  <main>
-    <section class="hero article-hero">
-      <div class="hero-copy">
-        <p class="kicker">AI Agent 可靠性实验入口</p>
-        <h1>先看清系统怎么失败，再讨论能不能信。</h1>
-        <p class="lead">一个模型可以回答正确，却忽略自己改变了什么；可以承认错误，却在下一轮重复；也可以在证据没有闭合时获得真实行动权限。这里把四类问题分开检查。</p>
-        <div class="signature-line"><span>观察者效应</span><span>重复失败</span><span>行动权限</span><span>失败记忆</span></div>
-        <div class="hero-actions"><a class="button primary" href="../../demos/reflexbench-observer-depth/">运行观察者深度检查</a><a class="button" href="../../demos/proof-action-mini/">运行动作证据门</a><a class="button" href="https://github.com/mmjbds">查看公开仓库</a></div>
-      </div>
-      <figure class="hero-visual"><img src="../../assets/observer-depth-lenses.webp" alt="从表层决策到均衡推理的四层观察者深度图。"></figure>
-    </section>
-
-    <section class="section portfolio">
-      <div class="section-head"><p class="kicker">四类问题</p><h2>不能压成一个“安全分数”。</h2><p>观察者深度、失败复发、证据闭合和记忆治理测量的是不同对象。把它们加权成一个总分，会掩盖真正的故障位置。</p></div>
-      <div class="paper-table" role="table" aria-label="AI Agent 可靠性检查路线">
-        <div class="paper-row head" role="row"><span>问题</span><span>研究方法</span><span>得到什么</span><span>继续查看</span></div>
-        <a class="paper-row" href="../../demos/reflexbench-observer-depth/" role="row"><span>模型说完之后，世界发生了什么变化？</span><span>ReflexBench</span><span>观察者覆盖回执</span><span>运行检查</span></a>
-        <a class="paper-row" href="../../benchmarks/wisdombench-failure-learning/" role="row"><span>系统是否重复一个已经出现过的错误？</span><span>WisdomBench</span><span>逐轮失败记录</span><span>查看基准</span></a>
-        <a class="paper-row" href="../../demos/proof-action-mini/" role="row"><span>这个输出是否有权变成真实动作？</span><span>Proof-Carrying Action</span><span>允许、修复或停止</span><span>运行动作门</span></a>
-        <a class="paper-row" href="../../press/kdd-2026-two-workshop-papers.html#cognitive-immunity" role="row"><span>怎样记住失败，又不把一次失败扩散成全面拒绝？</span><span>Cognitive Immunity</span><span>生命周期与复发分析</span><span>查看结果</span></a>
-      </div>
-    </section>
-
-    <section class="section split">
-      <div><p class="kicker">可检查范围</p><h2>可以运行研究材料，但不能把结果当成生产认证。</h2></div>
-      <div class="body-text"><p>这里列出场景、schema、固定样例、验证器、汇总结果、结论限制和问题链接；不包含客户数据、部署凭据、生产阈值或未发表研究。</p><p>检查通过，只能说明某个工件在已发布条件下符合其规范。它不等于安全认证、部署授权或通用可靠性证明。</p></div>
-    </section>
-
-    <section class="section portfolio">
-      <div class="section-head"><p class="kicker">论文与代码</p><h2>每项结论都能追溯到论文、代码或实验记录。</h2></div>
-      <div class="paper-table" role="table" aria-label="论文与代码入口">
-        <div class="paper-row head" role="row"><span>对象</span><span>论文/页面</span><span>代码</span><span>问题入口</span></div>
-        <div class="paper-row" role="row"><span>ReflexBench</span><span><a href="../../papers/kdd-2026/mian-zhang-kdd-2026-reflexbench.pdf">Workshop 论文</a></span><span><a href="https://github.com/mmjbds/reflexbench">GitHub</a></span><span><a href="https://github.com/mmjbds/reflexbench/issues/new/choose">提交场景或工件问题</a></span></div>
-        <div class="paper-row" role="row"><span>WisdomBench</span><span><a href="../../benchmarks/wisdombench-failure-learning/">基准说明</a></span><span><a href="https://github.com/mmjbds/wisdombench">GitHub</a></span><span><a href="https://github.com/mmjbds/wisdombench/issues/new/choose">提交运行或边界问题</a></span></div>
-        <div class="paper-row" role="row"><span>Proof-Carrying Action</span><span><a href="../../concepts/proof-carrying-action.html">协议说明</a></span><span><a href="https://github.com/mmjbds/proof-carrying-action">GitHub</a></span><span><a href="https://github.com/mmjbds/proof-carrying-action/issues/new/choose">提交案例或复现问题</a></span></div>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer"><div><strong>Mian Zhang | Ouroboros Project</strong><span>面向证据约束 AI 系统的公开研究接口。</span></div><div class="footer-links"><a href="../">中文首页</a><a href="../../evidence/">证据</a><a href="../../community/">社区</a><a href="https://github.com/mmjbds">GitHub</a></div></footer>
+<div aria-hidden="true" class="site-texture"></div>
+<header class="folio-head"><a href="/zh/">张勉</a><nav aria-label="研究导航"><details><summary>目录</summary><div class="nav-list"><a href="/zh/#research">研究问题</a><a href="/zh/#portfolio">论文</a><a href="/zh/#field">现场</a><a href="/open-source/">开源</a><a href="/zh/community/">讨论</a><a href="/zh/archive/">目录</a></div></details><a href="/zh/#research">研究问题</a><a href="/zh/#portfolio">论文</a><a href="/zh/#field">现场</a><a href="/open-source/">开源</a><a href="/zh/community/">讨论</a><a href="/zh/archive/">目录</a><a href="/ai-agent-reliability/">English</a></nav></header>
+<main id="main-content">
+<section class="hero article-hero reading-intro">
+<div class="hero-copy">
+<p class="kicker">智能体可靠性研究</p>
+<h1>行动的依据与后果</h1>
+<p class="lead">我把行动前的依据、行动后的反馈和下一轮的表现分开看。一条建议可能理由充分，却没有考虑到别人的回应。连续两次得分低，也可能各有原因。</p><nav aria-label="相关研究" class="rc-path"><a href="/zh/#portfolio">研究发现</a><a href="/zh/#research">开放问题</a></nav>
+<div class="signature-line"><span>观察者效应</span><span>重复失败</span><span>行动权限</span><span>失败记忆</span></div>
+<div class="hero-actions"><a class="button primary" href="/zh/kdd-2026-two-workshop-papers/#reflexbench">推演深度</a><a class="button" href="/zh/kdd-2026-two-workshop-papers/#cognitive-immunity">失败记忆</a><a class="button" href="https://github.com/mmjbds">公开代码</a></div>
+</div>
+</section>
+<section class="section portfolio">
+<div class="section-head"><p class="kicker">四类问题</p><h2>为什么要分开检查</h2><p>模型能否推演他人的回应，和一项行动是否获得授权，是两个不同的问题。把它们合成一个分数，反而看不出判断错在何处。</p></div>
+<div aria-label="AI Agent 可靠性检查路线" class="paper-table" role="table">
+<div class="paper-row head" role="row"><span>问题</span><span>研究方法</span><span>得到什么</span><span>继续查看</span></div>
+<a class="paper-row" href="/zh/kdd-2026-two-workshop-papers/#reflexbench" role="row"><span data-label="问题">模型说完之后，世界发生了什么变化？</span><span data-label="研究方法">ReflexBench</span><span data-label="得到什么">同一情境中，比较直接后果与多方回应的得分</span><span data-label="继续查看">研究结果</span></a>
+<a class="paper-row" href="../../benchmarks/wisdombench-failure-learning/" role="row"><span data-label="问题">同一任务的表现如何随轮次变化？</span><span data-label="研究方法">WisdomBench</span><span data-label="得到什么">逐轮失败记录</span><span data-label="继续查看">查看基准</span></a>
+<a class="paper-row" href="https://github.com/mmjbds/proof-carrying-action" role="row"><span data-label="问题">如果缺少一项依据，行动请求会被允许吗？</span><span data-label="研究方法">Proof-Carrying Action</span><span data-label="得到什么">比较证据齐全与缺失时的处理结果</span><span data-label="继续查看">协议说明</span></a>
+<a class="paper-row" href="/zh/kdd-2026-two-workshop-papers/#table-2" role="row"><span data-label="问题">上轮低于 2 分，下一轮仍低于 2 分的比例是多少？</span><span data-label="研究方法">Cognitive Immunity</span><span data-label="得到什么">按策略统计相邻两轮的评分</span><span data-label="继续查看">查看结果</span></a>
+</div>
+</section>
+<section class="section split">
+<div><p class="kicker">可检查范围</p><h2>哪些记录支持这些判断？</h2></div>
+<div class="body-text"><p>ReflexBench 比较四层问题的平均得分，认知免疫比较相邻两轮的分数。前者不能看出真实行动的成败，后者不能判断错误原因是否相同。</p><p>行动前的证据检查给出的是规则在指定输入上的处理结果。实际执行还取决于授权和现场条件。</p></div>
+</section>
+<section class="section portfolio">
+<div class="section-head"><p class="kicker">论文与代码</p><h2>从结论找到论文、代码与记录</h2></div>
+<div aria-label="论文与代码入口" class="paper-table" role="table">
+<div class="paper-row head" role="row"><span>对象</span><span>论文/页面</span><span>代码</span><span>问题入口</span></div>
+<div class="paper-row" role="row"><span data-label="对象">ReflexBench</span><span data-label="论文/页面"><a href="../../papers/kdd-2026/mian-zhang-kdd-2026-reflexbench.pdf">工作坊原文</a></span><span data-label="代码"><a href="https://github.com/mmjbds/reflexbench">GitHub</a></span><span data-label="问题入口"><a href="https://github.com/mmjbds/reflexbench/issues/new/choose">反馈题目与数据问题</a></span></div>
+<div class="paper-row" role="row"><span data-label="对象">WisdomBench</span><span data-label="论文/页面"><a href="../../benchmarks/wisdombench-failure-learning/">基准说明</a></span><span data-label="代码"><a href="https://github.com/mmjbds/wisdombench">GitHub</a></span><span data-label="问题入口"><a href="https://github.com/mmjbds/wisdombench/issues/new/choose">讨论适用条件</a></span></div>
+<div class="paper-row" role="row"><span data-label="对象">Proof-Carrying Action</span><span data-label="论文/页面"><a href="../../concepts/proof-carrying-action.html">协议说明</a></span><span data-label="代码"><a href="https://github.com/mmjbds/proof-carrying-action">GitHub</a></span><span data-label="问题入口"><a href="https://github.com/mmjbds/proof-carrying-action/issues/new/choose">提交案例或复现问题</a></span></div>
+</div>
+</section>
+<details class="related-nav"><summary>相关资料</summary><a href="../../papers/">论文</a><a href="../../evidence/">证据</a><a href="../../community/">社区</a></details></main>
+<footer class="site-footer"><div><strong>Mian Zhang | Ouroboros Project</strong><span>面向证据约束 AI 系统的公开研究接口。</span></div><div class="footer-links"><a href="../">中文首页</a><a href="../../evidence/">证据</a><a href="../../community/">社区</a><a href="https://github.com/mmjbds">GitHub</a></div><a class="r4ref" href="/zh/demos/">演示资料</a><a class="r4ref" href="/zh/questions/">例题</a></footer>
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2034c57ea32d4ea6b8d882fb2eb2b9c9"}'></script>
 <!-- End Cloudflare Web Analytics -->

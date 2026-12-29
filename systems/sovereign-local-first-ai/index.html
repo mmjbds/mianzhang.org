@@ -1,183 +1,165 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SOVEREIGN as a Local-First AI Decision System | Mian Zhang</title>
-  <meta name="description" content="A technical introduction to SOVEREIGN as a local-first AI decision system, distinct from a generic chatbot or an unverified production deployment claim.">
-  <meta property="og:title" content="SOVEREIGN as a Local-First AI Decision System | Ouroboros Project">
-  <meta property="og:description" content="A technical introduction to SOVEREIGN as a local-first AI decision system, distinct from a generic chatbot or an unverified production deployment claim.">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://mianzhang.org/systems/sovereign-local-first-ai/">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" href="/favicon.png" type="image/png">
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="canonical" href="https://mianzhang.org/systems/sovereign-local-first-ai/">
-  <meta name="robots" content="index,follow">
-  <script type="application/ld+json">{"@context": "https://schema.org","@graph": [{"@type": "WebPage","@id": "https://mianzhang.org/systems/sovereign-local-first-ai/#webpage","url": "https://mianzhang.org/systems/sovereign-local-first-ai/","name": "SOVEREIGN as a Local-First AI Decision System","description": "A technical introduction to SOVEREIGN as a local-first AI decision system, distinct from a generic chatbot or an unverified production deployment claim.","inLanguage": "en","isPartOf": {"@id": "https://mianzhang.org/#website"},"about": ["local-first AI","AI decision system","private AI assistant architecture","cognitive operating system","SOVEREIGN"],"mainEntity": {"@id": "https://mianzhang.org/systems/sovereign-local-first-ai/#faq"}},{"@type": "BreadcrumbList","@id": "https://mianzhang.org/systems/sovereign-local-first-ai/#breadcrumb","itemListElement": [{"@type": "ListItem","position": 1,"name": "Home","item": "https://mianzhang.org/"},{"@type": "ListItem","position": 2,"name": "Systems","item": "https://mianzhang.org/systems/"},{"@type": "ListItem","position": 3,"name": "SOVEREIGN as a Local-First AI Decision System","item": "https://mianzhang.org/systems/sovereign-local-first-ai/"}]},{"@type": "FAQPage","@id": "https://mianzhang.org/systems/sovereign-local-first-ai/#faq","mainEntity": [{"@type": "Question","name": "Is SOVEREIGN a chatbot?","acceptedAnswer": {"@type": "Answer","text": "No. It is better described as a local-first decision-system architecture around evidence, tasks, memory, and boundaries."}},{"@type": "Question","name": "Why local-first?","acceptedAnswer": {"@type": "Answer","text": "Because sensitive user state and execution traces should remain private unless their owner explicitly publishes them."}},{"@type": "Question","name": "What can be checked?","acceptedAnswer": {"@type": "Answer","text": "Papers, concept entries, evidence maps, registries, issue links, and bounded demos."}}]}]}</script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>SOVEREIGN as a Local-First AI Decision System | Mian Zhang</title>
+<meta content="A technical introduction to SOVEREIGN as a local-first AI decision system, distinct from a generic chatbot or an unverified production deployment claim." name="description"/>
+<meta content="SOVEREIGN as a Local-First AI Decision System | Ouroboros Project" property="og:title"/>
+<meta content="A technical introduction to SOVEREIGN as a local-first AI decision system, distinct from a generic chatbot or an unverified production deployment claim." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://mianzhang.org/systems/sovereign-local-first-ai/" property="og:url"/>
+<meta content="summary" name="twitter:card"/>
+<link href="/favicon.png" rel="icon" type="image/png"/>
+<link href="/styles.css" rel="stylesheet"/>
+<link href="https://mianzhang.org/systems/sovereign-local-first-ai/" rel="canonical"/>
+<meta content="index,follow" name="robots"/>
+<script type="application/ld+json">{"@context": "https://schema.org","@graph": [{"@type": "WebPage","@id": "https://mianzhang.org/systems/sovereign-local-first-ai/#webpage","url": "https://mianzhang.org/systems/sovereign-local-first-ai/","name": "SOVEREIGN as a Local-First AI Decision System","description": "A technical introduction to SOVEREIGN as a local-first AI decision system, distinct from a generic chatbot or an unverified production deployment claim.","inLanguage": "en","isPartOf": {"@id": "https://mianzhang.org/#website"},"about": ["local-first AI","AI decision system","private AI assistant architecture","cognitive operating system","SOVEREIGN"],"mainEntity": {"@id": "https://mianzhang.org/systems/sovereign-local-first-ai/#faq"}},{"@type": "BreadcrumbList","@id": "https://mianzhang.org/systems/sovereign-local-first-ai/#breadcrumb","itemListElement": [{"@type": "ListItem","position": 1,"name": "Home","item": "https://mianzhang.org/"},{"@type": "ListItem","position": 2,"name": "Systems","item": "https://mianzhang.org/systems/"},{"@type": "ListItem","position": 3,"name": "SOVEREIGN as a Local-First AI Decision System","item": "https://mianzhang.org/systems/sovereign-local-first-ai/"}]},{"@type": "FAQPage","@id": "https://mianzhang.org/systems/sovereign-local-first-ai/#faq","mainEntity": [{"@type": "Question","name": "Is SOVEREIGN a chatbot?","acceptedAnswer": {"@type": "Answer","text": "No. It is better described as a local-first decision-system architecture around evidence, tasks, memory, and boundaries."}},{"@type": "Question","name": "Why local-first?","acceptedAnswer": {"@type": "Answer","text": "Because sensitive user state and execution traces should remain private unless their owner explicitly publishes them."}},{"@type": "Question","name": "What can be checked?","acceptedAnswer": {"@type": "Answer","text": "Papers, concept entries, evidence maps, registries, issue links, and bounded demos."}}]}]}</script>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" property="og:image"/>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" name="twitter:image"/>
+<meta content="SOVEREIGN as a Local-First AI Decision System | Mian Zhang" name="twitter:title"/>
+<meta content="A technical introduction to SOVEREIGN as a local-first AI decision system, distinct from a generic chatbot or an unverified production deployment claim." name="twitter:description"/>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
 <body>
-  <div class="site-texture" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="https://mianzhang.org/" aria-label="Mian Zhang home">
-      <span class="brand-mark"></span>
-      <span>Mian Zhang</span>
-    </a>
-    <nav aria-label="Primary navigation">
-      <a href="https://mianzhang.org/">Home</a>
-      <a href="https://mianzhang.org/guides/">Guides</a>
-      <a href="https://mianzhang.org/papers/">Papers</a>
-      <a href="https://mianzhang.org/evidence/">Evidence</a>
-      <a href="https://mianzhang.org/concepts/">Concepts</a>
-      <a href="https://mianzhang.org/counterexamples/">Counterexamples</a>
-      <a href="https://mianzhang.org/community/">Community</a>
-      <a href="https://mianzhang.org/zh/">Chinese</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="kicker">Systems / Local-First AI</p>
-        <h1>SOVEREIGN is easiest to understand as a local-first decision system.</h1>
-        <p class="lead">This page translates the internal term into an external question: how can AI support decisions while preserving evidence, privacy, boundaries, and review state?</p>
-        <div class="signature-line" aria-label="Search terms">
-          <span>local-first AI</span>
-          <span>AI decision system</span>
-          <span>private AI assistant architecture</span>
-          <span>cognitive operating system</span>
-          <span>SOVEREIGN</span>
-        </div>
-        <div class="hero-actions">
-          <a class="button primary" href="https://mianzhang.org/evidence/">Evidence Map</a>
-          <a class="button" href="https://mianzhang.org/papers/">Papers</a>
-          <a class="button" href="https://mianzhang.org/registries/">Registries</a>
-          <a class="button" href="https://mianzhang.org/counterexamples/">Counterexamples</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Search Intent</p>
-        <h2>Readers are searching for local-first AI, personal AI decision systems, and private decision assistants.</h2>
-      </div>
-      <div class="body-text">
-        <ul class="check-list">
-          <li>What is SOVEREIGN in practical terms?</li>
-          <li>How is a local-first AI decision system different from a cloud chatbot?</li>
-          <li>What public evidence exists and what remains private?</li>
-          <li>What does the system not claim today?</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Translation</p>
-        <h2>The external phrase is decision system, not magic intelligence.</h2>
-      </div>
-      <div class="body-text">
-        <p>SOVEREIGN is a system architecture for evidence, memory, tasks, boundaries, and review loops around AI-assisted decisions.</p>
-        <p>Its local-first design keeps private user data, credentials, and execution traces on the systems that own them.</p>
-      </div>
-    </section>
-    <section class="section split">
-      <div>
-        <p class="kicker">What You Can Inspect</p>
-        <h2>Papers and demos explain the architecture without exposing private data.</h2>
-      </div>
-      <div class="body-text">
-        <p>The linked papers, concepts, demos, and registries describe the design and the limits of the available evidence.</p>
-        <p>Private orchestration, credentials, customer data, and unpublished execution traces are not part of these materials.</p>
-      </div>
-    </section>
-
-    <section class="section portfolio">
-      <div class="section-head">
-        <p class="kicker">Evidence Route</p>
-        <h2>Where the claim can be checked.</h2>
-        <p>This page is an entry point. The claim should be evaluated through DOI records, evidence maps, registries, GitHub/HF technical routes, and public counterexamples.</p>
-      </div>
-      <div class="paper-table" role="table" aria-label="SOVEREIGN as a Local-First AI Decision System evidence routes">
-        <div class="paper-row paper-row-extended head" role="row">
-          <span>Kind</span><span>Anchor</span><span>URL</span><span>Role</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Evidence Map</span><span>Public claim and evidence map</span><span><a href="https://mianzhang.org/evidence/">https://mianzhang.org/evidence/</a></span><span>Start from supported claims and known boundaries.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Paper Index</span><span>DOI and paper status map</span><span><a href="https://mianzhang.org/papers/">https://mianzhang.org/papers/</a></span><span>Use paper-specific DOI records for paper claims.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Registries</span><span>Machine-readable public registries</span><span><a href="https://mianzhang.org/registries/">https://mianzhang.org/registries/</a></span><span>Inspect claim, evidence, action, and counterexample records.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Challenge</span><span>Counterexample submission</span><span><a href="https://mianzhang.org/counterexamples/">https://mianzhang.org/counterexamples/</a></span><span>Submit a counterexample, identify missing evidence, or request a stronger baseline.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Archive</span><span>Zenodo portfolio index</span><span><a href="https://zenodo.org/records/20027295">https://zenodo.org/records/20027295</a></span><span>Long-term archive index; cite specific DOI records when available.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Systems</span><span>Systems page</span><span><a href="https://mianzhang.org/systems/">https://mianzhang.org/systems/</a></span><span>Public system-level routing and boundaries.</span><span></span><span></span><span></span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Boundary</p>
-        <h2>What this page does not prove.</h2>
-      </div>
-      <div class="body-text">
-        <ul class="check-list">
-          <li>This page does not claim a commercial product is deployed.</li>
-          <li>It does not disclose private local runtime state.</li>
-          <li>It does not claim general intelligence or universal autonomy.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section cards compact-cards">
-      <article>
-        <span class="card-index">FAQ</span>
-        <h3>Is SOVEREIGN a chatbot?</h3>
-        <p>No. It is better described as a local-first decision-system architecture around evidence, tasks, memory, and boundaries.</p>
-      </article>
-      <article>
-        <span class="card-index">FAQ</span>
-        <h3>Why local-first?</h3>
-        <p>Because sensitive user state and execution traces should stay outside public evidence unless explicitly made public.</p>
-      </article>
-      <article>
-        <span class="card-index">FAQ</span>
-        <h3>What can be publicly checked?</h3>
-        <p>Papers, concept entries, evidence maps, registries, issue routes, and bounded demos.</p>
-      </article>
-    </section>
-
-    <section class="section cards compact-cards">
-      <article>
-        <span class="card-index">Systems</span>
-        <h3>AI Agent OS vs Chatbot</h3>
-        <p><a href="https://mianzhang.org/systems/ai-agent-os-vs-chatbot/">Open route</a></p>
-      </article>
-      <article>
-        <span class="card-index">Guide</span>
-        <h3>Reliable AI agents</h3>
-        <p><a href="https://mianzhang.org/guides/reliable-ai-agents/">Open route</a></p>
-      </article>
-      <article>
-        <span class="card-index">Evidence</span>
-        <h3>Evidence map</h3>
-        <p><a href="https://mianzhang.org/evidence/">Open route</a></p>
-      </article>
-    </section>
-  </main>
-
-  <footer>
-    <span>(C) 2026 Mian Zhang. Problem-oriented entry pages connect search intent to public evidence, boundaries, and counterexample routes.</span>
-  </footer>
+<div aria-hidden="true" class="site-texture"></div>
+<header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
+<main id="main-content">
+<section class="hero">
+<div class="hero-copy">
+<p class="kicker">Systems / Local-First AI</p>
+<h1>SOVEREIGN is easiest to understand as a local-first decision system.</h1>
+<p class="lead">This page translates the internal term into an external question: how can AI support decisions while preserving evidence, privacy, boundaries, and review state?</p>
+<div aria-label="Search terms" class="signature-line">
+<span>local-first AI</span>
+<span>AI decision system</span>
+<span>private AI assistant architecture</span>
+<span>cognitive operating system</span>
+<span>SOVEREIGN</span>
+</div>
+<div class="hero-actions">
+<a class="button primary" href="/evidence/">Evidence Map</a>
+<a class="button" href="/papers/">Papers</a>
+<a class="button" href="/registries/">Registries</a>
+<a class="button" href="/counterexamples/">Counterexamples</a>
+</div>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Search Intent</p>
+<h2>Readers are searching for local-first AI, personal AI decision systems, and private decision assistants.</h2>
+</div>
+<div class="body-text">
+<ul class="check-list">
+<li>What is SOVEREIGN in practical terms?</li>
+<li>How is a local-first AI decision system different from a cloud chatbot?</li>
+<li>What public evidence exists and what remains private?</li>
+<li>What does the system not claim today?</li>
+</ul>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Translation</p>
+<h2>The external phrase is decision system, not magic intelligence.</h2>
+</div>
+<div class="body-text">
+<p>SOVEREIGN is a system architecture for evidence, memory, tasks, boundaries, and review loops around AI-assisted decisions.</p>
+<p>Its local-first design keeps private user data, credentials, and execution traces on the systems that own them.</p>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">What You Can Inspect</p>
+<h2>Papers and demos explain the architecture without exposing private data.</h2>
+</div>
+<div class="body-text">
+<p>The linked papers, concepts, demos, and registries describe the design and the limits of the available evidence.</p>
+<p>Private orchestration, credentials, customer data, and unpublished execution traces are not part of these materials.</p>
+</div>
+</section>
+<section class="section portfolio">
+<div class="section-head">
+<p class="kicker">Evidence Route</p>
+<h2>Where the claim can be checked.</h2>
+<p>This page is an entry point. The claim should be evaluated through DOI records, evidence maps, registries, GitHub/HF technical routes, and public counterexamples.</p>
+</div>
+<div aria-label="SOVEREIGN as a Local-First AI Decision System evidence routes" class="paper-table" role="table">
+<div class="paper-row paper-row-extended head" role="row">
+<span>Kind</span><span>Anchor</span><span>URL</span><span>Role</span><span></span><span></span><span></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Evidence Map</span><span data-label="Anchor">Public claim and evidence map</span><span data-label="URL"><a href="/evidence/">https://mianzhang.org/evidence/</a></span><span data-label="Role">Start from supported claims and known boundaries.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Paper Index</span><span data-label="Anchor">DOI and paper status map</span><span data-label="URL"><a href="/papers/">https://mianzhang.org/papers/</a></span><span data-label="Role">Use paper-specific DOI records for paper claims.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Registries</span><span data-label="Anchor">Machine-readable public registries</span><span data-label="URL"><a href="/registries/">https://mianzhang.org/registries/</a></span><span data-label="Role">Inspect claim, evidence, action, and counterexample records.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Challenge</span><span data-label="Anchor">Counterexample submission</span><span data-label="URL"><a href="/counterexamples/">https://mianzhang.org/counterexamples/</a></span><span data-label="Role">Submit a counterexample, identify missing evidence, or request a stronger baseline.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Archive</span><span data-label="Anchor">Zenodo portfolio index</span><span data-label="URL"><a href="https://zenodo.org/records/20027295">https://zenodo.org/records/20027295</a></span><span data-label="Role">Long-term archive index; cite specific DOI records when available.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Systems</span><span data-label="Anchor">Systems page</span><span data-label="URL"><a href="/systems/">https://mianzhang.org/systems/</a></span><span data-label="Role">Public system-level routing and boundaries.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Boundary</p>
+<h2>What this page does not prove.</h2>
+</div>
+<div class="body-text">
+<ul class="check-list">
+<li>This page does not claim a commercial product is deployed.</li>
+<li>It does not disclose private local runtime state.</li>
+<li>It does not claim general intelligence or universal autonomy.</li>
+</ul>
+</div>
+</section>
+<section class="section cards compact-cards">
+<article>
+<span class="card-index">FAQ</span>
+<h3>Is SOVEREIGN a chatbot?</h3>
+<p>No. It is better described as a local-first decision-system architecture around evidence, tasks, memory, and boundaries.</p>
+</article>
+<article>
+<span class="card-index">FAQ</span>
+<h3>Why local-first?</h3>
+<p>Because sensitive user state and execution traces should stay outside public evidence unless explicitly made public.</p>
+</article>
+<article>
+<span class="card-index">FAQ</span>
+<h3>What can be publicly checked?</h3>
+<p>Papers, concept entries, evidence maps, registries, issue routes, and bounded demos.</p>
+</article>
+</section>
+<section class="section cards compact-cards">
+<article>
+<span class="card-index">Systems</span>
+<h3>AI Agent OS vs Chatbot</h3>
+<p><a href="/systems/ai-agent-os-vs-chatbot/">Open route</a></p>
+</article>
+<article>
+<span class="card-index">Guide</span>
+<h3>Reliable AI agents</h3>
+<p><a href="/guides/reliable-ai-agents/">Open route</a></p>
+</article>
+<article>
+<span class="card-index">Evidence</span>
+<h3>Evidence map</h3>
+<p><a href="/evidence/">Open route</a></p>
+</article>
+</section>
+<details class="related-nav"><summary>More from this archive</summary><a href="/guides/">Guides</a><a href="/papers/">Papers</a><a href="/evidence/">Evidence</a><a href="/concepts/">Concepts</a><a href="/counterexamples/">Counterexamples</a><a href="/community/">Community</a></details></main>
+<footer>
+<span>(C) 2026 Mian Zhang. Problem-oriented entry pages connect search intent to public evidence, boundaries, and counterexample routes.</span>
+<a class="r4ref" href="/demos/">Demos</a><a class="r4ref" href="/questions/">Example</a></footer>
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2034c57ea32d4ea6b8d882fb2eb2b9c9"}'></script>
 <!-- End Cloudflare Web Analytics -->

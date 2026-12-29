@@ -1,89 +1,74 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Guides | Mian Zhang</title>
-  <meta name="description" content="Problem-oriented guides for reliable AI agents, grounding, fallback, and bounded self-improvement.">
-  <meta property="og:title" content="Guides | Ouroboros Project">
-  <meta property="og:description" content="Problem-oriented guides for reliable AI agents, grounding, fallback, and bounded self-improvement.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://mianzhang.org/guides/">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" href="/favicon.png" type="image/png">
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="canonical" href="https://mianzhang.org/guides/">
-  <meta name="robots" content="index,follow">
-  <script type="application/ld+json">{"@context": "https://schema.org","@type": "CollectionPage","name": "Guides","description": "Problem-oriented guides for reliable AI agents, grounding, fallback, and bounded self-improvement.","url": "https://mianzhang.org/guides/","isPartOf": {"@id": "https://mianzhang.org/#website"}}</script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Guides | Mian Zhang</title>
+<meta content="Problem-oriented guides for reliable AI agents, grounding, fallback, and bounded self-improvement." name="description"/>
+<meta content="Guides | Ouroboros Project" property="og:title"/>
+<meta content="Problem-oriented guides for reliable AI agents, grounding, fallback, and bounded self-improvement." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://mianzhang.org/guides/" property="og:url"/>
+<meta content="summary" name="twitter:card"/>
+<link href="/favicon.png" rel="icon" type="image/png"/>
+<link href="/styles.css" rel="stylesheet"/>
+<link href="https://mianzhang.org/guides/" rel="canonical"/>
+<meta content="index,follow" name="robots"/>
+<script type="application/ld+json">{"@context": "https://schema.org","@type": "CollectionPage","name": "Guides","description": "Problem-oriented guides for reliable AI agents, grounding, fallback, and bounded self-improvement.","url": "https://mianzhang.org/guides/","isPartOf": {"@id": "https://mianzhang.org/#website"}}</script>
+<link href="/assets/folio.css" rel="stylesheet"/><meta content="https://mianzhang.org/assets/archive-share.jpg" property="og:image"/>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" name="twitter:image"/>
+<meta content="Guides | Mian Zhang" name="twitter:title"/>
+<meta content="Problem-oriented guides for reliable AI agents, grounding, fallback, and bounded self-improvement." name="twitter:description"/>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
 <body>
-  <div class="site-texture" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="https://mianzhang.org/" aria-label="Mian Zhang home">
-      <span class="brand-mark"></span>
-      <span>Mian Zhang</span>
-    </a>
-    <nav aria-label="Primary navigation">
-      <a href="https://mianzhang.org/">Home</a>
-      <a href="https://mianzhang.org/guides/">Guides</a>
-      <a href="https://mianzhang.org/papers/">Papers</a>
-      <a href="https://mianzhang.org/evidence/">Evidence</a>
-      <a href="https://mianzhang.org/concepts/">Concepts</a>
-      <a href="https://mianzhang.org/counterexamples/">Counterexamples</a>
-      <a href="https://mianzhang.org/community/">Community</a>
-      <a href="https://mianzhang.org/zh/">Chinese</a>
-    </nav>
-  </header>
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="kicker">Problem-Oriented Entry Points</p>
-        <h1>Guides</h1>
-        <p class="lead">Problem-oriented guides for reliable AI agents, grounding, fallback, and bounded self-improvement.</p>
-      </div>
-    </section>
-    <section class="section cards compact-cards">
-      <article>
-        <span class="card-index">Guides</span>
-        <h3>How to Make AI Agents Reliable Before They Act</h3>
-        <p>A practical guide to reliable AI agents, deterministic fallbacks, refusal boundaries, evidence gates, and proof before autonomous action.</p>
-        <p><a href="https://mianzhang.org/guides/reliable-ai-agents/">Open page</a></p>
-      </article>
-      <article>
-        <span class="card-index">Guides</span>
-        <h3>AI Hallucination Is Not the Only Problem</h3>
-        <p>A grounded explanation of AI hallucination, self-certification failure, external evidence, unresolved states, and why confident answers are not enough.</p>
-        <p><a href="https://mianzhang.org/guides/ai-self-certification-grounding/">Open page</a></p>
-      </article>
-      <article>
-        <span class="card-index">Guides</span>
-        <h3>Bounded Self-Improving AI Agents</h3>
-        <p>How to discuss self-improving AI agents without ignoring boundaries, drift, review state, and proof limits.</p>
-        <p><a href="https://mianzhang.org/guides/bounded-self-improving-ai-agents/">Open page</a></p>
-      </article>
-    </section>
-
-    <section class="section cards compact-cards">
-      <article>
-        <span class="card-index">New</span>
-        <h3>AI Agent Hallucination Risk Before Tool Use</h3>
-        <p><a href="https://mianzhang.org/guides/ai-agent-hallucination-risk/">Open route</a></p>
-      </article>
-      <article>
-        <span class="card-index">New</span>
-        <h3>RAG Grounding vs AI Self-Certification</h3>
-        <p><a href="https://mianzhang.org/guides/rag-grounding-vs-self-certification/">Open route</a></p>
-      </article>
-    </section>
-
-
-
-
-<!-- research-paths-20260910 --><section class="section research-paths"><div class="section-head"><p class="kicker">Research paths</p><h2>A question, a method, something you can inspect.</h2></div><article><h3>Can an answer change the situation it describes?</h3><p>ReflexBench compares observer-participant reasoning across four observer-depth levels. The public browser contains 20 scenarios; its orientation receipt is not an automated benchmark score.</p><div class="hero-actions"><a class="text-link" href="/ai-agent-reliability/">Method</a><a class="text-link" href="/papers/kdd-2026/">Papers & evidence</a><a class="text-link" href="/demos/reflexbench-observer-depth/">Inspect the public example</a><a class="text-link" href="https://github.com/mmjbds/reflexbench">Code & version history</a></div></article><article><h3>Does feedback reduce repeated mistakes?</h3><p>WisdomBench examines failure and feedback over repeated episodes. Check the released task protocol, scoring and run evidence before interpreting improvement as general learning.</p><div class="hero-actions"><a class="text-link" href="/benchmarks/wisdombench-failure-learning/">Method</a><a class="text-link" href="/papers/">Papers & evidence</a><a class="text-link" href="/evidence/">Inspect the public example</a><a class="text-link" href="https://github.com/mmjbds/wisdombench">Code & version history</a></div></article><article><h3>What must be checked before an agent acts?</h3><p>Proof-Carrying Action separates evidence and permission from fluent answers. The mini gate illustrates ACT, WAIT, QUERY and REFUSE; passing it does not certify a deployed system.</p><div class="hero-actions"><a class="text-link" href="/concepts/proof-carrying-action.html">Method</a><a class="text-link" href="/evidence/">Papers & evidence</a><a class="text-link" href="/demos/proof-action-mini/">Inspect the public example</a><a class="text-link" href="https://github.com/mmjbds/proof-carrying-action">Code & version history</a></div></article><p>Read the linked artifact version and claim scope together. Public archives and our own repositories provide inspectable material, not independent validation of commercial products.</p></section><!-- /research-paths-20260910 -->
-</main>
-  <footer>
-    <span>(C) 2026 Mian Zhang. Search-intent pages are routed back to evidence, boundaries, and public challenge paths.</span>
-  </footer>
+<div aria-hidden="true" class="site-texture"></div>
+<header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
+<main id="main-content">
+<section class="hero">
+<div class="hero-copy">
+<p class="kicker">Problem-Oriented Entry Points</p>
+<h1>Guides</h1>
+<p class="lead">Problem-oriented guides for reliable AI agents, grounding, fallback, and bounded self-improvement.</p>
+</div>
+</section>
+<section class="section cards compact-cards">
+<article>
+<span class="card-index">Guides</span>
+<h3>How to Make AI Agents Reliable Before They Act</h3>
+<p>A practical guide to reliable AI agents, deterministic fallbacks, refusal boundaries, evidence gates, and proof before autonomous action.</p>
+<p><a href="/guides/reliable-ai-agents/">Open page</a></p>
+</article>
+<article>
+<span class="card-index">Guides</span>
+<h3>AI Hallucination Is Not the Only Problem</h3>
+<p>A grounded explanation of AI hallucination, self-certification failure, external evidence, unresolved states, and why confident answers are not enough.</p>
+<p><a href="/guides/ai-self-certification-grounding/">Open page</a></p>
+</article>
+<article>
+<span class="card-index">Guides</span>
+<h3>Bounded Self-Improving AI Agents</h3>
+<p>How to discuss self-improving AI agents without ignoring boundaries, drift, review state, and proof limits.</p>
+<p><a href="/guides/bounded-self-improving-ai-agents/">Open page</a></p>
+</article>
+</section>
+<section class="section cards compact-cards">
+<article>
+<span class="card-index">New</span>
+<h3>AI Agent Hallucination Risk Before Tool Use</h3>
+<p><a href="/guides/ai-agent-hallucination-risk/">Open route</a></p>
+</article>
+<article>
+<span class="card-index">New</span>
+<h3>RAG Grounding vs AI Self-Certification</h3>
+<p><a href="/guides/rag-grounding-vs-self-certification/">Open route</a></p>
+</article>
+</section>
+<!-- research-paths-20260910 --><section class="section research-paths"><div class="section-head"><p class="kicker">Research paths</p><h2>A question, a method, something you can inspect.</h2></div><article><h3>Can an answer change the situation it describes?</h3><p>ReflexBench compares observer-participant reasoning across four observer-depth levels. The public browser contains 20 scenarios; its orientation receipt is not an automated benchmark score.</p><div class="hero-actions"><a class="text-link" href="/ai-agent-reliability/">Method</a><a class="text-link" href="/papers/kdd-2026/">Papers &amp; evidence</a><a class="text-link" href="/papers/kdd-2026/#table-8">Table 8</a><a class="text-link" href="https://github.com/mmjbds/reflexbench">Code &amp; version history</a></div></article><article><h3>Does feedback reduce repeated mistakes?</h3><p>WisdomBench examines failure and feedback over repeated episodes. Check the released task protocol, scoring and run evidence before interpreting improvement as general learning.</p><div class="hero-actions"><a class="text-link" href="/benchmarks/wisdombench-failure-learning/">Method</a><a class="text-link" href="/papers/">Papers &amp; evidence</a><a class="text-link" href="https://github.com/mmjbds/wisdombench">Code &amp; version history</a></div></article><article><h3>What must be checked before an agent acts?</h3><p>Proof-Carrying Action separates evidence and permission from fluent answers. The mini gate illustrates ACT, WAIT, QUERY and REFUSE; passing it does not certify a deployed system.</p><div class="hero-actions"><a class="text-link" href="/concepts/proof-carrying-action.html">Method</a><a class="text-link" href="/evidence/">Papers &amp; evidence</a><a class="text-link" href="https://github.com/mmjbds/proof-carrying-action">Code &amp; version history</a></div></article><p>Read the linked artifact version and claim scope together. Public archives and our own repositories provide inspectable material, not independent validation of commercial products.</p></section><!-- /research-paths-20260910 -->
+<details class="related-nav"><summary>More from this archive</summary><a href="/guides/">Guides</a><a href="/papers/">Papers</a><a href="/evidence/">Evidence</a><a href="/concepts/">Concepts</a><a href="/counterexamples/">Counterexamples</a><a href="/community/">Community</a></details></main>
+<footer>
+<span>(C) 2026 Mian Zhang. Search-intent pages are routed back to evidence, boundaries, and public challenge paths.</span>
+<a class="r4ref" href="/demos/">Demos</a><a class="r4ref" href="/questions/">Example</a></footer>
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2034c57ea32d4ea6b8d882fb2eb2b9c9"}'></script>
 <!-- End Cloudflare Web Analytics -->

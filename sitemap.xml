@@ -2,11 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mianzhang.org/</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mianzhang.org/ai-agent-reliability/</loc>
     <lastmod>2026-08-16</lastmod>
+  </url>
+  <url>
+    <loc>https://mianzhang.org/archive/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mianzhang.org/benchmarks/</loc>
@@ -82,11 +86,11 @@
   </url>
   <url>
     <loc>https://mianzhang.org/demos/</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mianzhang.org/demos/annual-report-traceability/</loc>
-    <lastmod></lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mianzhang.org/demos/proof-action-mini/</loc>
@@ -146,7 +150,7 @@
   </url>
   <url>
     <loc>https://mianzhang.org/evidence/</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mianzhang.org/evidence/how-to-read-ai-evidence-map/</loc>
@@ -194,11 +198,11 @@
   </url>
   <url>
     <loc>https://mianzhang.org/open-source/</loc>
-    <lastmod>2026-06-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mianzhang.org/papers/</loc>
-    <lastmod>2026-06-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mianzhang.org/papers/kdd-2026/</loc>
@@ -206,7 +210,7 @@
   </url>
   <url>
     <loc>https://mianzhang.org/press/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mianzhang.org/press/kdd-2026-two-workshop-papers.html</loc>
@@ -513,6 +517,10 @@
     <lastmod>2026-08-27</lastmod>
   </url>
   <url>
+    <loc>https://mianzhang.org/questions/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
     <loc>https://mianzhang.org/registries/</loc>
     <lastmod>2026-06-19</lastmod>
   </url>
@@ -550,7 +558,7 @@
   </url>
   <url>
     <loc>https://mianzhang.org/start-here/</loc>
-    <lastmod>2026-06-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mianzhang.org/systems/</loc>
@@ -570,7 +578,7 @@
   </url>
   <url>
     <loc>https://mianzhang.org/zh/</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mianzhang.org/zh/ai-agent-reliability/</loc>
@@ -585,16 +593,20 @@
     <lastmod>2026-08-16</lastmod>
   </url>
   <url>
+    <loc>https://mianzhang.org/zh/archive/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
     <loc>https://mianzhang.org/zh/community/</loc>
     <lastmod>2026-08-27</lastmod>
   </url>
   <url>
     <loc>https://mianzhang.org/zh/demos/</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mianzhang.org/zh/demos/annual-report-traceability/</loc>
-    <lastmod></lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mianzhang.org/zh/embodied-ai-failure-learning/</loc>
@@ -603,6 +615,10 @@
   <url>
     <loc>https://mianzhang.org/zh/kdd-2026-two-workshop-papers/</loc>
     <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://mianzhang.org/zh/questions/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mianzhang.org/zh/reliable-action.html</loc>

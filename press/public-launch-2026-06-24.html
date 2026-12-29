@@ -1,145 +1,124 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Proof-Honesty Pair v1, 2026-06-24 | Mian Zhang</title>
-  <meta name="description" content="A public proof review object linking proof claim, assumptions, covered result, not-covered result, failure cases, registry route, and review status.">
-  <meta property="og:title" content="Proof-Honesty Pair v1 | Ouroboros Project">
-  <meta property="og:description" content="A public proof review object linking proof claim, assumptions, covered result, not-covered result, failure cases, registry route, and review status.">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://mianzhang.org/press/public-launch-2026-06-24.html">
-  <meta property="og:image" content="https://mianzhang.org/assets/proof-honesty-pair-square-20260624.png">
-  <meta property="og:image:alt" content="Proof-Honesty Pair v1 public evidence visual.">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="1024">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Proof-Honesty Pair v1">
-  <meta name="twitter:description" content="A public proof review object linking proof claim, assumptions, covered result, not-covered result, failure cases, registry route, and review status.">
-  <meta name="twitter:image" content="https://mianzhang.org/assets/proof-honesty-pair-square-20260624.png">
-  <meta name="twitter:image:alt" content="Proof-Honesty Pair v1 public evidence visual.">
-  <link rel="icon" href="../favicon.png" type="image/png">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="canonical" href="https://mianzhang.org/press/public-launch-2026-06-24.html">
-  <meta name="robots" content="index,follow">
-  <script type="application/ld+json">{"@context": "https://schema.org","@type": "Article","headline": "Proof-Honesty Pair v1","description": "A public proof review object linking proof claim, assumptions, covered result, not-covered result, failure cases, registry route, and review status.","datePublished": "2026-06-24","dateModified": "2026-06-24","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-06-24.html","image": "https://mianzhang.org/assets/proof-honesty-pair-square-20260624.png","about": ["proof_claim","assumptions","failure_cases","review_status","claim_boundary","technical_due_diligence"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Proof-Honesty Pair v1, 2026-06-24 | Mian Zhang</title>
+<meta content="A public proof review object linking proof claim, assumptions, covered result, not-covered result, failure cases, registry route, and review status." name="description"/>
+<meta content="Proof-Honesty Pair v1 | Ouroboros Project" property="og:title"/>
+<meta content="A public proof review object linking proof claim, assumptions, covered result, not-covered result, failure cases, registry route, and review status." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://mianzhang.org/press/public-launch-2026-06-24.html" property="og:url"/>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" property="og:image"/>
+<meta content="Mian Zhang · Research archive" property="og:image:alt"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Proof-Honesty Pair v1" name="twitter:title"/>
+<meta content="A public proof review object linking proof claim, assumptions, covered result, not-covered result, failure cases, registry route, and review status." name="twitter:description"/>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" name="twitter:image"/>
+<meta content="Mian Zhang · Research archive" name="twitter:image:alt"/>
+<link href="../favicon.png" rel="icon" type="image/png"/>
+<link href="../styles.css" rel="stylesheet"/>
+<link href="https://mianzhang.org/press/public-launch-2026-06-24.html" rel="canonical"/>
+<meta content="index,follow" name="robots"/>
+<script type="application/ld+json">{"@context": "https://schema.org","@type": "Article","headline": "Proof-Honesty Pair v1","description": "A public proof review object linking proof claim, assumptions, covered result, not-covered result, failure cases, registry route, and review status.","datePublished": "2026-06-24","dateModified": "2026-06-24","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-06-24.html","image": "https://mianzhang.org/assets/proof-honesty-pair-square-20260624.png","about": ["proof_claim","assumptions","failure_cases","review_status","claim_boundary","technical_due_diligence"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
 <body>
-  <div class="site-texture" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="https://mianzhang.org/index.html" aria-label="Mian Zhang home">
-      <span class="brand-mark"></span>
-      <span>Mian Zhang</span>
-    </a>
-    <nav aria-label="Primary navigation">
-      <a href="https://mianzhang.org/index.html">Home</a>
-      <a href="https://mianzhang.org/papers/index.html">Papers</a>
-      <a href="https://mianzhang.org/evidence/index.html">Evidence</a>
-      <a href="https://mianzhang.org/concepts/index.html">Concepts</a>
-      <a href="https://mianzhang.org/technology/index.html">Technology</a>
-      <a href="https://mianzhang.org/counterexamples/index.html">Counterexamples</a>
-      <a href="https://mianzhang.org/systems/index.html">Systems</a>
-      <a href="https://mianzhang.org/zh/">Chinese</a>
-      <a href="https://mianzhang.org/open-source/index.html">Open Source</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero article-hero">
-      <div class="hero-copy">
-        <p class="kicker">Public Release - 2026-06-24</p>
-        <h1>A proof is honest only when its uncovered surface is visible.</h1>
-        <p class="lead">Artifact: proof_honesty_pair_v1. This note pairs the proof claim with its assumptions, covered result, not-covered surface, failure cases, registry route, and review status.</p>
-        <div class="signature-line" aria-label="proof_honesty_pair_v1 fields">
-          <span>proof_claim</span>
-          <span>assumptions</span>
-          <span>covered_result</span>
-          <span>not_covered</span>
-          <span>failure_cases</span>
-          <span>registry_route</span>
-          <span>review_status</span>
-        </div>
-        <div class="hero-actions">
-          <a class="button primary" href="https://mianzhang.org/evidence/index.html">Evidence Map</a>
-          <a class="button" href="https://mianzhang.org/registries/index.html">Registries</a>
-          <a class="button" href="https://mianzhang.org/boundaries/index.html">Boundaries</a>
-          <a class="button" href="https://mianzhang.org/counterexamples/index.html">Counterexamples</a>
-        </div>
-      </div>
-      <figure class="hero-visual">
-        <img src="../assets/proof-honesty-pair-square-20260624.png" alt="Proof-Honesty Pair v1 public evidence visual.">
-      </figure>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Artifact</p>
-        <h2>The proof and its non-proof must travel together.</h2>
-      </div>
-      <div class="body-text">
-        <p>This object treats proof as a bounded claim, not a social credential. A proof is useful only when the reader can see what it proves, which assumptions it requires, and what it explicitly does not certify.</p>
-      </div>
-    </section>
-
-    <section class="section split reverse">
-      <figure class="feature-visual">
-        <img src="../assets/assumptions-covered-result-20260624.png" alt="Assumptions are not fine print.">
-      </figure>
-      <div class="body-text">
-        <p class="kicker">Assumptions</p>
-        <h2>Assumptions are not fine print.</h2>
-        <p>The assumptions field is part of the proof surface. If a deployment, dataset, agent workflow, robot, market, or organizational process falls outside those assumptions, the proof does not silently extend to cover it.</p>
-      </div>
-    </section>
-
-    <section class="section split reverse">
-      <figure class="feature-visual">
-        <img src="../assets/registry-review-status-20260624.png" alt="A proof does not certify deployment by osmosis.">
-      </figure>
-      <div class="body-text">
-        <p class="kicker">Review</p>
-        <h2>A proof does not certify deployment by osmosis.</h2>
-        <p>The registry route and review status separate a valid argument from a full-system reliability claim. A proof can support a stated result while still leaving honesty, implementation, monitoring, and production safety unresolved.</p>
-      </div>
-    </section>
-
-    <section class="section cards compact-cards">
-      <article>
-        <span class="card-index">1</span>
-        <h3>proof_claim</h3>
-        <p>The formal or technical claim that the proof is allowed to support.</p>
-      </article>
-      <article>
-        <span class="card-index">2</span>
-        <h3>assumptions</h3>
-        <p>The assumptions under which the proof is valid and outside of which it stops.</p>
-      </article>
-      <article>
-        <span class="card-index">3</span>
-        <h3>covered_result</h3>
-        <p>The result that is actually covered by the proof.</p>
-      </article>
-      <article>
-        <span class="card-index">4</span>
-        <h3>not_covered</h3>
-        <p>The result, deployment condition, or system claim not established by the proof.</p>
-      </article>
-      <article>
-        <span class="card-index">5</span>
-        <h3>failure_cases</h3>
-        <p>The cases where the proof would be misread, misapplied, or overextended.</p>
-      </article>
-      <article>
-        <span class="card-index">6</span>
-        <h3>review_status</h3>
-        <p>The present review state: draft, checked, challenged, revised, or retired.</p>
-      </article>
-    </section>
-  </main>
-
-  <footer>
-    <span>(C) 2026 Mian Zhang. Public evidence notes for Wisdom Science and the Ouroboros Project.</span>
-  </footer>
+<div aria-hidden="true" class="site-texture"></div>
+<header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
+<main id="main-content">
+<section class="hero article-hero">
+<div class="hero-copy">
+<p class="kicker">Public Release - 2026-06-24</p>
+<aside class="rc-record">Historical record · 2026-06-24</aside><h1>A proof is honest only when its uncovered surface is visible.</h1>
+<p class="lead">Artifact: proof_honesty_pair_v1. This note pairs the proof claim with its assumptions, covered result, not-covered surface, failure cases, registry route, and review status.</p>
+<div aria-label="proof_honesty_pair_v1 fields" class="signature-line">
+<span>Proof claim</span>
+<span>assumptions</span>
+<span>Covered result</span>
+<span>Not covered</span>
+<span>Failure cases</span>
+<span>Registry route</span>
+<span>Review status</span>
+</div>
+<div class="hero-actions">
+<a class="button primary" href="/evidence/index.html">Evidence Map</a>
+<a class="button" href="/registries/index.html">Registries</a>
+<a class="button" href="/boundaries/index.html">Boundaries</a>
+<a class="button" href="/counterexamples/index.html">Counterexamples</a>
+</div>
+</div>
+<figure class="hero-visual">
+<a href="../assets/proof-honesty-pair-square-20260624.png"><img alt="Proof-Honesty Pair v1 public evidence visual." height="1024" loading="lazy" src="../assets/proof-honesty-pair-square-20260624.png" width="1024"/></a>
+</figure>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Artifact</p>
+<h2>The proof and its non-proof must travel together.</h2>
+</div>
+<div class="body-text">
+<p>This object treats proof as a bounded claim, not a social credential. A proof is useful only when the reader can see what it proves, which assumptions it requires, and what it explicitly does not certify.</p>
+</div>
+</section>
+<section class="section split reverse">
+<figure class="feature-visual">
+<a href="../assets/assumptions-covered-result-20260624.png"><img alt="Assumptions are not fine print." height="1024" loading="lazy" src="../assets/assumptions-covered-result-20260624.png" width="1024"/></a>
+</figure>
+<div class="body-text">
+<p class="kicker">Assumptions</p>
+<h2>Assumptions are not fine print.</h2>
+<p>The assumptions field is part of the proof surface. If a deployment, dataset, agent workflow, robot, market, or organizational process falls outside those assumptions, the proof does not silently extend to cover it.</p>
+</div>
+</section>
+<section class="section split reverse">
+<figure class="feature-visual">
+<a href="../assets/registry-review-status-20260624.png"><img alt="A proof does not certify deployment by osmosis." height="1024" loading="lazy" src="../assets/registry-review-status-20260624.png" width="1024"/></a>
+</figure>
+<div class="body-text">
+<p class="kicker">Review</p>
+<h2>A proof does not certify deployment by osmosis.</h2>
+<p>The registry route and review status separate a valid argument from a full-system reliability claim. A proof can support a stated result while still leaving honesty, implementation, monitoring, and production safety unresolved.</p>
+</div>
+</section>
+<section class="section cards compact-cards">
+<article>
+<span class="card-index">1</span>
+<h3>Proof claim</h3>
+<p>The formal or technical claim that the proof is allowed to support.</p>
+</article>
+<article>
+<span class="card-index">2</span>
+<h3>assumptions</h3>
+<p>The assumptions under which the proof is valid and outside of which it stops.</p>
+</article>
+<article>
+<span class="card-index">3</span>
+<h3>Covered result</h3>
+<p>The result that is actually covered by the proof.</p>
+</article>
+<article>
+<span class="card-index">4</span>
+<h3>Not covered</h3>
+<p>The result, deployment condition, or system claim not established by the proof.</p>
+</article>
+<article>
+<span class="card-index">5</span>
+<h3>Failure cases</h3>
+<p>The cases where the proof would be misread, misapplied, or overextended.</p>
+</article>
+<article>
+<span class="card-index">6</span>
+<h3>Review status</h3>
+<p>The present review state: draft, checked, challenged, revised, or retired.</p>
+</article>
+</section>
+<details class="related-nav"><summary>More from this archive</summary><a href="/papers/index.html">Papers</a><a href="/evidence/index.html">Evidence</a><a href="/concepts/index.html">Concepts</a><a href="/technology/index.html">Technology</a><a href="/counterexamples/index.html">Counterexamples</a><a href="/systems/index.html">Systems</a><a href="/open-source/index.html">Open Source</a></details><nav aria-label="Related research" class="rc-path"><a href="/#portfolio">Findings</a><a href="/#research">Open questions</a></nav></main>
+<footer>
+<span>(C) 2026 Mian Zhang. Public evidence notes for Wisdom Science and the Ouroboros Project.</span>
+<a class="r4ref" href="/demos/">Demos</a><a class="r4ref" href="/questions/">Example</a></footer>
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2034c57ea32d4ea6b8d882fb2eb2b9c9"}'></script>
 <!-- End Cloudflare Web Analytics -->

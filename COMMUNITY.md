@@ -27,7 +27,7 @@ Useful first contributions include a concrete research question, a documentation
 
 ### Partner
 
-Research groups and product teams may propose a bounded evaluation or design-partner problem. Start with a public, non-confidential problem statement in Discussions, or use the private route in [.github/SUPPORT.md](.github/SUPPORT.md) when the first message cannot be public.
+Research groups and product teams may propose a bounded evaluation or design-partner problem. Start with a public, non-confidential problem statement in Discussions, or use the private route in [.github/SUPPORT.md](https://github.com/mmjbds/mianzhang.org/blob/3e21e10af32cab3ca6ba6a9b3c03d07cc22f04de/.github/SUPPORT.md) when the first message cannot be public.
 
 ## Contribution Ladder
 

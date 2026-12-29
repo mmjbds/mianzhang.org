@@ -1,184 +1,166 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>No Trade Without Proof | Mian Zhang</title>
-  <meta name="description" content="A bounded explanation of AI trading risk controls, no-proof no-trade gates, trace requirements, and why this is not financial advice.">
-  <meta property="og:title" content="No Trade Without Proof | Ouroboros Project">
-  <meta property="og:description" content="A bounded explanation of AI trading risk controls, no-proof no-trade gates, trace requirements, and why this is not financial advice.">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://mianzhang.org/finance/no-trade-without-proof/">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" href="/favicon.png" type="image/png">
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="canonical" href="https://mianzhang.org/finance/no-trade-without-proof/">
-  <meta name="robots" content="index,follow">
-  <script type="application/ld+json">{"@context": "https://schema.org","@graph": [{"@type": "WebPage","@id": "https://mianzhang.org/finance/no-trade-without-proof/#webpage","url": "https://mianzhang.org/finance/no-trade-without-proof/","name": "No Trade Without Proof","description": "A bounded explanation of AI trading risk controls, no-proof no-trade gates, trace requirements, and why this is not financial advice.","inLanguage": "en","isPartOf": {"@id": "https://mianzhang.org/#website"},"about": ["AI trading risk","AI trading bot risk","automated trading guardrails","no trade without proof","AI trading system risk controls","financial AI safety"],"mainEntity": {"@id": "https://mianzhang.org/finance/no-trade-without-proof/#faq"}},{"@type": "BreadcrumbList","@id": "https://mianzhang.org/finance/no-trade-without-proof/#breadcrumb","itemListElement": [{"@type": "ListItem","position": 1,"name": "Home","item": "https://mianzhang.org/"},{"@type": "ListItem","position": 2,"name": "Finance","item": "https://mianzhang.org/finance/"},{"@type": "ListItem","position": 3,"name": "No Trade Without Proof","item": "https://mianzhang.org/finance/no-trade-without-proof/"}]},{"@type": "FAQPage","@id": "https://mianzhang.org/finance/no-trade-without-proof/#faq","mainEntity": [{"@type": "Question","name": "Does this describe a live trading product?","acceptedAnswer": {"@type": "Answer","text": "No. It describes a public evidence boundary for high-risk action claims."}},{"@type": "Question","name": "What is the core rule?","acceptedAnswer": {"@type": "Answer","text": "No trade without proof, authority, scope, trace, and refusal route."}},{"@type": "Question","name": "What is the strongest challenge?","acceptedAnswer": {"@type": "Answer","text": "Find a claim where a suggestion, simulation, or test trace is presented as live trading evidence."}}]}]}</script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>No Trade Without Proof | Mian Zhang</title>
+<meta content="A bounded explanation of AI trading risk controls, no-proof no-trade gates, trace requirements, and why this is not financial advice." name="description"/>
+<meta content="No Trade Without Proof | Ouroboros Project" property="og:title"/>
+<meta content="A bounded explanation of AI trading risk controls, no-proof no-trade gates, trace requirements, and why this is not financial advice." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://mianzhang.org/finance/no-trade-without-proof/" property="og:url"/>
+<meta content="summary" name="twitter:card"/>
+<link href="/favicon.png" rel="icon" type="image/png"/>
+<link href="/styles.css" rel="stylesheet"/>
+<link href="https://mianzhang.org/finance/no-trade-without-proof/" rel="canonical"/>
+<meta content="index,follow" name="robots"/>
+<script type="application/ld+json">{"@context": "https://schema.org","@graph": [{"@type": "WebPage","@id": "https://mianzhang.org/finance/no-trade-without-proof/#webpage","url": "https://mianzhang.org/finance/no-trade-without-proof/","name": "No Trade Without Proof","description": "A bounded explanation of AI trading risk controls, no-proof no-trade gates, trace requirements, and why this is not financial advice.","inLanguage": "en","isPartOf": {"@id": "https://mianzhang.org/#website"},"about": ["AI trading risk","AI trading bot risk","automated trading guardrails","no trade without proof","AI trading system risk controls","financial AI safety"],"mainEntity": {"@id": "https://mianzhang.org/finance/no-trade-without-proof/#faq"}},{"@type": "BreadcrumbList","@id": "https://mianzhang.org/finance/no-trade-without-proof/#breadcrumb","itemListElement": [{"@type": "ListItem","position": 1,"name": "Home","item": "https://mianzhang.org/"},{"@type": "ListItem","position": 2,"name": "Finance","item": "https://mianzhang.org/finance/"},{"@type": "ListItem","position": 3,"name": "No Trade Without Proof","item": "https://mianzhang.org/finance/no-trade-without-proof/"}]},{"@type": "FAQPage","@id": "https://mianzhang.org/finance/no-trade-without-proof/#faq","mainEntity": [{"@type": "Question","name": "Does this describe a live trading product?","acceptedAnswer": {"@type": "Answer","text": "No. It describes a public evidence boundary for high-risk action claims."}},{"@type": "Question","name": "What is the core rule?","acceptedAnswer": {"@type": "Answer","text": "No trade without proof, authority, scope, trace, and refusal route."}},{"@type": "Question","name": "What is the strongest challenge?","acceptedAnswer": {"@type": "Answer","text": "Find a claim where a suggestion, simulation, or test trace is presented as live trading evidence."}}]}]}</script>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" property="og:image"/>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" name="twitter:image"/>
+<meta content="No Trade Without Proof | Mian Zhang" name="twitter:title"/>
+<meta content="A bounded explanation of AI trading risk controls, no-proof no-trade gates, trace requirements, and why this is not financial advice." name="twitter:description"/>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
 <body>
-  <div class="site-texture" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="https://mianzhang.org/" aria-label="Mian Zhang home">
-      <span class="brand-mark"></span>
-      <span>Mian Zhang</span>
-    </a>
-    <nav aria-label="Primary navigation">
-      <a href="https://mianzhang.org/">Home</a>
-      <a href="https://mianzhang.org/guides/">Guides</a>
-      <a href="https://mianzhang.org/papers/">Papers</a>
-      <a href="https://mianzhang.org/evidence/">Evidence</a>
-      <a href="https://mianzhang.org/concepts/">Concepts</a>
-      <a href="https://mianzhang.org/counterexamples/">Counterexamples</a>
-      <a href="https://mianzhang.org/community/">Community</a>
-      <a href="https://mianzhang.org/zh/">Chinese</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="kicker">Finance / AI Trading Risk</p>
-        <h1>An AI trading system should not turn confidence into an order.</h1>
-        <p class="lead">This page explains the risk-control idea behind no-trade-without-proof: evidence, authority, trace, scope, and refusal before high-risk financial action.</p>
-        <div class="signature-line" aria-label="Search terms">
-          <span>AI trading risk</span>
-          <span>AI trading bot risk</span>
-          <span>automated trading guardrails</span>
-          <span>no trade without proof</span>
-          <span>AI trading system risk controls</span>
-          <span>financial AI safety</span>
-        </div>
-        <div class="hero-actions">
-          <a class="button primary" href="https://mianzhang.org/evidence/">Evidence Map</a>
-          <a class="button" href="https://mianzhang.org/papers/">Papers</a>
-          <a class="button" href="https://mianzhang.org/registries/">Registries</a>
-          <a class="button" href="https://mianzhang.org/counterexamples/">Counterexamples</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Search Intent</p>
-        <h2>Readers are searching for AI trading guardrails, automated trading risk, and proof before execution.</h2>
-      </div>
-      <div class="body-text">
-        <ul class="check-list">
-          <li>Why should an AI trading system refuse to place an order?</li>
-          <li>What proof should exist before automated trading action?</li>
-          <li>How can a trace distinguish suggestion from execution authority?</li>
-          <li>What evidence does not count as a trading claim?</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Action Boundary</p>
-        <h2>A market action needs more than a prediction.</h2>
-      </div>
-      <div class="body-text">
-        <p>A forecast can be wrong without causing direct action. An order changes exposure. That boundary is why a high-risk financial system needs proof, authority, trace, and refusal states before action.</p>
-        <p>The public page only explains the evidence structure. It does not publish private execution logic, customer data, live orders, or performance claims.</p>
-      </div>
-    </section>
-    <section class="section split">
-      <div>
-        <p class="kicker">Trace</p>
-        <h2>The trace should show why no action was taken.</h2>
-      </div>
-      <div class="body-text">
-        <p>No-trade is not a failure when proof is missing. It is the correct outcome if authority, scope, data freshness, risk budget, or warrant fields are incomplete.</p>
-        <p>A credible trace records not only winning actions, but also refused actions and the reason they were refused.</p>
-      </div>
-    </section>
-
-    <section class="section portfolio">
-      <div class="section-head">
-        <p class="kicker">Evidence Route</p>
-        <h2>Where the claim can be checked.</h2>
-        <p>This page is an entry point. The claim should be evaluated through DOI records, evidence maps, registries, GitHub/HF technical routes, and public counterexamples.</p>
-      </div>
-      <div class="paper-table" role="table" aria-label="No Trade Without Proof evidence routes">
-        <div class="paper-row paper-row-extended head" role="row">
-          <span>Kind</span><span>Anchor</span><span>URL</span><span>Role</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Evidence Map</span><span>Public claim and evidence map</span><span><a href="https://mianzhang.org/evidence/">https://mianzhang.org/evidence/</a></span><span>Start from supported claims and known boundaries.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Paper Index</span><span>DOI and paper status map</span><span><a href="https://mianzhang.org/papers/">https://mianzhang.org/papers/</a></span><span>Use paper-specific DOI records for paper claims.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Registries</span><span>Machine-readable public registries</span><span><a href="https://mianzhang.org/registries/">https://mianzhang.org/registries/</a></span><span>Inspect claim, evidence, action, and counterexample records.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Challenge</span><span>Counterexample submission</span><span><a href="https://mianzhang.org/counterexamples/">https://mianzhang.org/counterexamples/</a></span><span>Submit a counterexample, identify missing evidence, or request a stronger baseline.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Archive</span><span>Zenodo portfolio index</span><span><a href="https://zenodo.org/records/20027295">https://zenodo.org/records/20027295</a></span><span>Long-term archive index; cite specific DOI records when available.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Concept</span><span>No-Proof No-Action Gate</span><span><a href="https://mianzhang.org/concepts/no-proof-no-action-gate.html">https://mianzhang.org/concepts/no-proof-no-action-gate.html</a></span><span>General high-risk action gate concept.</span><span></span><span></span><span></span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Boundary</p>
-        <h2>What this page does not prove.</h2>
-      </div>
-      <div class="body-text">
-        <ul class="check-list">
-          <li>This page is not financial advice, investment advice, trading advice, or a performance claim.</li>
-          <li>It does not claim live trading, trading alpha, customer deployment, or production execution.</li>
-          <li>It does not disclose private trading logs, proprietary strategies, or broker/exchange integration details.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section cards compact-cards">
-      <article>
-        <span class="card-index">FAQ</span>
-        <h3>Does this describe a live trading product?</h3>
-        <p>No. It describes a public evidence boundary for high-risk action claims.</p>
-      </article>
-      <article>
-        <span class="card-index">FAQ</span>
-        <h3>What is the core rule?</h3>
-        <p>No trade without proof, authority, scope, trace, and refusal route.</p>
-      </article>
-      <article>
-        <span class="card-index">FAQ</span>
-        <h3>What is the strongest challenge?</h3>
-        <p>Find a claim where a suggestion, simulation, or test trace is presented as live trading evidence.</p>
-      </article>
-    </section>
-
-    <section class="section cards compact-cards">
-      <article>
-        <span class="card-index">Guide</span>
-        <h3>Reliable AI agents</h3>
-        <p><a href="https://mianzhang.org/guides/reliable-ai-agents/">Open route</a></p>
-      </article>
-      <article>
-        <span class="card-index">Concept</span>
-        <h3>No-Proof No-Action Gate</h3>
-        <p><a href="https://mianzhang.org/concepts/no-proof-no-action-gate.html">Open route</a></p>
-      </article>
-      <article>
-        <span class="card-index">Evidence</span>
-        <h3>Evidence map</h3>
-        <p><a href="https://mianzhang.org/evidence/">Open route</a></p>
-      </article>
-    </section>
-  </main>
-
-  <footer>
-    <span>(C) 2026 Mian Zhang. Problem-oriented entry pages connect search intent to public evidence, boundaries, and counterexample routes.</span>
-  </footer>
+<div aria-hidden="true" class="site-texture"></div>
+<header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
+<main id="main-content">
+<section class="hero">
+<div class="hero-copy">
+<p class="kicker">Finance / AI Trading Risk</p>
+<h1>An AI trading system should not turn confidence into an order.</h1>
+<p class="lead">This page explains the risk-control idea behind no-trade-without-proof: evidence, authority, trace, scope, and refusal before high-risk financial action.</p>
+<div aria-label="Search terms" class="signature-line">
+<span>AI trading risk</span>
+<span>AI trading bot risk</span>
+<span>automated trading guardrails</span>
+<span>no trade without proof</span>
+<span>AI trading system risk controls</span>
+<span>financial AI safety</span>
+</div>
+<div class="hero-actions">
+<a class="button primary" href="/evidence/">Evidence Map</a>
+<a class="button" href="/papers/">Papers</a>
+<a class="button" href="/registries/">Registries</a>
+<a class="button" href="/counterexamples/">Counterexamples</a>
+</div>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Search Intent</p>
+<h2>Readers are searching for AI trading guardrails, automated trading risk, and proof before execution.</h2>
+</div>
+<div class="body-text">
+<ul class="check-list">
+<li>Why should an AI trading system refuse to place an order?</li>
+<li>What proof should exist before automated trading action?</li>
+<li>How can a trace distinguish suggestion from execution authority?</li>
+<li>What evidence does not count as a trading claim?</li>
+</ul>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Action Boundary</p>
+<h2>A market action needs more than a prediction.</h2>
+</div>
+<div class="body-text">
+<p>A forecast can be wrong without causing direct action. An order changes exposure. That boundary is why a high-risk financial system needs proof, authority, trace, and refusal states before action.</p>
+<p>The public page only explains the evidence structure. It does not publish private execution logic, customer data, live orders, or performance claims.</p>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Trace</p>
+<h2>The trace should show why no action was taken.</h2>
+</div>
+<div class="body-text">
+<p>No-trade is not a failure when proof is missing. It is the correct outcome if authority, scope, data freshness, risk budget, or warrant fields are incomplete.</p>
+<p>A credible trace records not only winning actions, but also refused actions and the reason they were refused.</p>
+</div>
+</section>
+<section class="section portfolio">
+<div class="section-head">
+<p class="kicker">Evidence Route</p>
+<h2>Where the claim can be checked.</h2>
+<p>This page is an entry point. The claim should be evaluated through DOI records, evidence maps, registries, GitHub/HF technical routes, and public counterexamples.</p>
+</div>
+<div aria-label="No Trade Without Proof evidence routes" class="paper-table" role="table">
+<div class="paper-row paper-row-extended head" role="row">
+<span>Kind</span><span>Anchor</span><span>URL</span><span>Role</span><span></span><span></span><span></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Evidence Map</span><span data-label="Anchor">Public claim and evidence map</span><span data-label="URL"><a href="/evidence/">https://mianzhang.org/evidence/</a></span><span data-label="Role">Start from supported claims and known boundaries.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Paper Index</span><span data-label="Anchor">DOI and paper status map</span><span data-label="URL"><a href="/papers/">https://mianzhang.org/papers/</a></span><span data-label="Role">Use paper-specific DOI records for paper claims.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Registries</span><span data-label="Anchor">Machine-readable public registries</span><span data-label="URL"><a href="/registries/">https://mianzhang.org/registries/</a></span><span data-label="Role">Inspect claim, evidence, action, and counterexample records.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Challenge</span><span data-label="Anchor">Counterexample submission</span><span data-label="URL"><a href="/counterexamples/">https://mianzhang.org/counterexamples/</a></span><span data-label="Role">Submit a counterexample, identify missing evidence, or request a stronger baseline.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Archive</span><span data-label="Anchor">Zenodo portfolio index</span><span data-label="URL"><a href="https://zenodo.org/records/20027295">https://zenodo.org/records/20027295</a></span><span data-label="Role">Long-term archive index; cite specific DOI records when available.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Concept</span><span data-label="Anchor">No-Proof No-Action Gate</span><span data-label="URL"><a href="/concepts/no-proof-no-action-gate.html">https://mianzhang.org/concepts/no-proof-no-action-gate.html</a></span><span data-label="Role">General high-risk action gate concept.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Boundary</p>
+<h2>What this page does not prove.</h2>
+</div>
+<div class="body-text">
+<ul class="check-list">
+<li>This page is not financial advice, investment advice, trading advice, or a performance claim.</li>
+<li>It does not claim live trading, trading alpha, customer deployment, or production execution.</li>
+<li>It does not disclose private trading logs, proprietary strategies, or broker/exchange integration details.</li>
+</ul>
+</div>
+</section>
+<section class="section cards compact-cards">
+<article>
+<span class="card-index">FAQ</span>
+<h3>Does this describe a live trading product?</h3>
+<p>No. It describes a public evidence boundary for high-risk action claims.</p>
+</article>
+<article>
+<span class="card-index">FAQ</span>
+<h3>What is the core rule?</h3>
+<p>No trade without proof, authority, scope, trace, and refusal route.</p>
+</article>
+<article>
+<span class="card-index">FAQ</span>
+<h3>What is the strongest challenge?</h3>
+<p>Find a claim where a suggestion, simulation, or test trace is presented as live trading evidence.</p>
+</article>
+</section>
+<section class="section cards compact-cards">
+<article>
+<span class="card-index">Guide</span>
+<h3>Reliable AI agents</h3>
+<p><a href="/guides/reliable-ai-agents/">Open route</a></p>
+</article>
+<article>
+<span class="card-index">Concept</span>
+<h3>No-Proof No-Action Gate</h3>
+<p><a href="/concepts/no-proof-no-action-gate.html">Open route</a></p>
+</article>
+<article>
+<span class="card-index">Evidence</span>
+<h3>Evidence map</h3>
+<p><a href="/evidence/">Open route</a></p>
+</article>
+</section>
+<details class="related-nav"><summary>More from this archive</summary><a href="/guides/">Guides</a><a href="/papers/">Papers</a><a href="/evidence/">Evidence</a><a href="/concepts/">Concepts</a><a href="/counterexamples/">Counterexamples</a><a href="/community/">Community</a></details></main>
+<footer>
+<span>(C) 2026 Mian Zhang. Problem-oriented entry pages connect search intent to public evidence, boundaries, and counterexample routes.</span>
+<a class="r4ref" href="/demos/">Demos</a><a class="r4ref" href="/questions/">Example</a></footer>
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2034c57ea32d4ea6b8d882fb2eb2b9c9"}'></script>
 <!-- End Cloudflare Web Analytics -->

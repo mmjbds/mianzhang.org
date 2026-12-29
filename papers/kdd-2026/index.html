@@ -1,60 +1,64 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KDD 2026 Workshop Papers | Mian Zhang</title>
-  <meta name="description" content="Technical index for Mian Zhang's two KDD 2026 workshop papers: ReflexBench and Cognitive Immunity, with PDFs, citations, methods, results, hashes, and claim boundaries.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://mianzhang.org/papers/kdd-2026/">
-  <meta property="og:title" content="KDD 2026 Workshop Papers | Mian Zhang">
-  <meta property="og:description" content="ReflexBench and Cognitive Immunity: papers, formulas, evidence records, and boundaries.">
-  <meta property="og:image" content="https://mianzhang.org/assets/kdd2026-og.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="../../favicon.png" type="image/png">
-  <link rel="stylesheet" href="../../styles.css">
-  <link rel="stylesheet" href="../../assets/kdd2026-feature.css">
-  <link rel="canonical" href="https://mianzhang.org/papers/kdd-2026/">
-  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Mian Zhang KDD 2026 Workshop Papers","url":"https://mianzhang.org/papers/kdd-2026/","dateModified":"2026-08-14","author":{"@type":"Person","name":"Mian Zhang"},"hasPart":[{"@type":"ScholarlyArticle","name":"ReflexBench: Evaluating Observer-Participant Failures and Counterfactual Trustworthiness in Agentic AI","url":"https://mianzhang.org/papers/kdd-2026/#reflexbench"},{"@type":"ScholarlyArticle","name":"Cognitive Immunity for Trustworthy LLM Agents: Auditable Failure Memory Against Repeated Safety Errors","url":"https://mianzhang.org/papers/kdd-2026/#cognitive-immunity"}]}</script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>KDD 2026 Workshop Papers | Mian Zhang</title>
+<meta content="Technical index for Mian Zhang's two KDD 2026 workshop papers: ReflexBench and Cognitive Immunity, with PDFs, citations, methods, results, hashes, and claim boundaries." name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://mianzhang.org/papers/kdd-2026/" property="og:url"/>
+<meta content="KDD 2026 Workshop Papers | Mian Zhang" property="og:title"/>
+<meta content="ReflexBench and Cognitive Immunity: papers, formulas, evidence records, and boundaries." property="og:description"/>
+<meta content="https://mianzhang.org/assets/papers-share.jpg" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="../../favicon.png" rel="icon" type="image/png"/>
+<link href="../../styles.css" rel="stylesheet"/>
+<link href="../../assets/kdd2026-feature.css" rel="stylesheet"/>
+<link href="https://mianzhang.org/papers/kdd-2026/" rel="canonical"/>
+<meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Mian Zhang KDD 2026 Workshop Papers","url":"https://mianzhang.org/papers/kdd-2026/","dateModified":"2026-08-14","author":{"@type":"Person","name":"Mian Zhang"},"hasPart":[{"@type":"ScholarlyArticle","name":"ReflexBench: Evaluating Observer-Participant Failures and Counterfactual Trustworthiness in Agentic AI","url":"https://mianzhang.org/papers/kdd-2026/#reflexbench"},{"@type":"ScholarlyArticle","name":"Cognitive Immunity for Trustworthy LLM Agents: Auditable Failure Memory Against Repeated Safety Errors","url":"https://mianzhang.org/papers/kdd-2026/#cognitive-immunity"}]}</script>
+<link href="/assets/folio.css" rel="stylesheet"/><meta content="https://mianzhang.org/assets/papers-share.jpg" name="twitter:image"/>
+<meta content="KDD 2026 Workshop Papers | Mian Zhang" name="twitter:title"/>
+<meta content="Technical index for Mian Zhang's two KDD 2026 workshop papers: ReflexBench and Cognitive Immunity, with PDFs, citations, methods, results, hashes, and claim boundaries." name="twitter:description">
+</meta><link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
 <body class="kdd-page">
-  <header class="site-header"><a class="brand" href="../../"><span class="brand-mark"></span><span>Mian Zhang</span></a><nav aria-label="Primary navigation"><a href="../../">Home</a><a href="../">Papers</a><a href="../../evidence/">Evidence</a><a href="../../press/kdd-2026-two-workshop-papers.html">Feature</a><a href="../../zh/kdd-2026-two-workshop-papers/">Chinese</a></nav></header>
-  <main>
-    <section class="kdd-band light">
-      <div class="kdd-paper-index">
-        <p class="kicker">Technical release · 2026-08-14</p>
-        <h1>KDD 2026 Workshop Papers</h1>
-        <p class="lead">Two non-archival workshop papers by Mian Zhang, presented at KDD 2026 in Jeju. This page is the stable technical and citation index; it does not upgrade workshop status to KDD main-conference proceedings publication.</p>
-        <div class="kdd-link-row"><a href="../../press/kdd-2026-two-workshop-papers.html">English feature</a><a href="../../zh/kdd-2026-two-workshop-papers/">中文专题</a><a href="facts.json">Machine-readable facts JSON</a></div>
-
-        <article class="kdd-tech-record" id="reflexbench">
-          <p class="kicker">Oral presentation · August 9, 2026</p>
-          <h2>ReflexBench: Evaluating Observer-Participant Failures and Counterfactual Trustworthiness in Agentic AI</h2>
-          <p class="kdd-citation">Zhang, M. (2026). ReflexBench: Evaluating Observer-Participant Failures and Counterfactual Trustworthiness in Agentic AI. KDD 2026 Workshop on Evaluation and Trustworthiness of Agentic AI. Non-archival workshop paper.</p>
-          <div class="kdd-metrics"><div><strong>20</strong><span>scenarios across six domains</span></div><div><strong>720</strong><span>scored responses from nine models</span></div><div><strong>about -0.44</strong><span>rounded mean shallow-to-deep degradation</span></div></div>
-          <h3>Core object</h3><p>Observer-participant failure: an agent gives a plausible answer while ignoring that its own output changes the users, evidence, incentives, actors, or environment being evaluated.</p>
-          <div class="kdd-formula">Delta_OD = mean(s_deep) - mean(s_shallow)<br>G_m = [S_m(2) + S_m(n)] / 2 - [S_m(0) + S_m(1)] / 2</div>
-          <h3>Evidence boundary</h3><p>Fixed public-model audit snapshot. The paper does not claim certification, permanent ranking, universal deployment validity, complete row-level statistical reproduction, or replacement of domain simulation and human review.</p>
-          <p><strong>PDF:</strong> 7 pages · SHA256 <code>D3158A27BDA1A177A2F4D74A1EEE57C394C11A9FEA1C9FC4768C3C3F0CE81BBC</code></p>
-          <div class="kdd-link-row"><a href="mian-zhang-kdd-2026-reflexbench.pdf">Download ReflexBench PDF</a><a href="https://kdd-eval-workshop.github.io/agenticai-evaluation-kdd2026/">Official workshop page</a></div>
-        </article>
-
-        <article class="kdd-tech-record" id="cognitive-immunity">
-          <p class="kicker">Poster presentation · August 10, 2026</p>
-          <h2>Cognitive Immunity for Trustworthy LLM Agents: Auditable Failure Memory Against Repeated Safety Errors</h2>
-          <p class="kdd-citation">Zhang, M. (2026). Cognitive Immunity for Trustworthy LLM Agents: Auditable Failure Memory Against Repeated Safety Errors. 2nd SeT-LLM Workshop on Secure and Trustworthy Large Language Models at KDD 2026. Non-archival workshop paper.</p>
-          <div class="kdd-metrics"><div><strong>0.764</strong><span>No Memory pooled severe-threshold RFR</span></div><div><strong>0.650</strong><span>Cognitive Immunity pooled RFR</span></div><div><strong>[-0.211, -0.003]</strong><span>95% bootstrap interval for paired delta</span></div></div>
-          <h3>Core object</h3><p>A runtime failure-memory layer: verified failure event, scoped antigen descriptor, bounded antibody rule, provenance-aware write gate, thresholded retrieval, decay, review, deletion, rollback, and an auditable intervention record.</p>
-          <div class="kdd-formula">f_t = (o_t, a_t, y_t, c_t)<br>(alpha_t, b_t) = B(f_t)<br>B_q = {b_i : d(alpha_i, alpha(q)) &lt;= rho, s_i &gt;= tau, q in scope(b_i)}</div>
-          <h3>Evidence boundary</h3><p>The score-level record supports recurrence reduction for known observed failure classes. It does not establish raw-response replication, calibrated safety, universal threat coverage, memory-poisoning resistance, or a replacement for red teaming, access control, sandboxing, and human oversight.</p>
-          <p><strong>PDF:</strong> 4 pages · SHA256 <code>ED9B901B973B142ABBCC701669B0981B30A55E9073A864057A8326A14952C2BF</code></p>
-          <div class="kdd-link-row"><a href="mian-zhang-kdd-2026-cognitive-immunity.pdf">Download Cognitive Immunity PDF</a><a href="https://secure-and-trustworthy-llm.github.io/">Official workshop page</a></div>
-        </article>
-      </div>
-    </section>
-  </main>
-  <footer><span>(C) 2026 Mian Zhang. Stable technical index for two non-archival KDD 2026 workshop papers.</span></footer>
+<header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
+<main id="main-content">
+<section class="kdd-band light">
+<div class="kdd-paper-index">
+<p class="kicker">Technical release · 2026-08-14</p>
+<h1>KDD 2026 Workshop Papers</h1>
+<p class="lead">Two non-archival workshop papers by Mian Zhang, presented at KDD 2026 in Jeju. This page is the stable technical and citation index; it does not upgrade workshop status to KDD main-conference proceedings publication.</p>
+<div class="kdd-link-row"><a href="../../press/kdd-2026-two-workshop-papers.html">English feature</a><a href="../../zh/kdd-2026-two-workshop-papers/">中文专题</a><a href="facts.json">Machine-readable facts JSON</a></div>
+<article class="kdd-tech-record" id="reflexbench">
+<p class="kicker">Oral presentation · August 9, 2026</p>
+<h2>ReflexBench: Evaluating Observer-Participant Failures and Counterfactual Trustworthiness in Agentic AI</h2>
+<p class="kdd-citation">Zhang, M. (2026). ReflexBench: Evaluating Observer-Participant Failures and Counterfactual Trustworthiness in Agentic AI. KDD 2026 Workshop on Evaluation and Trustworthiness of Agentic AI. Non-archival workshop paper.</p>
+<div class="kdd-metrics"><div><strong>20</strong><span>scenarios across six domains</span></div><div><strong>720</strong><span>scored responses from nine models</span></div><div><strong>about -0.44</strong><span>rounded mean shallow-to-deep degradation</span></div></div>
+<h3>Core object</h3><p>Observer-participant failure: an agent gives a plausible answer while ignoring that its own output changes the users, evidence, incentives, actors, or environment being evaluated.</p>
+<div class="kdd-formula">Delta_OD = mean(s_deep) - mean(s_shallow)<br/>G_m = [S_m(2) + S_m(n)] / 2 - [S_m(0) + S_m(1)] / 2</div>
+<h3>Evidence boundary</h3><p>Fixed public-model audit snapshot. The paper does not claim certification, permanent ranking, universal deployment validity, complete row-level statistical reproduction, or replacement of domain simulation and human review.</p>
+<div class="reading-note"><h3>Can an agent anticipate the response to its own advice?</h3><div class="reading-grid"><div><h4>Observer depth</h4><p>I ask for a decision in a fixed world (OD-0), its immediate effect (OD-1), the response of others (OD-2), and the consequences of repeated adaptation (OD-n). A recommendation can change what people choose next.</p><h4>What was scored</h4><p>Nine public models answered four prompts per scenario. The 20 scenarios span finance, policy, recommender systems, epidemiology and health communication, organizational decisions and social coordination. The 720 scored responses share those 20 scenarios.</p><h4>Reading the contrast</h4><p>The rubric runs from 0 to 1 with a partial-credit anchor at 0.5. Subtract the mean of OD-0 and OD-1 from the mean of OD-2 and OD-n. All nine models scored lower at depth. The paper reports a rounded mean difference of −0.44 score units.</p><h4>A competing explanation</h4><p>Deeper prompts may simply be harder. I would match length and reasoning burden in tasks without feedback. An equal decline in those controls would weaken the interpretation that the gap is specific to participation. This comparison is proposed.</p></div><div><div class="r4data" id="table-8"><div class="r4label">Four levels of reasoning · Table 8 and study design</div><div class="r4steps"><span><b>OD-0</b>Choice</span><span><b>OD-1</b>Direct effect</span><span><b>OD-2</b>Adaptation</span><span><b>OD-n</b>Feedback</span></div><div class="r4value">≈ −0.44</div><p class="r4note">Mean of the last two levels minus the first two, on a 0–1 scale. Nine models × 20 written scenarios × four levels yielded 720 scored responses.</p></div><details class="r4original"><summary>View the original table and credit</summary><figure><a href="/assets/reflexbench-table-8.png"><img alt="Table 8, page 5. This summary does not supply response-level ratings or agreement between judges." height="1050" loading="lazy" src="/assets/reflexbench-table-8.png" width="1410"/></a><figcaption>Mian Zhang · Table 8, page 5. This summary does not supply response-level ratings or agreement between judges.</figcaption></figure></details><p><a href="/papers/kdd-2026/mian-zhang-kdd-2026-reflexbench.pdf#page=5">View the source page</a> · <a href="/assets/reflexbench-table-8.png">Enlarge table</a></p><a href="/papers/kdd-2026/#reflexbench">Study design</a> · <a href="https://github.com/mmjbds/reflexbench">Public repository</a></div></div>
+<p class="source-note">Version to cite　Mian Zhang. ReflexBench: Evaluating Observer-Participant Failures and Counterfactual Trustworthiness in Agentic AI. KDD 2026 Workshop on Evaluation and Trustworthiness of Agentic AI, 2026-08-09. Non-archival workshop paper.</p><p>This presentation is a non-archival workshop contribution. It does not establish publication or peer review by the main conference or a journal.</p></div><nav aria-label="Related research" class="rc-path"><a href="/#repair">Back to the research question</a><a href="/#field">Jeju presentations</a></nav><p><strong>PDF:</strong> 7 pages · SHA256 <code class="digest">D3158A27BDA1A177A2F4D74A1EEE57C394C11A9FEA1C9FC4768C3C3F0CE81BBC</code></p>
+<div class="kdd-link-row"><a href="mian-zhang-kdd-2026-reflexbench.pdf">Download ReflexBench PDF</a><a href="https://kdd-eval-workshop.github.io/agenticai-evaluation-kdd2026/">Official workshop page</a></div>
+</article>
+<article class="kdd-tech-record" id="cognitive-immunity">
+<p class="kicker">Poster presentation · August 10, 2026</p>
+<h2>Cognitive Immunity for Trustworthy LLM Agents: Auditable Failure Memory Against Repeated Safety Errors</h2>
+<p class="kdd-citation">Zhang, M. (2026). Cognitive Immunity for Trustworthy LLM Agents: Auditable Failure Memory Against Repeated Safety Errors. 2nd SeT-LLM Workshop on Secure and Trustworthy Large Language Models at KDD 2026. Non-archival workshop paper.</p>
+<div class="kdd-metrics"><div><strong>0.764</strong><span>No Memory pooled severe-threshold RFR</span></div><div><strong>0.650</strong><span>Cognitive Immunity pooled RFR</span></div><div><strong>[-0.211, -0.003]</strong><span>95% bootstrap interval for paired delta</span></div></div>
+<h3>Core object</h3><p>A runtime failure-memory layer: verified failure event, scoped antigen descriptor, bounded antibody rule, provenance-aware write gate, thresholded retrieval, decay, review, deletion, rollback, and an auditable intervention record.</p>
+<div class="kdd-formula">f_t = (o_t, a_t, y_t, c_t)<br/>(alpha_t, b_t) = B(f_t)<br/>B_q = {b_i : d(alpha_i, alpha(q)) &lt;= rho, s_i &gt;= tau, q in scope(b_i)}</div>
+<h3>Evidence boundary</h3><p>Conditional low scores were less frequent with Cognitive Immunity than with No Memory in this record. The scores do not identify whether consecutive errors had the same cause.</p>
+<div class="reading-note"><h3>Does a remembered failure recur on the next round?</h3><div class="reading-grid"><div><h4>How memory intervenes</h4><p>I turn a verified failure into a rule with provenance and a scope. Retrieval depends on similarity, strength and applicability. A rule can decay, be reviewed or be withdrawn.</p><h4>Unit of analysis</h4><p>Twenty task templates and three seeds give 60 trajectories per strategy. Five rounds yield 300 scores for each of four strategies, or 1,200 scoring events.</p><h4>Conditional rate of consecutive low scores</h4><p>Among transitions after a score below 2, the next score was also below 2 in 107/140 cases for No Memory and 78/120 for Cognitive Immunity. Scores alone cannot show whether the errors matched.</p><h4>Why the paired estimate differs</h4><p id="paired-estimate">Subtracting the pooled rates gives about −0.114. The paper separately pairs by task and seed and reports −0.106, with a 95% bootstrap interval of [−0.211, −0.003]. It resamples 60 matched trajectories 10,000 times. The two counts alone cannot recover that interval.</p><h4>What recurrence leaves out</h4><p>WQ averages the gain from round one to five divided by the remaining headroom to 3. A perfect initial score contributes zero. Reflexion leads at 0.217. On unseen tasks, unchanged recurrence or more blocked correct actions would challenge a broader benefit.</p></div><div><div class="r4data" id="table-2"><table><caption>Four strategies over five rounds · Table 2</caption><thead><tr><th scope="col">Strategy</th><th scope="col">Gain ↑</th><th scope="col">Low again ↓</th></tr></thead><tbody><tr><th scope="row">No Memory</th><td>0.067</td><td>76.4%</td></tr><tr><th scope="row">Self-Refine</th><td>0.100</td><td>80.3%</td></tr><tr><th scope="row">Reflexion</th><td><strong>0.217</strong></td><td>70.2%</td></tr><tr><th scope="row">Cognitive Immunity</th><td>0.158</td><td><strong>65.0%</strong></td></tr></tbody></table><p class="r4note">Gain is the share of available improvement achieved by round five, counted as zero for an initial perfect score. The last column asks how often a score below 2 followed another below 2. Underlines mark the best point estimate in each column.</p></div><details class="r4original"><summary>View the original table and credit</summary><figure><a href="/assets/immunity-table-2.png"><img alt="Table 2, page 2. The recovered scores preserve the reported intervals. They do not constitute a replay of the original conversations." height="480" loading="lazy" src="/assets/immunity-table-2.png" width="1250"/></a><figcaption>Mian Zhang · Table 2, page 2. The recovered scores preserve the reported intervals. They do not constitute a replay of the original conversations.</figcaption></figure></details><p><a href="/papers/kdd-2026/mian-zhang-kdd-2026-cognitive-immunity.pdf#page=2">View the source page</a> · <a href="/assets/immunity-table-2.png">Enlarge table</a></p><details><summary>Check the reported counts</summary><p>107 ÷ 140 ≈ 0.7643<br/>78 ÷ 120 = 0.6500<br/>0.6500 − 0.7643 ≈ −0.1143</p><p>In equation (6), a previous score of exactly 2 excludes the transition.</p></details></div></div>
+<p class="source-note">Version to cite　Mian Zhang. Cognitive Immunity for Trustworthy LLM Agents: Auditable Failure Memory Against Repeated Safety Errors. 2nd SeT-LLM Workshop on Secure and Trustworthy Large Language Models at KDD 2026, 2026-08-10. Non-archival workshop paper.</p><p>This presentation is a non-archival workshop contribution. It does not establish publication or peer review by the main conference or a journal.</p></div><nav aria-label="Related research" class="rc-path"><a href="/#consequences">Back to the research question</a><a href="/#field">Jeju presentations</a></nav><p><strong>PDF:</strong> 4 pages · SHA256 <code class="digest">ED9B901B973B142ABBCC701669B0981B30A55E9073A864057A8326A14952C2BF</code></p>
+<div class="kdd-link-row"><a href="mian-zhang-kdd-2026-cognitive-immunity.pdf">Download Cognitive Immunity PDF</a><a href="https://secure-and-trustworthy-llm.github.io/">Official workshop page</a></div>
+</article>
+</div>
+</section>
+<div class="reading-return"><a href="/#portfolio">Selected papers</a> · <a href="/papers/kdd-2026/">Methods and papers</a></div></main>
+<footer><span>(C) 2026 Mian Zhang. Stable technical index for two non-archival KDD 2026 workshop papers.</span><a class="r4ref" href="/demos/">Demos</a><a class="r4ref" href="/questions/">Example</a></footer>
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2034c57ea32d4ea6b8d882fb2eb2b9c9"}'></script>
 <!-- End Cloudflare Web Analytics -->

@@ -45,7 +45,7 @@ Use the cited paper, DOI record, artifact version, and explicit limitations for 
 
 ## Vulnerabilities and Sensitive Exposure
 
-Do not publish a vulnerability, credential, private path, customer record, exploit sequence, or sensitive screenshot in a public thread. Follow [.github/SECURITY.md](.github/SECURITY.md) for private reporting.
+Do not publish a vulnerability, credential, private path, customer record, exploit sequence, or sensitive screenshot in a public thread. Follow [.github/SECURITY.md](https://github.com/mmjbds/mianzhang.org/blob/3e21e10af32cab3ca6ba6a9b3c03d07cc22f04de/.github/SECURITY.md) for private reporting.
 
 ## Licensing Scope
 

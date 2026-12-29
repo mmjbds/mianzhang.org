@@ -1,16 +1,17 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Evidence-to-Action Permission Gate | Mian Zhang</title>
-  <meta name="description" content="A local, inspectable checkpoint for agent decisions: an optional local model proposes an evidence packet, while a deterministic gate keeps ACT, WAIT, QUERY, and REFUSE explicit.">
-  <link rel="canonical" href="https://mianzhang.org/competition/verified-agent-operations/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Evidence-to-Action Permission Gate">
-  <meta property="og:description" content="A small offline prototype for explicit agent decisions when evidence is incomplete.">
-  <meta property="og:url" content="https://mianzhang.org/competition/verified-agent-operations/">
-  <script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Evidence-to-Action Permission Gate | Mian Zhang</title>
+<meta content="A local, inspectable checkpoint for agent decisions: an optional local model proposes an evidence packet, while a deterministic gate keeps ACT, WAIT, QUERY, and REFUSE explicit." name="description"/>
+<link href="https://mianzhang.org/competition/verified-agent-operations/" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Evidence-to-Action Permission Gate" property="og:title"/>
+<meta content="A small offline prototype for explicit agent decisions when evidence is incomplete." property="og:description"/>
+<meta content="https://mianzhang.org/competition/verified-agent-operations/" property="og:url"/>
+<script type="application/ld+json">
   {
     "@context":"https://schema.org",
     "@type":"SoftwareApplication",
@@ -23,7 +24,7 @@
     "license":"https://opensource.org/license/mit/"
   }
   </script>
-  <style>
+<style>
     :root { color-scheme: light; --ink:#18242f; --muted:#5f6d77; --line:#d5dde1; --paper:#f7f9f8; --accent:#087f8c; --warn:#a34a19; }
     * { box-sizing: border-box; }
     body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; }
@@ -54,64 +55,64 @@
     footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
     @media (max-width:760px) { main { padding:38px 18px 56px; } .grid { grid-template-columns:1fr; } h1 { font-size:2.4rem; } }
   </style>
-</head>
-<body>
-<main>
-  <header>
-    <div class="eyebrow">Open prototype / offline / deterministic</div>
-    <h1>Evidence-to-Action Permission Gate</h1>
-    <p class="lead">A small developer-facing checkpoint for the moment when an agent has to decide whether to act, wait, ask for a source, or refuse. The public prototype validates structure; it does not decide whether a claim is true.</p>
-    <div class="links">
-      <a class="link" href="https://github.com/mmjbds/proof-carrying-action/tree/main/verified-agent-operations">Source package</a>
-      <a class="link" href="/demos/">Other demos</a>
-      <a class="link" href="https://mianzhang.org/">Mian Zhang</a>
-    </div>
-  </header>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" property="og:image"/>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" name="twitter:image"/>
+<meta content="Evidence-to-Action Permission Gate | Mian Zhang" name="twitter:title"/>
+<meta content="A local, inspectable checkpoint for agent decisions: an optional local model proposes an evidence packet, while a deterministic gate keeps ACT, WAIT, QUERY, and REFUSE explicit." name="twitter:description"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<body class="gate-demo">
+<header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header><main id="main-content">
+<header>
+<div class="eyebrow">Open prototype / offline / deterministic</div>
+<h1>Evidence-to-Action Permission Gate</h1>
+<p class="lead">A small developer-facing checkpoint for the moment when an agent has to decide whether to act, wait, ask for a source, or refuse. The public prototype validates structure; it does not decide whether a claim is true.</p>
+<div class="links">
+<a class="link" href="https://github.com/mmjbds/proof-carrying-action/tree/main/verified-agent-operations">Source package</a>
 
-  <div class="grid">
-    <section aria-labelledby="why">
-      <h2 id="why">The checkpoint</h2>
-      <p>Fluent output is not the same thing as permission. This prototype makes the handoff explicit with four states:</p>
-      <div class="states">
-        <div class="state"><strong>ACT</strong>Evidence is listed for the synthetic case.</div>
-        <div class="state"><strong>WAIT</strong>A condition remains unresolved.</div>
-        <div class="state"><strong>QUERY</strong>A named source or field is missing.</div>
-        <div class="state"><strong>REFUSE</strong>The request is outside the allowed boundary.</div>
-      </div>
-      <p class="note">The same vocabulary can sit before a larger workflow, but the production system must add its own evidence sources, permissions, human review, and audit controls.</p>
-    </section>
-
-    <section aria-labelledby="try">
-      <h2 id="try">Run a synthetic case</h2>
-      <label for="decision">Decision</label>
-      <select id="decision">
-        <option>ACT</option><option>WAIT</option><option>QUERY</option><option>REFUSE</option>
-      </select>
-      <label for="claim">Claim</label>
-      <input id="claim" value="A synthetic fixture contains the required fields.">
-      <label for="evidence">Evidence items (one per line)</label>
-      <textarea id="evidence">fixture:allow-001
+<a class="link" href="/">Mian Zhang</a>
+</div>
+</header>
+<div class="grid">
+<section aria-labelledby="why">
+<h2 id="why">The checkpoint</h2>
+<p>Fluent output is not the same thing as permission. This prototype makes the handoff explicit with four states:</p>
+<div class="states">
+<div class="state"><strong>ACT</strong>Evidence is listed for the synthetic case.</div>
+<div class="state"><strong>WAIT</strong>A condition remains unresolved.</div>
+<div class="state"><strong>QUERY</strong>A named source or field is missing.</div>
+<div class="state"><strong>REFUSE</strong>The request is outside the allowed boundary.</div>
+</div>
+<p class="note">The same vocabulary can sit before a larger workflow, but the production system must add its own evidence sources, permissions, human review, and audit controls.</p>
+</section>
+<section aria-labelledby="try">
+<h2 id="try">Run a synthetic case</h2>
+<label for="decision">Decision</label>
+<select id="decision">
+<option>ACT</option><option>WAIT</option><option>QUERY</option><option>REFUSE</option>
+</select>
+<label for="claim">Claim</label>
+<input id="claim" value="A synthetic fixture contains the required fields."/>
+<label for="evidence">Evidence items (one per line)</label>
+<textarea id="evidence">fixture:allow-001
 validator:required-fields</textarea>
-      <label for="boundary">Boundary</label>
-      <input id="boundary" value="Synthetic example only; no external side effect.">
-      <button id="run" type="button">Validate case</button>
-      <div id="result" class="result" aria-live="polite">Ready for a local synthetic case.</div>
-    </section>
-  </div>
-
-  <section aria-labelledby="local-model" style="margin-top:32px">
-    <h2 id="local-model">Optional local evidence candidate</h2>
-    <p>An optional command-line adapter can ask a model bound to <code>localhost</code> to propose a claim, evidence list, boundary, and uncertainties from local text. It defaults to <strong>QUERY</strong> and marks the result for human review. The model is not treated as a source of truth, and the public adapter rejects remote endpoints.</p>
-    <p class="note">This adapter is a local integration example for developers. It does not change the browser demo and does not authorize a real action.</p>
-  </section>
-
-  <div class="boundary">
-    <h2>Public boundary</h2>
-    <p><strong>Not a production authorization service.</strong> This page contains no private prompts, customer data, provider receipts, credentials, unreleased weights, deployment thresholds, or real-world control path. It does not provide safety certification, SOTA evidence, or a guarantee that a claim is true.</p>
-    <p>Code, synthetic fixtures, tests, and documentation are available under the stated open-source license. See the repository release boundary before adding an integration.</p>
-  </div>
-
-  <footer>Public prototype by Mian Zhang. The page runs its demonstration in the browser; no form input is sent to a server.</footer>
+<label for="boundary">Boundary</label>
+<input id="boundary" value="Synthetic example only; no external side effect."/>
+<button id="run" type="button">Validate case</button>
+<div aria-live="polite" class="result" id="result">Ready for a local synthetic case.</div>
+</section>
+</div>
+<section aria-labelledby="local-model" style="margin-top:32px">
+<h2 id="local-model">Optional local evidence candidate</h2>
+<p>An optional command-line adapter can ask a model bound to <code>localhost</code> to propose a claim, evidence list, boundary, and uncertainties from local text. It defaults to <strong>QUERY</strong> and marks the result for human review. The model is not treated as a source of truth, and the public adapter rejects remote endpoints.</p>
+<p class="note">This adapter is a local integration example for developers. It does not change the browser demo and does not authorize a real action.</p>
+</section>
+<div class="boundary">
+<h2>Public boundary</h2>
+<p><strong>Not a production authorization service.</strong> This page contains no private prompts, customer data, provider receipts, credentials, unreleased weights, deployment thresholds, or real-world control path. It does not provide safety certification, SOTA evidence, or a guarantee that a claim is true.</p>
+<p>Code, synthetic fixtures, tests, and documentation are available under the stated open-source license. See the repository release boundary before adding an integration.</p>
+</div>
+<footer>Public prototype by Mian Zhang. The page runs its demonstration in the browser; no form input is sent to a server.<a class="r4ref" href="/demos/">Demos</a><a class="r4ref" href="/questions/">Example</a></footer>
 </main>
 <script>
   const decision = document.getElementById('decision');

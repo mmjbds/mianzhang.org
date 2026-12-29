@@ -1,0 +1,107 @@
+/* Research reading edition */
+:root{--song:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",SimSun,serif;--hei:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif}
+html:lang(zh) body{font-family:var(--hei);letter-spacing:0}
+html:lang(zh) main :is(p,li,figcaption,small,span,summary,a){letter-spacing:0;line-break:strict;text-wrap:pretty}
+html:lang(zh) main :is(p,li):not(.kicker,.inscription,.thesis,.quote){font-size:clamp(16px,1.15vw,18px);line-height:1.85}
+html:lang(zh) main :is(h1,h2,h3,h4,.thesis){font-family:var(--hei)!important;font-weight:600!important;line-height:1.42!important;letter-spacing:0!important;text-wrap:balance;line-break:strict}
+html:lang(zh) main h1{font-size:clamp(28px,3.7vw,56px)!important}
+html:lang(zh) main h2{font-size:clamp(24px,2.8vw,39px)!important}
+html:lang(zh) main h3{font-size:clamp(20px,2vw,29px)!important}
+html:lang(zh) main .cover .thesis{font-size:clamp(24px,2.15vw,34px);margin:23px 0 15px;color:#f6efdf;text-wrap:balance}
+html:lang(zh) main .cover h1,html:lang(zh) .folio-head>a{font-family:var(--song)!important;font-weight:500!important}
+html:lang(zh) main .cover h1{font-size:clamp(46px,5.6vw,82px)!important;line-height:1.15!important}
+html:lang(zh) main .cover .by{margin:6px 0 20px}
+html:lang(zh) main .cover p.inscription,html:lang(zh) main .kicker{font:500 14px/1.7 var(--hei);letter-spacing:.04em;text-transform:none;color:#d4b681}
+html:lang(zh) main :is(.light,.white,.portfolio,.paper,.article) .kicker{color:#775626}
+body .folio-head nav{align-items:center}
+body .folio-head details{position:relative}
+body .folio-head summary{cursor:pointer;list-style:none;line-height:2;padding:3px 0}
+body .folio-head summary::-webkit-details-marker{display:none}
+body .folio-head summary:after{content:" ＋";color:#c8ad7b}
+body .folio-head details[open] summary:after{content:" −"}
+.folio-head .nav-list{position:absolute;top:100%;right:0;z-index:21;padding:10px 20px;background:#251e19;border:1px solid #79634b;width:185px;box-shadow:0 12px 30px #130c0770}
+.folio-head .nav-list a{display:block;padding:10px 0;border-bottom:1px solid #85786555;color:#f2e9d9}
+body .folio-head nav .nav-list a:last-child{color:#f2e9d9;border:0}
+main .phrase{display:inline-block;max-width:100%;text-wrap:balance}
+main .keep{white-space:nowrap}
+main .reading-note .reading-grid{display:block}
+main .reading-note .reading-grid>div:first-child{max-width:72ch}
+main .reading-note .reading-grid>div+div{width:min(100%,910px);margin:30px 0}
+main .reading-note .reading-grid img{max-width:100%;height:auto}
+main .reading-note .source-note{font-size:15px;line-height:1.65}
+main .reading-note .source-note cite{display:block;font:italic 18px/1.55 Georgia,serif;padding-top:8px}
+main .folio figure figcaption,main .kdd-hero figure figcaption,main .kdd-paper-visual figcaption{font-size:15px;line-height:1.7}
+main .reading-note summary{padding-block:12px}
+main .folio .actions,.community-hero .hero-actions{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap}
+main .community-hero .hero-actions .button{font:inherit;min-height:44px;font-size:15px;padding:9px 14px}
+main .community-hero .hero-actions a:not(:first-child){border:0;background:transparent;color:#f3e6cb;text-decoration:underline;text-underline-offset:6px;padding-inline:0}
+main .paper-summary{color:#211a15}
+main .paper-summary .ledger{display:block}
+main .paper-summary .ledger>div>p{max-width:65ch}
+main .paper-summary .ledger>div>a{display:inline-block;margin:0 1.5rem 1rem 0}
+main .paper-summary .ledger .byline{color:#785629}
+main .paper-summary .ledger figure{position:static}
+main .findings{display:grid;grid-template-columns:1fr 1fr;gap:5vw;margin-top:34px}
+main .findings article{border-top:1px solid #997a4b;padding-top:24px;min-width:0}
+main .findings img{height:auto;display:block;width:100%}
+main .findings article p{margin:16px 0}
+main .findings article small{margin-top:8px}
+main .findings .figure-links a{display:inline-block;margin:8px 18px 0 0;font-size:15px}
+main .findings .figure-links{margin-bottom:17px}
+main .findings figure img{padding:12px;background:white}
+main .findings figcaption{color:#675641}
+main .folio .entry p{margin:0 0 10px}
+main .kdd-hero .kdd-hero-meta span{font-size:15px}
+main .kdd-hero-actions a:first-child{background:#e2c99e;color:#201811;border-color:#e2c99e}
+main .reading-note .reading-grid>div+div figure{margin-top:20px}
+main .kdd-band .reading-note{max-width:1100px}
+main .kdd-band .reading-note .reading-grid>div:first-child{max-width:74ch}
+main .kdd-band .reading-note h4{color:#655034}
+main .kdd-band .reading-note h3{font-size:clamp(24px,2.4vw,36px)}
+main .kdd-paper-visual img{max-height:530px;object-fit:contain}
+main .kdd-paper-visual{align-self:center}
+main .kdd-paper .kdd-paper-title{overflow-wrap:anywhere}
+main .folio .cover .inscription{letter-spacing:.05em}
+@media(min-width:1000px){.folio-head details{display:none}}
+@media(max-width:999px){
+ body .folio-head{display:flex;flex-direction:row;align-items:center;gap:8px;padding:11px 0}
+ body .folio-head nav{width:auto;display:flex;flex-wrap:nowrap;gap:18px;font-size:15px}
+ body .folio-head nav>a:not(:last-child){display:none}
+ body .folio-head>a{font-size:22px}
+ main .findings{grid-template-columns:1fr;gap:38px}
+ main .kdd-band{padding-block:44px}
+ main .kdd-paper{display:flex;flex-direction:column;gap:22px}
+ main .kdd-paper .kdd-paper-copy{order:-1}
+ main .kdd-paper-visual{width:min(100%,440px)}
+}
+@media(max-width:560px){
+ main .cover .actions,main .community-hero .hero-actions{justify-content:space-between;gap:6px;font-size:14px;max-width:385px}
+ main .cover .actions a:first-child,main .community-hero .hero-actions .button{font-size:14px;padding:10px 12px}
+ main .cover .actions a:not(:first-child){padding-block:10px}
+ main .cover .spread{gap:28px}
+ main .kdd-hero .kdd-hero-meta{gap:6px 18px}
+ main .kdd-hero .kdd-hero-meta span{font-size:14px}
+ main .kdd-hero .lead,main .community-hero .lead{margin:16px 0}
+ main .kdd-hero .kdd-hero-actions{margin-top:20px}
+ main .kdd-hero .kdd-hero-actions a{font-size:14px;padding:0 13px}
+ main .kdd-hero .kdd-hero-copy{min-width:0}
+ main .kdd-hero .kicker{margin-bottom:14px}
+ main .folio .actions a{font-size:14px}
+ main .kdd-hero .kdd-hero-meta{display:grid;grid-template-columns:1fr}
+ main .kdd-hero figure{margin-top:0}
+ .folio .pair img{aspect-ratio:auto}
+}
+@media(max-width:365px){body .folio-head nav{gap:13px;font-size:14px}body .folio-head>a{font-size:20px}
+ main .cover .actions a:first-child,main .community-hero .hero-actions .button{padding-inline:8px}
+}
+
+#breakdown summary{padding:15px 0;cursor:pointer;color:inherit;font-size:17px}
+#no-hit{padding:12px 0}
+html:lang(zh) main .reading-note figure figcaption{font-size:16px;line-height:1.75}
+main .reading-note figure[id]{scroll-margin-top:30px}
+html:lang(zh) main .reading-note .reading-grid>div:first-child{max-width:44em}
+html:lang(zh) main .reading-note>p{max-width:46em}
+html:lang(zh) .community-hero .lead a{display:inline-block;color:#e4c599;padding-top:8px;text-decoration:underline;text-underline-offset:5px}
+html:lang(zh) main .trace-note{font:16px/1.75 var(--hei)}
+@media(max-width:370px){html:lang(zh) main h1{font-size:26px!important}}
+@media(max-width:560px){html:lang(zh) main .hero-copy .hero-actions a{padding:8px;font-size:14px}html:lang(zh) .hero-copy .hero-actions{gap:6px}}

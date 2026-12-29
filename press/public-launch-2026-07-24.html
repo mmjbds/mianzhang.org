@@ -1,150 +1,129 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Active Compute Cost Sheet v1, 2026-07-24 | Mian Zhang</title>
-  <meta name="description" content="A task-level AI infrastructure cost review covering total and active parameters, model storage, peak activation memory, communication wait, task throughput, energy per task, and idle capacity.">
-  <meta property="og:title" content="Active Compute Cost Sheet v1 | Ouroboros Project">
-  <meta property="og:description" content="A task-level AI infrastructure cost review covering total and active parameters, model storage, peak activation memory, communication wait, task throughput, energy per task, and idle capacity.">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://mianzhang.org/press/public-launch-2026-07-24.html">
-  <meta property="og:image" content="https://mianzhang.org/assets/active-compute-cost-sheet-square-20260724.png">
-  <meta property="og:image:alt" content="Active Compute Cost Sheet v1 public evidence visual.">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="1024">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Active Compute Cost Sheet v1">
-  <meta name="twitter:description" content="A task-level AI infrastructure cost review covering total and active parameters, model storage, peak activation memory, communication wait, task throughput, energy per task, and idle capacity.">
-  <meta name="twitter:image" content="https://mianzhang.org/assets/active-compute-cost-sheet-square-20260724.png">
-  <meta name="twitter:image:alt" content="Active Compute Cost Sheet v1 public evidence visual.">
-  <link rel="icon" href="../favicon.png" type="image/png">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="canonical" href="https://mianzhang.org/press/public-launch-2026-07-24.html">
-  <meta name="robots" content="index,follow">
-  <script type="application/ld+json">{"@context": "https://schema.org","@type": "TechArticle","headline": "Active Compute Cost Sheet v1","description": "A task-level AI infrastructure cost review covering total and active parameters, model storage, peak activation memory, communication wait, task throughput, energy per task, and idle capacity.","datePublished": "2026-07-24","dateModified": "2026-07-24","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-07-24.html","image": "https://mianzhang.org/assets/active-compute-cost-sheet-square-20260724.png","about": ["AI compute","mixture of experts","active parameters","AI infrastructure cost","activation memory","communication overhead","task throughput","energy per task","AI procurement","data center efficiency"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Active Compute Cost Sheet v1, 2026-07-24 | Mian Zhang</title>
+<meta content="A task-level AI infrastructure cost review covering total and active parameters, model storage, peak activation memory, communication wait, task throughput, energy per task, and idle capacity." name="description"/>
+<meta content="Active Compute Cost Sheet v1 | Ouroboros Project" property="og:title"/>
+<meta content="A task-level AI infrastructure cost review covering total and active parameters, model storage, peak activation memory, communication wait, task throughput, energy per task, and idle capacity." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://mianzhang.org/press/public-launch-2026-07-24.html" property="og:url"/>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" property="og:image"/>
+<meta content="Mian Zhang · Research archive" property="og:image:alt"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Active Compute Cost Sheet v1" name="twitter:title"/>
+<meta content="A task-level AI infrastructure cost review covering total and active parameters, model storage, peak activation memory, communication wait, task throughput, energy per task, and idle capacity." name="twitter:description"/>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" name="twitter:image"/>
+<meta content="Mian Zhang · Research archive" name="twitter:image:alt"/>
+<link href="../favicon.png" rel="icon" type="image/png"/>
+<link href="../styles.css" rel="stylesheet"/>
+<link href="https://mianzhang.org/press/public-launch-2026-07-24.html" rel="canonical"/>
+<meta content="index,follow" name="robots"/>
+<script type="application/ld+json">{"@context": "https://schema.org","@type": "TechArticle","headline": "Active Compute Cost Sheet v1","description": "A task-level AI infrastructure cost review covering total and active parameters, model storage, peak activation memory, communication wait, task throughput, energy per task, and idle capacity.","datePublished": "2026-07-24","dateModified": "2026-07-24","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-07-24.html","image": "https://mianzhang.org/assets/active-compute-cost-sheet-square-20260724.png","about": ["AI compute","mixture of experts","active parameters","AI infrastructure cost","activation memory","communication overhead","task throughput","energy per task","AI procurement","data center efficiency"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
 <body>
-  <div class="site-texture" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="https://mianzhang.org/index.html" aria-label="Mian Zhang home">
-      <span class="brand-mark"></span>
-      <span>Mian Zhang</span>
-    </a>
-    <nav aria-label="Primary navigation">
-      <a href="https://mianzhang.org/index.html">Home</a>
-      <a href="https://mianzhang.org/papers/index.html">Papers</a>
-      <a href="https://mianzhang.org/evidence/index.html">Evidence</a>
-      <a href="https://mianzhang.org/concepts/index.html">Concepts</a>
-      <a href="https://mianzhang.org/technology/index.html">Technology</a>
-      <a href="https://mianzhang.org/counterexamples/index.html">Counterexamples</a>
-      <a href="https://mianzhang.org/systems/index.html">Systems</a>
-      <a href="https://mianzhang.org/zh/">Chinese</a>
-      <a href="https://mianzhang.org/open-source/index.html">Open Source</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero article-hero">
-      <div class="hero-copy">
-        <p class="kicker">Public Release - 2026-07-24</p>
-        <h1>AI task cost is not a parameter count.</h1>
-        <p class="lead">Artifact: active_compute_cost_sheet_v1. This cost sheet separates a model-size headline from the runtime resources used by a real task. Its accounting structure is real_cost = active_compute + routing + communication + activation_memory + idle_capacity.</p>
-        <div class="signature-line" aria-label="active_compute_cost_sheet_v1 fields">
-          <span>total_parameters</span>
-          <span>active_parameters</span>
-          <span>model_storage</span>
-          <span>peak_activation</span>
-          <span>communication_wait</span>
-          <span>task_throughput</span>
-          <span>energy_per_task</span>
-        </div>
-        <div class="hero-actions">
-          <a class="button primary" href="https://mianzhang.org/evidence/index.html">Evidence Map</a>
-          <a class="button" href="https://mianzhang.org/registries/index.html">Registries</a>
-          <a class="button" href="https://mianzhang.org/boundaries/index.html">Boundaries</a>
-          <a class="button" href="https://mianzhang.org/counterexamples/index.html">Counterexamples</a>
-        </div>
-      </div>
-      <figure class="hero-visual">
-        <img src="../assets/active-compute-cost-sheet-square-20260724.png" alt="Active Compute Cost Sheet v1 public evidence visual.">
-      </figure>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Accounting</p>
-        <h2>A model-size headline is not a procurement ledger.</h2>
-      </div>
-      <div class="body-text">
-        <p>Total parameters describe one architectural scale. They do not state how many parameters are active for a task, how much memory peaks during execution, how long distributed workers wait, or how many accepted tasks the system completes per unit of energy and time.</p>
-      </div>
-    </section>
-
-    <section class="section split reverse">
-      <figure class="feature-visual">
-        <img src="../assets/routing-communication-overhead-20260724.png" alt="Sparse activation reduces one term, not the entire bill.">
-      </figure>
-      <div class="body-text">
-        <p class="kicker">Runtime</p>
-        <h2>Sparse activation reduces one term, not the entire bill.</h2>
-        <p>The cost sheet records real_cost = active_compute + routing + communication + activation_memory + idle_capacity. Routing and sparse experts can reduce active compute while communication, memory, replication, retry, and idle-capacity costs remain material at the task level.</p>
-      </div>
-    </section>
-
-    <section class="section split reverse">
-      <figure class="feature-visual">
-        <img src="../assets/active-parameters-memory-bandwidth-20260724.png" alt="A 35B-total, roughly 3B-active case is an example, not a universal price.">
-      </figure>
-      <div class="body-text">
-        <p class="kicker">Boundary</p>
-        <h2>A 35B-total, roughly 3B-active case is an example, not a universal price.</h2>
-        <p>The public example is bounded to one mixture-of-experts model and a specific software and hardware environment. This sheet does not guarantee another model&#x27;s performance or cost, predict electricity prices, or replace workload-specific measurement of throughput, retries, memory, and energy per task.</p>
-      </div>
-    </section>
-
-    <section class="section cards compact-cards">
-      <article>
-        <span class="card-index">1</span>
-        <h3>total_parameters</h3>
-        <p>The full parameter count represented by the model architecture and stored weights.</p>
-      </article>
-      <article>
-        <span class="card-index">2</span>
-        <h3>active_parameters</h3>
-        <p>The subset of parameters activated for the measured token, request, or task path.</p>
-      </article>
-      <article>
-        <span class="card-index">3</span>
-        <h3>model_storage</h3>
-        <p>The storage footprint for weights, formats, replicas, and required runtime copies.</p>
-      </article>
-      <article>
-        <span class="card-index">4</span>
-        <h3>peak_activation</h3>
-        <p>The maximum activation-memory demand observed under the stated workload and batch.</p>
-      </article>
-      <article>
-        <span class="card-index">5</span>
-        <h3>communication_wait</h3>
-        <p>The measured delay from routing, synchronization, transfer, and distributed execution.</p>
-      </article>
-      <article>
-        <span class="card-index">6</span>
-        <h3>task_throughput</h3>
-        <p>Completed tasks per unit time under a declared workload, quality threshold, and retry policy.</p>
-      </article>
-      <article>
-        <span class="card-index">7</span>
-        <h3>energy_per_task</h3>
-        <p>Energy consumed per accepted task result, including retries and relevant idle capacity.</p>
-      </article>
-    </section>
-  </main>
-
-  <footer>
-    <span>(C) 2026 Mian Zhang. Public evidence notes for Wisdom Science and the Ouroboros Project.</span>
-  </footer>
+<div aria-hidden="true" class="site-texture"></div>
+<header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
+<main id="main-content">
+<section class="hero article-hero">
+<div class="hero-copy">
+<p class="kicker">Public Release - 2026-07-24</p>
+<aside class="rc-record">Historical record · 2026-07-24</aside><h1>AI task cost is not a parameter count.</h1>
+<p class="lead">Artifact: active_compute_cost_sheet_v1. This cost sheet separates a model-size headline from the runtime resources used by a real task. Its accounting structure is real_cost = active_compute + routing + communication + activation_memory + idle_capacity.</p>
+<div aria-label="active_compute_cost_sheet_v1 fields" class="signature-line">
+<span>Total parameters</span>
+<span>Active parameters</span>
+<span>Model storage</span>
+<span>Peak activation</span>
+<span>Communication wait</span>
+<span>Task throughput</span>
+<span>Energy per task</span>
+</div>
+<div class="hero-actions">
+<a class="button primary" href="/evidence/index.html">Evidence Map</a>
+<a class="button" href="/registries/index.html">Registries</a>
+<a class="button" href="/boundaries/index.html">Boundaries</a>
+<a class="button" href="/counterexamples/index.html">Counterexamples</a>
+</div>
+</div>
+<figure class="hero-visual">
+<a href="../assets/active-compute-cost-sheet-square-20260724.png"><img alt="Active Compute Cost Sheet v1 public evidence visual." height="1024" loading="lazy" src="../assets/active-compute-cost-sheet-square-20260724.png" width="1024"/></a>
+</figure>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Accounting</p>
+<h2>A model-size headline is not a procurement ledger.</h2>
+</div>
+<div class="body-text">
+<p>Total parameters describe one architectural scale. They do not state how many parameters are active for a task, how much memory peaks during execution, how long distributed workers wait, or how many accepted tasks the system completes per unit of energy and time.</p>
+</div>
+</section>
+<section class="section split reverse">
+<figure class="feature-visual">
+<a href="../assets/routing-communication-overhead-20260724.png"><img alt="Sparse activation reduces one term, not the entire bill." height="1024" loading="lazy" src="../assets/routing-communication-overhead-20260724.png" width="1024"/></a>
+</figure>
+<div class="body-text">
+<p class="kicker">Runtime</p>
+<h2>Sparse activation reduces one term, not the entire bill.</h2>
+<p>The cost sheet records real_cost = active_compute + routing + communication + activation_memory + idle_capacity. Routing and sparse experts can reduce active compute while communication, memory, replication, retry, and idle-capacity costs remain material at the task level.</p>
+</div>
+</section>
+<section class="section split reverse">
+<figure class="feature-visual">
+<a href="../assets/active-parameters-memory-bandwidth-20260724.png"><img alt="A 35B-total, roughly 3B-active case is an example, not a universal price." height="1024" loading="lazy" src="../assets/active-parameters-memory-bandwidth-20260724.png" width="1024"/></a>
+</figure>
+<div class="body-text">
+<p class="kicker">Boundary</p>
+<h2>A 35B-total, roughly 3B-active case is an example, not a universal price.</h2>
+<p>The public example is bounded to one mixture-of-experts model and a specific software and hardware environment. This sheet does not guarantee another model's performance or cost, predict electricity prices, or replace workload-specific measurement of throughput, retries, memory, and energy per task.</p>
+</div>
+</section>
+<section class="section cards compact-cards">
+<article>
+<span class="card-index">1</span>
+<h3>Total parameters</h3>
+<p>The full parameter count represented by the model architecture and stored weights.</p>
+</article>
+<article>
+<span class="card-index">2</span>
+<h3>Active parameters</h3>
+<p>The subset of parameters activated for the measured token, request, or task path.</p>
+</article>
+<article>
+<span class="card-index">3</span>
+<h3>Model storage</h3>
+<p>The storage footprint for weights, formats, replicas, and required runtime copies.</p>
+</article>
+<article>
+<span class="card-index">4</span>
+<h3>Peak activation</h3>
+<p>The maximum activation-memory demand observed under the stated workload and batch.</p>
+</article>
+<article>
+<span class="card-index">5</span>
+<h3>Communication wait</h3>
+<p>The measured delay from routing, synchronization, transfer, and distributed execution.</p>
+</article>
+<article>
+<span class="card-index">6</span>
+<h3>Task throughput</h3>
+<p>Completed tasks per unit time under a declared workload, quality threshold, and retry policy.</p>
+</article>
+<article>
+<span class="card-index">7</span>
+<h3>Energy per task</h3>
+<p>Energy consumed per accepted task result, including retries and relevant idle capacity.</p>
+</article>
+</section>
+<details class="related-nav"><summary>More from this archive</summary><a href="/papers/index.html">Papers</a><a href="/evidence/index.html">Evidence</a><a href="/concepts/index.html">Concepts</a><a href="/technology/index.html">Technology</a><a href="/counterexamples/index.html">Counterexamples</a><a href="/systems/index.html">Systems</a><a href="/open-source/index.html">Open Source</a></details><nav aria-label="Related research" class="rc-path"><a href="/#portfolio">Findings</a><a href="/#research">Open questions</a></nav></main>
+<footer>
+<span>(C) 2026 Mian Zhang. Public evidence notes for Wisdom Science and the Ouroboros Project.</span>
+<a class="r4ref" href="/demos/">Demos</a><a class="r4ref" href="/questions/">Example</a></footer>
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2034c57ea32d4ea6b8d882fb2eb2b9c9"}'></script>
 <!-- End Cloudflare Web Analytics -->

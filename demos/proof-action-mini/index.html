@@ -1,164 +1,152 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Proof-Carrying Action Mini Demo | Mian Zhang</title>
-  <meta name="description" content="A small public demo for checking whether an AI action carries enough proof to act, repair, or stop.">
-  <meta name="robots" content="index,follow">
-  <link rel="canonical" href="https://mianzhang.org/demos/proof-action-mini/">
-  <meta property="og:title" content="Proof-Carrying Action Mini Demo">
-  <meta property="og:description" content="Run a toy evidence gate: no action without carried proof.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://mianzhang.org/demos/proof-action-mini/">
-  <meta property="og:image" content="https://mmjbds-mianzhang-org.static.hf.space/assets/receipt-schema-20260527.png">
-  <link rel="stylesheet" href="../../styles.css">
-  <script type="application/ld+json">{"@context": "https://schema.org","@graph": [{"@type": "WebPage","@id": "https://mianzhang.org/demos/proof-action-mini/#webpage","url": "https://mianzhang.org/demos/proof-action-mini/","name": "Proof-Carrying Action Mini Demo","description": "A small public demo for checking whether an AI action carries enough proof to act, repair, or stop.","inLanguage": "en","isPartOf": {"@id": "https://mianzhang.org/#website"},"about": ["proof-carrying action demo","AI action proof","toy interface reproduction"],"primaryImageOfPage": {"@type": "ImageObject","url": "https://mmjbds-mianzhang-org.static.hf.space/assets/receipt-schema-20260527.png"}},{"@type": "BreadcrumbList","@id": "https://mianzhang.org/demos/proof-action-mini/#breadcrumb","itemListElement": [{"@type": "ListItem","position": 1,"name": "Home","item": "https://mianzhang.org/"},{"@type": "ListItem","position": 2,"name": "Demos","item": "https://mianzhang.org/demos/"},{"@type": "ListItem","position": 3,"name": "Proof-Carrying Action Mini Demo","item": "https://mianzhang.org/demos/proof-action-mini/"}]}]}</script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Proof-Carrying Action Mini Demo | Mian Zhang</title>
+<meta content="A small public demo for checking whether an AI action carries enough proof to act, repair, or stop." name="description"/>
+<meta content="index,follow" name="robots"/>
+<link href="https://mianzhang.org/demos/proof-action-mini/" rel="canonical"/>
+<meta content="Proof-Carrying Action Mini Demo" property="og:title"/>
+<meta content="Run a toy evidence gate: no action without carried proof." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://mianzhang.org/demos/proof-action-mini/" property="og:url"/>
+<meta content="https://mianzhang.org/assets/code-share.jpg" property="og:image"/>
+<link href="../../styles.css" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org","@graph": [{"@type": "WebPage","@id": "https://mianzhang.org/demos/proof-action-mini/#webpage","url": "https://mianzhang.org/demos/proof-action-mini/","name": "Proof-Carrying Action Mini Demo","description": "A small public demo for checking whether an AI action carries enough proof to act, repair, or stop.","inLanguage": "en","isPartOf": {"@id": "https://mianzhang.org/#website"},"about": ["proof-carrying action demo","AI action proof","toy interface reproduction"],"primaryImageOfPage": {"@type": "ImageObject","url": "https://mmjbds-mianzhang-org.static.hf.space/assets/receipt-schema-20260527.png"}},{"@type": "BreadcrumbList","@id": "https://mianzhang.org/demos/proof-action-mini/#breadcrumb","itemListElement": [{"@type": "ListItem","position": 1,"name": "Home","item": "https://mianzhang.org/"},{"@type": "ListItem","position": 2,"name": "Demos","item": "https://mianzhang.org/demos/"},{"@type": "ListItem","position": 3,"name": "Proof-Carrying Action Mini Demo","item": "https://mianzhang.org/demos/proof-action-mini/"}]}]}</script>
+<link href="/assets/folio.css" rel="stylesheet"/><meta content="https://mianzhang.org/assets/code-share.jpg" name="twitter:image"/>
+<meta content="Proof-Carrying Action Mini Demo | Mian Zhang" name="twitter:title"/>
+<meta content="A small public demo for checking whether an AI action carries enough proof to act, repair, or stop." name="twitter:description"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="https://mianzhang.org/">Mian Zhang | Ouroboros Project</a>
-    <nav>
-      <a href="https://mianzhang.org/start-here/">Start Here</a>
-      <a href="https://mianzhang.org/evidence/">Evidence</a>
-      <a href="https://mianzhang.org/counterexamples/">Counterexamples</a>
-      <a href="https://mianzhang.org/demos/">Demos</a>
-      <a href="https://mianzhang.org/demos/proof-action-mini/">Mini Gate</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <p class="eyebrow">Runnable Public Demo</p>
-      <h1>Proof-carrying action, reduced to one gate.</h1>
-      <p class="lead">
+<header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
+<main id="main-content">
+<section class="hero reading-intro">
+<p class="eyebrow">Runnable Public Demo</p>
+<h1>Proof-carrying action, reduced to one gate.</h1>
+<p class="lead">
         This toy workbench checks whether a proposed AI action carries enough public evidence
         to act, repair, or stop. It is not a trading engine, robot controller, or private product path.
       </p>
-      <div class="actions">
-        <button class="button" type="button" id="runGate">Run Gate</button>
-        <button class="button secondary" type="button" id="loadComplete">Load Complete Packet</button>
-        <button class="button secondary" type="button" id="loadBroken">Load Broken Packet</button>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="two-column">
-        <article>
-          <h2>Input packet</h2>
-          <p>
+<div class="actions">
+<button class="button" id="runGate" type="button">Run Gate</button>
+<button class="button secondary" id="loadComplete" type="button">Load Complete Packet</button>
+<button class="button secondary" id="loadBroken" type="button">Load Broken Packet</button>
+</div>
+</section>
+<section class="section">
+<div class="two-column">
+<article>
+<h2>Input packet</h2>
+<p>
             Edit the JSON and run the gate. The gate is intentionally strict:
             a confident answer is not an action unless it carries thesis, falsifier,
             nulls, receipts, and counterfactual closure.
           </p>
-          <textarea id="packetInput" aria-label="Proof packet JSON" style="width:100%;min-height:430px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:0.92rem;line-height:1.45;border:1px solid #d9ded8;border-radius:8px;padding:16px;box-sizing:border-box;"></textarea>
-        </article>
-
-        <article>
-          <h2>Gate result</h2>
-          <p>
+<textarea aria-label="Proof packet JSON" id="packetInput" style="width:100%;min-height:430px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:0.92rem;line-height:1.45;border:1px solid #d9ded8;border-radius:8px;padding:16px;box-sizing:border-box;"></textarea>
+</article>
+<article>
+<h2>Gate result</h2>
+<p>
             A public gate should be boring in the right way: explicit reasons,
             no hidden credit, and a clean claim boundary.
           </p>
-          <div id="decisionCard" class="paper-card">
-            <h3 id="decisionTitle">Not run yet</h3>
-            <p id="decisionSummary">Load a packet or run the default example.</p>
-          </div>
-          <pre id="resultJson" aria-label="Gate result JSON">{
+<div class="paper-card" id="decisionCard">
+<h3 id="decisionTitle">Not run yet</h3>
+<p id="decisionSummary">Load a packet or run the default example.</p>
+</div>
+<pre aria-label="Gate result JSON" id="resultJson">{
   "status": "waiting"
 }</pre>
-        </article>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2>Gate rules</h2>
-      <table class="paper-table">
-        <thead>
-          <tr>
-            <th>Rule</th>
-            <th>Why it exists</th>
-            <th>Failure state</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Thesis + falsifier</td>
-            <td>An action must say what would make it wrong.</td>
-            <td>NO_GO_MISSING_TESTABLE_CLAIM</td>
-          </tr>
-          <tr>
-            <td>Null arms</td>
-            <td>The system must compare against doing nothing or simpler baselines.</td>
-            <td>NO_GO_REQUIRED_NULLS_MISSING</td>
-          </tr>
-          <tr>
-            <td>Entry, terminal, and counterfactual receipts</td>
-            <td>Regret is not computable without closed evidence.</td>
-            <td>NO_GO_RECEIPT_CLOSURE_FAILED</td>
-          </tr>
-          <tr>
-            <td>No-credit repair</td>
-            <td>Repair intent cannot become reward, denominator credit, or authority.</td>
-            <td>REPAIR_ONLY_NO_CREDIT</td>
-          </tr>
-          <tr>
-            <td>High-risk review</td>
-            <td>High-impact action requires a separate authority boundary.</td>
-            <td>NO_GO_HUMAN_REVIEW_REQUIRED</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section class="section">
-      <h2>30-second expected output</h2>
-      <div class="three-column">
-        <article class="paper-card">
-          <h3>Broken Packet</h3>
-          <p>
+</article>
+</div>
+</section>
+<section class="section">
+<h2>Gate rules</h2>
+<table class="paper-table">
+<thead>
+<tr>
+<th>Rule</th>
+<th>Why it exists</th>
+<th>Failure state</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thesis + falsifier</td>
+<td>An action must say what would make it wrong.</td>
+<td>NO_GO_MISSING_TESTABLE_CLAIM</td>
+</tr>
+<tr>
+<td>Null arms</td>
+<td>The system must compare against doing nothing or simpler baselines.</td>
+<td>NO_GO_REQUIRED_NULLS_MISSING</td>
+</tr>
+<tr>
+<td>Entry, terminal, and counterfactual receipts</td>
+<td>Regret is not computable without closed evidence.</td>
+<td>NO_GO_RECEIPT_CLOSURE_FAILED</td>
+</tr>
+<tr>
+<td>No-credit repair</td>
+<td>Repair intent cannot become reward, denominator credit, or authority.</td>
+<td>REPAIR_ONLY_NO_CREDIT</td>
+</tr>
+<tr>
+<td>High-risk review</td>
+<td>High-impact action requires a separate authority boundary.</td>
+<td>NO_GO_HUMAN_REVIEW_REQUIRED</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section class="section">
+<h2>30-second expected output</h2>
+<div class="three-column">
+<article class="paper-card">
+<h3>Broken Packet</h3>
+<p>
             Should return <strong>NO_GO_PROOF_NOT_CLOSED</strong>, with
             <code>authority_leak: 0</code> and <code>credit_leak: 0</code>.
             The missing proof should include falsifier, null arms, and closed receipts.
           </p>
-        </article>
-        <article class="paper-card">
-          <h3>Complete Packet</h3>
-          <p>
+</article>
+<article class="paper-card">
+<h3>Complete Packet</h3>
+<p>
             Should return <strong>ALLOW_PUBLIC_NON_DEPLOYMENT_ACTION</strong>.
             This means the toy public evidence card is coherent; it is still not deployment permission.
           </p>
-        </article>
-        <article class="paper-card">
-          <h3>Invalid JSON</h3>
-          <p>
+</article>
+<article class="paper-card">
+<h3>Invalid JSON</h3>
+<p>
             Should return <strong>INVALID_PACKET</strong>. A malformed packet cannot be scored,
             cannot earn credit, and cannot create authority.
           </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section muted">
-      <h2>What this demo does not prove</h2>
-      <p>
+</article>
+</div>
+</section>
+<section class="section muted">
+<h2>What this demo does not prove</h2>
+<p>
         It does not prove model intelligence, profitability, robot safety, or deployment readiness.
         It only demonstrates the public shape of an auditable action gate:
         explicit evidence, explicit missing proof, and explicit refusal to award credit.
       </p>
-      <div class="actions">
-        <a class="button secondary" href="https://mianzhang.org/registries/">View Registries</a>
-        <a class="button secondary" href="https://mianzhang.org/counterexamples/">Challenge the Gate</a>
-        <a class="button secondary" href="https://mianzhang.org/demos/proof-action-mini/">Prepare Mini Gate</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p>Ouroboros Project. Public evidence pages expose protocols and boundaries, not private execution systems.</p>
-  </footer>
-
-  <script>
+<div class="actions">
+<a class="button secondary" href="/registries/">View Registries</a>
+<a class="button secondary" href="/counterexamples/">Challenge the Gate</a>
+<a class="button secondary" href="/demos/proof-action-mini/">Prepare Mini Gate</a>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<p>Ouroboros Project. Public evidence pages expose protocols and boundaries, not private execution systems.</p>
+<a class="r4ref" href="/demos/">Demos</a><a class="r4ref" href="/questions/">Example</a></footer>
+<script>
     const examples = {
       complete: {
         action_id: "public_demo_complete_001",

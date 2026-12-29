@@ -1,188 +1,170 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Humanoid Robot Failure Safety and Evidence Downgrade | Mian Zhang</title>
-  <meta name="description" content="A robotics guide for humanoid robot failure safety: perception uncertainty, physical failure, downgrade rules, stop states, and public evidence boundaries.">
-  <meta property="og:title" content="Humanoid Robot Failure Safety and Evidence Downgrade | Ouroboros Project">
-  <meta property="og:description" content="A robotics guide for humanoid robot failure safety: perception uncertainty, physical failure, downgrade rules, stop states, and public evidence boundaries.">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://mianzhang.org/robotics/humanoid-robot-failure-safety/">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" href="/favicon.png" type="image/png">
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="canonical" href="https://mianzhang.org/robotics/humanoid-robot-failure-safety/">
-  <meta name="robots" content="index,follow">
-  <script type="application/ld+json">{"@context": "https://schema.org","@graph": [{"@type": "WebPage","@id": "https://mianzhang.org/robotics/humanoid-robot-failure-safety/#webpage","url": "https://mianzhang.org/robotics/humanoid-robot-failure-safety/","name": "Humanoid Robot Failure Safety and Evidence Downgrade","description": "A robotics guide for humanoid robot failure safety: perception uncertainty, physical failure, downgrade rules, stop states, and public evidence boundaries.","inLanguage": "en","isPartOf": {"@id": "https://mianzhang.org/#website"},"about": ["humanoid robot failure safety","robot learning from failure","embodied AI safety","robot perception uncertainty","VLA safety","robot stop rule"],"mainEntity": {"@id": "https://mianzhang.org/robotics/humanoid-robot-failure-safety/#faq"}},{"@type": "BreadcrumbList","@id": "https://mianzhang.org/robotics/humanoid-robot-failure-safety/#breadcrumb","itemListElement": [{"@type": "ListItem","position": 1,"name": "Home","item": "https://mianzhang.org/"},{"@type": "ListItem","position": 2,"name": "Robotics","item": "https://mianzhang.org/robotics/"},{"@type": "ListItem","position": 3,"name": "Humanoid Robot Failure Safety and Evidence Downgrade","item": "https://mianzhang.org/robotics/humanoid-robot-failure-safety/"}]},{"@type": "FAQPage","@id": "https://mianzhang.org/robotics/humanoid-robot-failure-safety/#faq","mainEntity": [{"@type": "Question","name": "Is a robot demo deployment proof?","acceptedAnswer": {"@type": "Answer","text": "No. It is evidence only inside its validated boundary."}},{"@type": "Question","name": "What should uncertain vision do?","acceptedAnswer": {"@type": "Answer","text": "Downgrade the claim, stop, ask for review, or log unresolved status."}},{"@type": "Question","name": "Why mention failure?","acceptedAnswer": {"@type": "Answer","text": "Failure is the material that tells the system where its boundary actually is."}}]}]}</script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Humanoid Robot Failure Safety and Evidence Downgrade | Mian Zhang</title>
+<meta content="A robotics guide for humanoid robot failure safety: perception uncertainty, physical failure, downgrade rules, stop states, and public evidence boundaries." name="description"/>
+<meta content="Humanoid Robot Failure Safety and Evidence Downgrade | Ouroboros Project" property="og:title"/>
+<meta content="A robotics guide for humanoid robot failure safety: perception uncertainty, physical failure, downgrade rules, stop states, and public evidence boundaries." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://mianzhang.org/robotics/humanoid-robot-failure-safety/" property="og:url"/>
+<meta content="summary" name="twitter:card"/>
+<link href="/favicon.png" rel="icon" type="image/png"/>
+<link href="/styles.css" rel="stylesheet"/>
+<link href="https://mianzhang.org/robotics/humanoid-robot-failure-safety/" rel="canonical"/>
+<meta content="index,follow" name="robots"/>
+<script type="application/ld+json">{"@context": "https://schema.org","@graph": [{"@type": "WebPage","@id": "https://mianzhang.org/robotics/humanoid-robot-failure-safety/#webpage","url": "https://mianzhang.org/robotics/humanoid-robot-failure-safety/","name": "Humanoid Robot Failure Safety and Evidence Downgrade","description": "A robotics guide for humanoid robot failure safety: perception uncertainty, physical failure, downgrade rules, stop states, and public evidence boundaries.","inLanguage": "en","isPartOf": {"@id": "https://mianzhang.org/#website"},"about": ["humanoid robot failure safety","robot learning from failure","embodied AI safety","robot perception uncertainty","VLA safety","robot stop rule"],"mainEntity": {"@id": "https://mianzhang.org/robotics/humanoid-robot-failure-safety/#faq"}},{"@type": "BreadcrumbList","@id": "https://mianzhang.org/robotics/humanoid-robot-failure-safety/#breadcrumb","itemListElement": [{"@type": "ListItem","position": 1,"name": "Home","item": "https://mianzhang.org/"},{"@type": "ListItem","position": 2,"name": "Robotics","item": "https://mianzhang.org/robotics/"},{"@type": "ListItem","position": 3,"name": "Humanoid Robot Failure Safety and Evidence Downgrade","item": "https://mianzhang.org/robotics/humanoid-robot-failure-safety/"}]},{"@type": "FAQPage","@id": "https://mianzhang.org/robotics/humanoid-robot-failure-safety/#faq","mainEntity": [{"@type": "Question","name": "Is a robot demo deployment proof?","acceptedAnswer": {"@type": "Answer","text": "No. It is evidence only inside its validated boundary."}},{"@type": "Question","name": "What should uncertain vision do?","acceptedAnswer": {"@type": "Answer","text": "Downgrade the claim, stop, ask for review, or log unresolved status."}},{"@type": "Question","name": "Why mention failure?","acceptedAnswer": {"@type": "Answer","text": "Failure is the material that tells the system where its boundary actually is."}}]}]}</script>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" property="og:image"/>
+<meta content="https://mianzhang.org/assets/archive-share.jpg" name="twitter:image"/>
+<meta content="Humanoid Robot Failure Safety and Evidence Downgrade | Mian Zhang" name="twitter:title"/>
+<meta content="A robotics guide for humanoid robot failure safety: perception uncertainty, physical failure, downgrade rules, stop states, and public evidence boundaries." name="twitter:description"/>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
 <body>
-  <div class="site-texture" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="https://mianzhang.org/" aria-label="Mian Zhang home">
-      <span class="brand-mark"></span>
-      <span>Mian Zhang</span>
-    </a>
-    <nav aria-label="Primary navigation">
-      <a href="https://mianzhang.org/">Home</a>
-      <a href="https://mianzhang.org/guides/">Guides</a>
-      <a href="https://mianzhang.org/papers/">Papers</a>
-      <a href="https://mianzhang.org/evidence/">Evidence</a>
-      <a href="https://mianzhang.org/concepts/">Concepts</a>
-      <a href="https://mianzhang.org/counterexamples/">Counterexamples</a>
-      <a href="https://mianzhang.org/community/">Community</a>
-      <a href="https://mianzhang.org/zh/">Chinese</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="kicker">Robotics / Failure Safety</p>
-        <h1>A robot that cannot downgrade perception should not upgrade action.</h1>
-        <p class="lead">Humanoid robot safety is not only about impressive demos. The real question is what happens when vision is uncertain, contact fails, or the scene changes.</p>
-        <div class="signature-line" aria-label="Search terms">
-          <span>humanoid robot failure safety</span>
-          <span>robot learning from failure</span>
-          <span>embodied AI safety</span>
-          <span>robot perception uncertainty</span>
-          <span>VLA safety</span>
-          <span>robot stop rule</span>
-        </div>
-        <div class="hero-actions">
-          <a class="button primary" href="https://mianzhang.org/evidence/">Evidence Map</a>
-          <a class="button" href="https://mianzhang.org/papers/">Papers</a>
-          <a class="button" href="https://mianzhang.org/registries/">Registries</a>
-          <a class="button" href="https://mianzhang.org/counterexamples/">Counterexamples</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Search Intent</p>
-        <h2>The reader wants to know how robot failures become safer behavior.</h2>
-      </div>
-      <div class="body-text">
-        <ul class="check-list">
-          <li>What should a robot do when perception is uncertain?</li>
-          <li>How should physical failure be logged?</li>
-          <li>When is a demo not deployment proof?</li>
-          <li>What is an evidence downgrade rule?</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Failure</p>
-        <h2>Physical failure has to change the claim.</h2>
-      </div>
-      <div class="body-text">
-        <p>A robot demo may show one successful trajectory. That does not prove robust deployment. Occlusion, contact, lighting, object shift, or ambiguous affordance should narrow the claim.</p>
-        <p>If uncertainty stays hidden, the public story becomes stronger while the evidence stays weak.</p>
-      </div>
-    </section>
-    <section class="section split">
-      <div>
-        <p class="kicker">Rule</p>
-        <h2>Uncertain perception should route to stop, review, or downgraded wording.</h2>
-      </div>
-      <div class="body-text">
-        <p>The system should log what changed: candidate object, confidence, occlusion, contact state, recovery attempt, and human review status.</p>
-        <p>The public claim should match the validated envelope. Screenshot recognition is not the same as physical competence.</p>
-      </div>
-    </section>
-    <section class="section split">
-      <div>
-        <p class="kicker">Boundary</p>
-        <h2>A safer robot claim is often a narrower robot claim.</h2>
-      </div>
-      <div class="body-text">
-        <p>Narrowing is not weakness. It prevents a single impressive run from being mistaken for a general deployment claim.</p>
-      </div>
-    </section>
-
-    <section class="section portfolio">
-      <div class="section-head">
-        <p class="kicker">Evidence Route</p>
-        <h2>Where the claim can be checked.</h2>
-        <p>This page is an entry point, not a standalone proof. It routes the reader to evidence, DOI records, registries, public challenge paths, and explicit non-claims.</p>
-      </div>
-      <div class="paper-table" role="table" aria-label="Humanoid Robot Failure Safety and Evidence Downgrade evidence routes">
-        <div class="paper-row paper-row-extended head" role="row">
-          <span>Kind</span><span>Anchor</span><span>URL</span><span>Role</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Evidence Map</span><span>Public evidence map</span><span><a href="https://mianzhang.org/evidence/">https://mianzhang.org/evidence/</a></span><span>Start from supported claims and known boundaries.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Paper Index</span><span>DOI and paper status map</span><span><a href="https://mianzhang.org/papers/">https://mianzhang.org/papers/</a></span><span>Use paper-specific DOI records for paper claims.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Registries</span><span>Machine-readable registries</span><span><a href="https://mianzhang.org/registries/">https://mianzhang.org/registries/</a></span><span>Inspect claim, evidence, counterexample, and action records.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Challenge</span><span>Counterexample submission</span><span><a href="https://mianzhang.org/counterexamples/">https://mianzhang.org/counterexamples/</a></span><span>Submit a counterexample, identify missing evidence, or request a stronger baseline.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Archive</span><span>Zenodo portfolio index</span><span><a href="https://zenodo.org/records/20027295">https://zenodo.org/records/20027295</a></span><span>Long-term archive index; cite specific DOI records where available.</span><span></span><span></span><span></span>
-        </div>
-        <div class="paper-row paper-row-extended" role="row">
-          <span>Concept</span><span>Robot/Vision Downgrade Rule</span><span><a href="https://mianzhang.org/concepts/robot-vision-downgrade-rule.html">https://mianzhang.org/concepts/robot-vision-downgrade-rule.html</a></span><span>Perception uncertainty and deployment-language boundary.</span><span></span><span></span><span></span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section split">
-      <div>
-        <p class="kicker">Boundary</p>
-        <h2>What this page does not prove.</h2>
-      </div>
-      <div class="body-text">
-        <ul class="check-list">
-          <li>This page does not claim real robot deployment.</li>
-          <li>It does not certify hardware safety.</li>
-          <li>It does not replace robotics safety engineering or physical testing.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section cards compact-cards">
-      <article>
-        <span class="card-index">FAQ</span>
-        <h3>Is a robot demo deployment proof?</h3>
-        <p>No. It is evidence only inside its validated boundary.</p>
-      </article>
-      <article>
-        <span class="card-index">FAQ</span>
-        <h3>What should uncertain vision do?</h3>
-        <p>Downgrade the claim, stop, ask for review, or log unresolved status.</p>
-      </article>
-      <article>
-        <span class="card-index">FAQ</span>
-        <h3>Why mention failure?</h3>
-        <p>Failure is the material that tells the system where its boundary actually is.</p>
-      </article>
-    </section>
-
-    <section class="section cards compact-cards">
-      <article>
-        <span class="card-index">Robotics</span>
-        <h3>Robot Learning From Physical Failure</h3>
-        <p><a href="https://mianzhang.org/robotics/robot-learning-from-failure/">Open route</a></p>
-      </article>
-      <article>
-        <span class="card-index">Robotics</span>
-        <h3>VLA Safety Evidence Downgrade</h3>
-        <p><a href="https://mianzhang.org/robotics/vla-safety-evidence-downgrade/">Open route</a></p>
-      </article>
-    </section>
-  </main>
-
-  <footer>
-    <span>(C) 2026 Mian Zhang. Long-tail pages connect real search questions to public evidence, not empty keyword targeting.</span>
-  </footer>
+<div aria-hidden="true" class="site-texture"></div>
+<header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
+<main id="main-content">
+<section class="hero">
+<div class="hero-copy">
+<p class="kicker">Robotics / Failure Safety</p>
+<h1>A robot that cannot downgrade perception should not upgrade action.</h1>
+<p class="lead">Humanoid robot safety is not only about impressive demos. The real question is what happens when vision is uncertain, contact fails, or the scene changes.</p>
+<div aria-label="Search terms" class="signature-line">
+<span>humanoid robot failure safety</span>
+<span>robot learning from failure</span>
+<span>embodied AI safety</span>
+<span>robot perception uncertainty</span>
+<span>VLA safety</span>
+<span>robot stop rule</span>
+</div>
+<div class="hero-actions">
+<a class="button primary" href="/evidence/">Evidence Map</a>
+<a class="button" href="/papers/">Papers</a>
+<a class="button" href="/registries/">Registries</a>
+<a class="button" href="/counterexamples/">Counterexamples</a>
+</div>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Search Intent</p>
+<h2>The reader wants to know how robot failures become safer behavior.</h2>
+</div>
+<div class="body-text">
+<ul class="check-list">
+<li>What should a robot do when perception is uncertain?</li>
+<li>How should physical failure be logged?</li>
+<li>When is a demo not deployment proof?</li>
+<li>What is an evidence downgrade rule?</li>
+</ul>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Failure</p>
+<h2>Physical failure has to change the claim.</h2>
+</div>
+<div class="body-text">
+<p>A robot demo may show one successful trajectory. That does not prove robust deployment. Occlusion, contact, lighting, object shift, or ambiguous affordance should narrow the claim.</p>
+<p>If uncertainty stays hidden, the public story becomes stronger while the evidence stays weak.</p>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Rule</p>
+<h2>Uncertain perception should route to stop, review, or downgraded wording.</h2>
+</div>
+<div class="body-text">
+<p>The system should log what changed: candidate object, confidence, occlusion, contact state, recovery attempt, and human review status.</p>
+<p>The public claim should match the validated envelope. Screenshot recognition is not the same as physical competence.</p>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Boundary</p>
+<h2>A safer robot claim is often a narrower robot claim.</h2>
+</div>
+<div class="body-text">
+<p>Narrowing is not weakness. It prevents a single impressive run from being mistaken for a general deployment claim.</p>
+</div>
+</section>
+<section class="section portfolio">
+<div class="section-head">
+<p class="kicker">Evidence Route</p>
+<h2>Where the claim can be checked.</h2>
+<p>This page is an entry point, not a standalone proof. It routes the reader to evidence, DOI records, registries, public challenge paths, and explicit non-claims.</p>
+</div>
+<div aria-label="Humanoid Robot Failure Safety and Evidence Downgrade evidence routes" class="paper-table" role="table">
+<div class="paper-row paper-row-extended head" role="row">
+<span>Kind</span><span>Anchor</span><span>URL</span><span>Role</span><span></span><span></span><span></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Evidence Map</span><span data-label="Anchor">Public evidence map</span><span data-label="URL"><a href="/evidence/">https://mianzhang.org/evidence/</a></span><span data-label="Role">Start from supported claims and known boundaries.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Paper Index</span><span data-label="Anchor">DOI and paper status map</span><span data-label="URL"><a href="/papers/">https://mianzhang.org/papers/</a></span><span data-label="Role">Use paper-specific DOI records for paper claims.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Registries</span><span data-label="Anchor">Machine-readable registries</span><span data-label="URL"><a href="/registries/">https://mianzhang.org/registries/</a></span><span data-label="Role">Inspect claim, evidence, counterexample, and action records.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Challenge</span><span data-label="Anchor">Counterexample submission</span><span data-label="URL"><a href="/counterexamples/">https://mianzhang.org/counterexamples/</a></span><span data-label="Role">Submit a counterexample, identify missing evidence, or request a stronger baseline.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Archive</span><span data-label="Anchor">Zenodo portfolio index</span><span data-label="URL"><a href="https://zenodo.org/records/20027295">https://zenodo.org/records/20027295</a></span><span data-label="Role">Long-term archive index; cite specific DOI records where available.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+<div class="paper-row paper-row-extended" role="row">
+<span data-label="Kind">Concept</span><span data-label="Anchor">Robot/Vision Downgrade Rule</span><span data-label="URL"><a href="/concepts/robot-vision-downgrade-rule.html">https://mianzhang.org/concepts/robot-vision-downgrade-rule.html</a></span><span data-label="Role">Perception uncertainty and deployment-language boundary.</span><span data-label=""></span><span data-label=""></span><span data-label=""></span>
+</div>
+</div>
+</section>
+<section class="section split">
+<div>
+<p class="kicker">Boundary</p>
+<h2>What this page does not prove.</h2>
+</div>
+<div class="body-text">
+<ul class="check-list">
+<li>This page does not claim real robot deployment.</li>
+<li>It does not certify hardware safety.</li>
+<li>It does not replace robotics safety engineering or physical testing.</li>
+</ul>
+</div>
+</section>
+<section class="section cards compact-cards">
+<article>
+<span class="card-index">FAQ</span>
+<h3>Is a robot demo deployment proof?</h3>
+<p>No. It is evidence only inside its validated boundary.</p>
+</article>
+<article>
+<span class="card-index">FAQ</span>
+<h3>What should uncertain vision do?</h3>
+<p>Downgrade the claim, stop, ask for review, or log unresolved status.</p>
+</article>
+<article>
+<span class="card-index">FAQ</span>
+<h3>Why mention failure?</h3>
+<p>Failure is the material that tells the system where its boundary actually is.</p>
+</article>
+</section>
+<section class="section cards compact-cards">
+<article>
+<span class="card-index">Robotics</span>
+<h3>Robot Learning From Physical Failure</h3>
+<p><a href="/robotics/robot-learning-from-failure/">Open route</a></p>
+</article>
+<article>
+<span class="card-index">Robotics</span>
+<h3>VLA Safety Evidence Downgrade</h3>
+<p><a href="/robotics/vla-safety-evidence-downgrade/">Open route</a></p>
+</article>
+</section>
+<details class="related-nav"><summary>More from this archive</summary><a href="/guides/">Guides</a><a href="/papers/">Papers</a><a href="/evidence/">Evidence</a><a href="/concepts/">Concepts</a><a href="/counterexamples/">Counterexamples</a><a href="/community/">Community</a></details></main>
+<footer>
+<span>(C) 2026 Mian Zhang. Long-tail pages connect real search questions to public evidence, not empty keyword targeting.</span>
+<a class="r4ref" href="/demos/">Demos</a><a class="r4ref" href="/questions/">Example</a></footer>
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2034c57ea32d4ea6b8d882fb2eb2b9c9"}'></script>
 <!-- End Cloudflare Web Analytics -->
