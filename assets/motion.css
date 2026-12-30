@@ -1,0 +1,87 @@
+@media screen{
+body:has(.opening),main:has(.opening)>.edition:first-child{background:#171411}
+main.edition .r4bio.opening{grid-template-columns:37% 58%;padding-block:clamp(45px,6vw,104px)}
+main .opening #overview .result b{font-weight:500;color:#efba79}
+main.edition .r4paper{background:#f4efe6}
+main .loom{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3%;--tone:#efb779}
+main .loom .rim,main .loom .hint,main .loom .key{grid-column:1/-1}
+main .loom .track{position:relative;display:grid;place-items:center;overflow:visible!important;border:0;min-width:0}
+main .loom .track .bundle{margin:9% 0 6%;clip-path:none;grid-area:1/1}
+main .loom .track .units{grid-area:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;z-index:1;margin:3% 0 0;pointer-events:none}
+main .loom .track .units span:first-child{margin:0;text-align:center;max-width:26cqw;font:clamp(12px,2.5cqw,19px)/1.25 Georgia,var(--hei)}
+main .loom .track .units strong{margin:0;color:#ffe3be;font:clamp(21px,6cqw,43px)/1 Georgia;order:-1;font-variant-numeric:lining-nums}
+main .loom .track .units span+span{font:clamp(11px,2cqw,16px)/1.3 monospace}
+main .bundle :is(circle,line){stroke:#b8a58580;stroke-width:1.6;fill:none}
+main .loom .track:nth-child(3){--tone:#a6cdc0}
+main .bundle rect.hit{fill:var(--tone);stroke:none}
+main .bundle rect.miss{stroke:var(--tone);stroke-width:1.4;fill:none}
+main .loom:has(:checked) .units{flex-direction:row;align-self:start;margin-top:11%;flex-wrap:wrap;width:100%}
+main .loom:has(:checked) .units span:first-child{max-width:none;width:100%}
+main .loom:has(:checked) :is(circle,line),main .loom:has(:checked) .key,.loom:not(:has(:checked)) .hint{display:none}
+main .loom .hint,main .loom .key{border-top:1px solid #9e8c6d70;padding:16px 0;margin:0;line-height:1.6}
+main .loom .hint:before{content:"Filled · low again　 Open · otherwise. "}
+html:lang(zh) main .loom .hint:before{content:"实心为再次低分，空心为未再次低分。"}
+main .loom label:hover{color:#fff4da}
+main .loom .rim label{min-height:44px}
+main .loom input:focus-visible{outline:2px solid #fff}
+.folio-meter{position:fixed;top:0;left:0;width:100%;height:3px;background:#bc8955;transform-origin:left;z-index:999;pointer-events:none}
+.folio-head nav a,.r4links a,.jump a{transition:color .2s;text-decoration-thickness:1px}
+.folio-head nav a:hover,.r4links a:hover,.jump a:hover{text-underline-offset:7px;text-decoration:underline}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+:is(.leaf,.entry,.opening .loom,.preprints article):hover{background-image:radial-gradient(230px at var(--px) var(--py),#c390501b,transparent)}
+}
+@media(prefers-reduced-motion:no-preference){
+@keyframes appear{from{opacity:.42;transform:translateY(9px)}to{opacity:1;transform:none}}
+@keyframes orient{from{transform:rotate(-9deg);opacity:.25}to{transform:none;opacity:1}}
+.opening h1,.opening .aim,.opening .result,.folio.sub h1,.kdd-hero h1{animation:appear .55s cubic-bezier(.2,.7,.2,1) backwards}
+.opening .aim{animation-delay:.07s}.opening .result{animation-delay:.14s}
+.opening .bundle{animation:orient .85s cubic-bezier(.2,.7,.2,1) backwards}
+.opening .g1{animation-delay:.09s}
+.bundle rect{transition:transform .48s cubic-bezier(.2,.7,.2,1) calc(var(--i)*19ms)}
+}
+@media(max-width:880px){
+main.edition .r4bio.opening{padding-block:26px}
+.opening #overview .result strong{display:none}
+.opening #overview .result p{margin:0 0 6px!important}
+main .loom .rim{letter-spacing:0;font-size:13px}
+main #counts{padding-inline:10px}
+}
+@container (width < 410px){
+main .loom .track .units{gap:2px}
+main .loom .track .units span:first-child{font-size:12px}
+main .loom:has(:checked) .track .units{margin-top:1%;gap:3px}
+main .loom:has(:checked) .units strong{font-size:18px}
+}
+@container (width < 320px){
+main .loom .rim{flex-wrap:wrap}
+main .loom .track .units span:first-child{font-size:11px}
+main .loom .track .units strong{font-size:18px}
+main .loom .track .units span+span{font-size:10px}
+}
+}
+@media print{
+.loom svg :is(circle,line),.folio-meter{display:none!important}
+.loom svg.bundle{height:40mm!important;overflow:hidden}
+.loom svg.bundle rect{transform:scale(2.7,2.7)!important;transform-box:view-box!important;transform-origin:center!important}
+.loom .key{font-size:0!important}
+.opening .colophon{font-size:14px!important}
+}
+
+@media screen and (max-width:480px){
+.opening .loom .key{text-wrap:balance}
+main .opening .r4links{column-gap:14px}
+main .loom:has(:checked) .track .units{margin-top:4px}
+}
+@media screen and (max-width:360px){
+main .loom:has(:checked) .track .units span:first-child{order:-2}
+main .loom:has(:checked) .track .units strong{font-size:16px}
+}
+@media print{.opening .loom .key{display:none!important}}
+@media screen and (max-width:540px){
+main .opening .r4links{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0}
+main .opening .r4links :is(a,button){grid-column:span 4;justify-content:center;text-align:center;white-space:nowrap;font-size:14px;min-height:44px;padding-inline:0}
+main .opening .r4links:lang(en) a:nth-child(2){grid-column:span 5}
+main .opening .r4links:lang(en) a:nth-child(3){grid-column:span 3}
+main .opening .r4links :is(button,a:last-child),main .opening .r4links:has(button[hidden]) a:nth-child(n){grid-column:span 6}
+}
+@media screen and (max-width:360px){main .opening .r4links:lang(en) a:nth-child(n){font-size:12px}}
