@@ -24,7 +24,7 @@
 <link href="https://mianzhang.org/press/public-launch-2026-07-08.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context": "https://schema.org","@type": "TechArticle","headline": "Action Refusal Gate v1","description": "A public review packet for AI agents, MCP tools, tool calling, guardrails, and agent governance: claim id, requested action, tool permission, authority source, evidence state, refusal trigger, fallback route, audit record, boundary update, and review status.","datePublished": "2026-07-08","dateModified": "2026-07-08","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-07-08.html","image": "https://mianzhang.org/assets/action-refusal-gate-square-20260708.png","about": ["AI agents","MCP","tool calling","guardrails","AI safety","agent governance","permission management","automation","action refusal","refusal trigger","fallback route","audit record","authority source","boundary update"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -32,7 +32,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Public Release - 2026-07-08</p>
-<aside class="rc-record">Historical record · 2026-07-08</aside><h1>An AI agent that can act still needs a gate that tells it when to refuse.</h1>
+<aside class="rc-record">Historical record · 2026-07-08</aside><h1>An AI agent that can act still needs a gate that tells it when to refuse.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">Execution ability is not execution authority.</a><a href="#part-2">The gate must bind tool access to authority and evidence state.</a><a href="#part-3">A stopped agent should leave a deterministic fallback, not a vague apology.</a></nav></details>
 <p class="lead">Artifact: action_refusal_gate_v1. This note treats refusal as an action-system control surface: tool access, authority, evidence state, and fallback behavior must be reviewable before an agent is allowed to execute in the world.</p>
 <div aria-label="action_refusal_gate_v1 fields" class="signature-line">
 <span>Claim id</span>
@@ -60,7 +60,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Artifact</p>
-<h2>Execution ability is not execution authority.</h2>
+<h2 id="part-1">Execution ability is not execution authority.</h2>
 </div>
 <div class="body-text">
 <p>Tool calling, MCP servers, browser control, shell access, and agent workflows make AI systems operationally useful. The same capabilities also require a refusal gate: a visible rule that decides when the system lacks authority, evidence, or a safe fallback.</p>
@@ -72,7 +72,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Permission Route</p>
-<h2>The gate must bind tool access to authority and evidence state.</h2>
+<h2 id="part-2">The gate must bind tool access to authority and evidence state.</h2>
 <p>A permission list is incomplete if it only records which tools exist. The review packet links each requested action to the tool boundary, authority source, evidence state, and refusal trigger before execution is treated as valid.</p>
 </div>
 </section>
@@ -82,7 +82,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Review</p>
-<h2>A stopped agent should leave a deterministic fallback, not a vague apology.</h2>
+<h2 id="part-3">A stopped agent should leave a deterministic fallback, not a vague apology.</h2>
 <p>When evidence is missing, authority is unclear, or the requested tool path exceeds the boundary, the agent should stop with a reviewable fallback route. The useful object is not the refusal sentence; it is the audit record and boundary update that prevent the same failure class.</p>
 </div>
 </section>

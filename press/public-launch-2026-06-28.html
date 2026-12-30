@@ -24,7 +24,7 @@
 <link href="https://mianzhang.org/press/public-launch-2026-06-28.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context": "https://schema.org","@type": "Article","headline": "Full Public Evidence QA v1","description": "A public evidence QA object classifying artifact link status, claim status, boundary status, missing evidence, correction needs, owner, and next action.","datePublished": "2026-06-28","dateModified": "2026-06-28","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-06-28.html","image": "https://mianzhang.org/assets/full-public-evidence-qa-square-20260628.png","about": ["public_evidence_qa","artifact_status","claim_status","boundary_status","missing_evidence","next_action"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -32,7 +32,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Public Release - 2026-06-28</p>
-<aside class="rc-record">Historical record · 2026-06-28</aside><h1>A public evidence system is only credible when every artifact has a visible QA state.</h1>
+<aside class="rc-record">Historical record · 2026-06-28</aside><h1>A public evidence system is only credible when every artifact has a visible QA state.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">QA is the public ledger of what is solid, what is narrow, and what still needs work.</a><a href="#part-2">A link can work while the claim still needs review.</a><a href="#part-3">The owner and next action make public QA operational.</a></nav></details>
 <p class="lead">Artifact: full_public_evidence_qa_v1. This note defines a compact QA state for public artifacts, links, claims, boundaries, missing evidence, corrections, ownership, and next action.</p>
 <div aria-label="full_public_evidence_qa_v1 fields" class="signature-line">
 <span>artifact</span>
@@ -58,7 +58,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Artifact</p>
-<h2>QA is the public ledger of what is solid, what is narrow, and what still needs work.</h2>
+<h2 id="part-1">QA is the public ledger of what is solid, what is narrow, and what still needs work.</h2>
 </div>
 <div class="body-text">
 <p>This object does not certify complete replication or deployment readiness. It classifies the visible state of each public artifact so a reader can distinguish live links, supported claims, boundary statements, missing evidence, and correction needs.</p>
@@ -70,7 +70,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Status</p>
-<h2>A link can work while the claim still needs review.</h2>
+<h2 id="part-2">A link can work while the claim still needs review.</h2>
 <p>Link status, claim status, and boundary status are separate fields. A page can resolve correctly while its claim is pending, too broad, missing evidence, or waiting for correction. The QA object prevents those states from collapsing into a single green check.</p>
 </div>
 </section>
@@ -80,7 +80,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Correction</p>
-<h2>The owner and next action make public QA operational.</h2>
+<h2 id="part-3">The owner and next action make public QA operational.</h2>
 <p>A QA state is not useful if it only names a defect. The owner and next_action fields make the route inspectable: who is responsible for the artifact state, and what concrete change would move it forward.</p>
 </div>
 </section>

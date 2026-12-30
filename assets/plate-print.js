@@ -1,0 +1,1 @@
+const printPlate=document.querySelector('.printplate');printPlate.hidden=false;printPlate.onclick=()=>window.print();

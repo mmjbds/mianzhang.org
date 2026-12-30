@@ -24,7 +24,7 @@
 <link href="https://mianzhang.org/press/public-launch-2026-06-08.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Agent Stop-Rule Evidence Check v0, 2026-06-08", "description": "A public technical note defining when an AI agent must stop: missing route, missing reproduction path, hash or DOI/status drift, stale evidence, or absent claim boundary.", "datePublished": "2026-06-08", "dateModified": "2026-06-08", "author": {"@type": "Person", "name": "Mian Zhang"}, "publisher": {"@type": "Organization", "name": "Ouroboros Project"}, "mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-06-08.html", "isPartOf": {"@type": "WebSite", "name": "Ouroboros Project", "url": "https://mianzhang.org"}, "image": "https://mianzhang.org/assets/agent-stop-rule-hero-20260608.png"}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -32,7 +32,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Public Release - 2026-06-08</p>
-<aside class="rc-record">Historical record · 2026-06-08</aside><h1>An agent should stop when evidence cannot carry action.</h1>
+<aside class="rc-record">Historical record · 2026-06-08</aside><h1>An agent should stop when evidence cannot carry action.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">Fast execution is not permission.</a><a href="#part-2">Link / Repro / Hash is a no-go surface.</a><a href="#part-3">Minimum stop-rule fields.</a><a href="#part-4">What the check applies to.</a><a href="#part-5">The useful output is a blocked action with a reason.</a><a href="#part-6">How a row should fail.</a><a href="#part-7">Challenge one public field.</a><a href="#part-8">Validate public records, not private systems.</a></nav></details>
 <p class="lead">
           Artifact: Agent Stop-Rule Evidence Check v0. The public question is simple: when public route,
           reproduction route, hash, DOI/status, freshness, or boundary fields are missing or stale, an AI agent should
@@ -59,7 +59,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Stop Rule</p>
-<h2>Fast execution is not permission.</h2>
+<h2 id="part-1">Fast execution is not permission.</h2>
 </div>
 <div class="body-text">
 <p>
@@ -111,7 +111,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Evidence Check</p>
-<h2>Link / Repro / Hash is a no-go surface.</h2>
+<h2 id="part-2">Link / Repro / Hash is a no-go surface.</h2>
 <p>
           The check table is deliberately small. It asks whether the reader can find the public object, whether there
           is a reproduction or review route, whether the hash or DOI/status still matches, and whether the claim has a
@@ -126,7 +126,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Matrix</p>
-<h2>Minimum stop-rule fields.</h2>
+<h2 id="part-3">Minimum stop-rule fields.</h2>
 </div>
 <div aria-label="Agent stop-rule matrix" class="paper-table" role="table">
 <div class="paper-row head" role="row">
@@ -155,7 +155,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Asset Groups</p>
-<h2>What the check applies to.</h2>
+<h2 id="part-4">What the check applies to.</h2>
 </div>
 <div class="body-text">
 <p>
@@ -175,7 +175,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Stop Conditions</p>
-<h2>The useful output is a blocked action with a reason.</h2>
+<h2 id="part-5">The useful output is a blocked action with a reason.</h2>
 <p>
           A stop condition should be specific enough to repair: broken_link, missing_repro, hash_mismatch,
           doi_status_stale, missing_boundary, stale_evidence, or evidence_gap_used_as_permission.
@@ -189,7 +189,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Failure Modes</p>
-<h2>How a row should fail.</h2>
+<h2 id="part-6">How a row should fail.</h2>
 </div>
 <div aria-label="Agent stop-rule failure modes" class="paper-table" role="table">
 <div class="paper-row head" role="row">
@@ -218,7 +218,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Challenge</p>
-<h2>Challenge one public field.</h2>
+<h2 id="part-7">Challenge one public field.</h2>
 </div>
 <div class="body-text">
 <p>
@@ -237,7 +237,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Public / Private Boundary</p>
-<h2>Validate public records, not private systems.</h2>
+<h2 id="part-8">Validate public records, not private systems.</h2>
 <p>
           This update is limited to public registries, pages, manifests, demos, schemas, issue routes, boundaries, and
           counterexample routes. It excludes protected operational systems, customer data, real accounts, production logs, sensitive

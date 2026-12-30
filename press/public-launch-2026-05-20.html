@@ -20,7 +20,7 @@
 <meta content="Claim-to-Replay Evidence Contracts, 2026-05-20 | Mian Zhang" name="twitter:title"/>
 <meta content="A daily public note on claim-to-replay evidence contracts: every reliable AI claim should carry a replayable ledger of input, assumptions, evidence, failure samples, boundaries, and repair verification." name="twitter:description"/>
 <meta content="website" property="og:type"/>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -28,7 +28,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Daily Research Note - 2026-05-20</p>
-<aside class="rc-record">Historical record · 2026-05-20</aside><h1>A claim that cannot be replayed should not become a reliable action.</h1>
+<aside class="rc-record">Historical record · 2026-05-20</aside><h1>A claim that cannot be replayed should not become a reliable action.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">Confidence is not enough. The claim needs a ledger.</a><a href="#part-2">Every claim should be attached to a trace.</a><a href="#part-3">The evidence contract turns failure into a recoverable sample.</a><a href="#part-4">What must be replayable?</a></nav></details>
 <p class="lead">
           Modern AI systems are good at producing answers. Reliable systems need a harder contract:
           every claim should carry enough evidence to be replayed, audited, bounded, and repaired after failure.
@@ -45,7 +45,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Core Thesis</p>
-<h2>Confidence is not enough. The claim needs a ledger.</h2>
+<h2 id="part-1">Confidence is not enough. The claim needs a ledger.</h2>
 </div>
 <div class="body-text">
 <p>
@@ -66,7 +66,7 @@
 </figure>
 <div>
 <p class="kicker">Evidence Contract</p>
-<h2>Every claim should be attached to a trace.</h2>
+<h2 id="part-2">Every claim should be attached to a trace.</h2>
 <p>
           A claim-to-replay contract is not only a log file. It is a reliability interface between perception,
           reasoning, world state, memory, and recovery. It lets a system ask: what did I see, what did I assume,
@@ -93,7 +93,7 @@
 </figure>
 <div>
 <p class="kicker">Failure As Material</p>
-<h2>The evidence contract turns failure into a recoverable sample.</h2>
+<h2 id="part-3">The evidence contract turns failure into a recoverable sample.</h2>
 <p>
           A failure that disappears into a metric cannot teach the next system anything. A failure with provenance
           becomes material: it can be compressed, cross-examined, turned into an antigen, added to a replay set,
@@ -109,7 +109,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Practical Contract</p>
-<h2>What must be replayable?</h2>
+<h2 id="part-4">What must be replayable?</h2>
 </div>
 <div aria-label="Claim-to-replay contract fields" class="paper-table" role="table">
 <div class="paper-row head" role="row">

@@ -1,0 +1,60 @@
+main.edition .r4bio.opening{grid-template-columns:36% 58%;padding-block:36px 48px}
+.loom{color:#f6e6cd;--amber:#f5bb73;--silver:#b2cdcd;min-width:0;width:100%;font:16px/1.4 Georgia,var(--hei);container-type:inline-size}
+.loom .rim,.loom .units{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.loom .rim{border-bottom:1px solid #826f54;padding-bottom:8px;font:15px/1.5 system-ui,sans-serif;letter-spacing:.04em}
+.loom .rim label{display:flex;align-items:center;gap:9px;min-height:44px;cursor:pointer;color:#ffd49d}
+.loom .rim input{appearance:none;width:20px;height:20px;margin:0;border:1px solid currentColor;color:inherit;background:radial-gradient(currentColor 1.5px,transparent 2px) center/6px 6px;cursor:pointer}
+.loom .rim input:checked{background:repeating-linear-gradient(135deg,transparent 0 3px,currentColor 3px 4px)}
+.loom input:checked+span,.loom input:not(:checked)+span+span,.loom:not(:has(:checked)) .hint{display:none}
+.loom .units{margin-top:14px;line-height:1.2;font-size:clamp(16px,3.4cqw,24px)}
+.loom .units span:first-child{margin-right:auto}
+.loom .units span+span{font:clamp(13px,2.8cqw,17px) monospace;color:#d2be9f}
+.loom .units strong{font:clamp(23px,5.4cqw,39px) Georgia;color:#ffd698;margin-left:2cqw}
+.bundle{display:block;width:100%;height:auto;overflow:visible;margin:6px 0}
+.loom .track{border-bottom:1px solid #715f49}
+.bundle rect{transform-box:fill-box;transform-origin:center;fill:#f0c791;stroke:#efc288;stroke-width:1;transition:transform .48s ease}
+.bundle rect.miss{fill:none;stroke:#d2bda0;stroke-width:1.8}
+.loom:not(:has(:checked)) rect{transform:var(--shift)}
+.loom:not(:has(:checked)) .bundle{margin-block:-5%;clip-path:inset(30% 0)}
+.loom:not(:has(:checked)) .track{overflow:hidden}
+.loom .track{border-bottom:1px solid #715f49}
+.bundle .hit{stroke:var(--amber)}
+.bundle .miss{stroke:var(--silver)}
+.bundle path{fill:none;stroke-width:.9;opacity:.8;transition:opacity .35s}
+.bundle circle.hit{fill:var(--amber)}
+.bundle circle.miss{fill:none;stroke-width:2}
+.bundle circle{transform-origin:center;transform-box:fill-box;transform:var(--move) scale(.11);transition:transform .72s cubic-bezier(.22,.72,.22,1)}
+.loom:has(:checked) circle{transform:none}
+.loom:has(:checked) path{opacity:0}
+.loom .key,.loom .hint{font:14px/1.65 system-ui,sans-serif;color:#d5c5ae;margin:12px 0 0}
+.opening small{color:#d2b892;font:14px/1.65 system-ui,sans-serif}
+.deeper>div{width:min(89%,1180px);margin:auto;display:grid;grid-template-columns:36% 55%;justify-content:space-between;padding:64px 0;align-items:center}
+.deeper h2{color:#f7e6ca}
+.deeper a{color:#f5bc83}
+@media(max-width:880px){
+.opening .loom{order:2}
+main.edition .r4bio.opening{padding-block:22px}
+.loom .units{margin-top:10px}
+.loom .rim{font-size:14px}
+.deeper>div{display:block;padding:35px 0}
+.deeper .atlas{margin-top:32px}
+}
+@media(max-width:360px){.loom .units{flex-wrap:wrap}.loom .units span:first-child{font-size:14px}.loom .units strong{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.bundle *{transition:none!important}}
+
+.colophon,.printplate[hidden]{display:none!important}
+.opening .printplate{background:none;border:none;border-bottom:1px solid currentColor;border-radius:0;color:#e1c393;font:15px var(--hei);padding:0;cursor:pointer}
+@media(max-width:880px){.opening #overview .result{order:1;margin:0 0 12px}.opening #overview .result strong{font-size:20px}}
+@media print{
+@page{size:A4;margin:16mm}
+body:has(.opening)>:not(main),main:has(.opening)>:not(:first-child),.opening .r4links,.opening .aim,.opening small,.opening .hint,.loom .rim label{display:none!important}
+main.edition .r4bio.opening{display:block!important;width:100%;padding:0}
+.opening #overview{display:block}
+.opening .result{margin:8px 0;padding:10px 0}
+.opening .loom{display:block;width:125mm;margin:0 auto}
+.opening .colophon{display:block!important;border-top:1px solid #735234;margin-top:18px;padding:14px 0;font:13px/1.65 Georgia,var(--hei)}
+.loom .bundle{clip-path:none!important;margin:0!important}
+.loom .bundle rect{transform:none!important;stroke:#472e19!important;fill:#472e19!important}
+.loom .bundle rect.miss{fill:none!important}
+}
+@media screen{main .opening .r4links{gap:4px 16px}main .opening .r4links :is(a,button){display:inline-flex;align-items:center;min-height:44px}main .opening .printplate{border:0;text-decoration:underline;text-underline-offset:5px}.opening .result p{text-wrap:pretty;line-break:strict}}

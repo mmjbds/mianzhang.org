@@ -20,7 +20,7 @@
 <meta content="https://mianzhang.org/assets/archive-share.jpg" name="twitter:image"/>
 <meta content="智能体凭什么执行这一步？ | 张勉" name="twitter:title"/>
 <meta content="当一条回答变成工具调用，我先核对三件事。依据来自哪里，谁允许执行，出错后谁还能撤回。" name="twitter:description"/>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/zh/">张勉</a><nav aria-label="研究导航"><details><summary>目录</summary><div class="nav-list"><a href="/zh/#research">研究问题</a><a href="/zh/#portfolio">论文</a><a href="/zh/#field">现场</a><a href="/open-source/">开源</a><a href="/zh/community/">讨论</a><a href="/zh/archive/">目录</a></div></details><a href="/zh/#research">研究问题</a><a href="/zh/#portfolio">论文</a><a href="/zh/#field">现场</a><a href="/open-source/">开源</a><a href="/zh/community/">讨论</a><a href="/zh/archive/">目录</a><a href="/guides/reliable-ai-agents/">English</a></nav></header>
@@ -28,7 +28,7 @@
 <section class="hero">
 <div class="hero-copy">
 <p class="kicker">研究札记</p>
-<h1><span class="phrase">智能体凭什么</span><span class="phrase">执行这一步？</span></h1>
+<h1><span class="phrase">智能体凭什么</span><span class="phrase">执行这一步？</span></h1><details class="outline"><summary>本文目录</summary><nav><a href="#part-1">执行前需要哪些证明？</a><a href="#part-2">回答只是文本，行动会改变现实状态。</a><a href="#part-3">行动前至少检查证据、权限、范围、失败代价和复核路线。</a><a href="#part-4">最容易出事的时刻，是系统看起来很顺手的时候。</a><a href="#part-5">把拒绝、降级和反例变成系统的一部分。</a><a href="#part-6">这篇文章的每个硬主张，都必须能回到公开路线。</a><a href="#part-7">这篇文章不能证明什么。</a></nav></details>
 <p class="lead">当一条回答变成工具调用，我先核对三件事。依据来自哪里，谁允许执行，出错后谁还能撤回。</p>
 <div aria-label="Search terms" class="signature-line">
 <span>AI 智能体可靠性</span>
@@ -49,7 +49,7 @@
 <section class="section split">
 <div>
 <p class="kicker">中文问题入口</p>
-<h2>执行前需要哪些证明？</h2>
+<h2 id="part-1">执行前需要哪些证明？</h2>
 </div>
 <div class="body-text">
 <ul class="check-list">
@@ -64,7 +64,7 @@
 <section class="section split">
 <div>
 <p class="kicker">真实场景</p>
-<h2>回答只是文本，行动会改变现实状态。</h2>
+<h2 id="part-2">回答只是文本，行动会改变现实状态。</h2>
 </div>
 <div class="body-text">
 <p>一个聊天模型说错一句话，通常是信息风险；一个智能体在证据不足时调用工具、修改数据、发出指令、下单、控制机器人，那就是状态风险。</p>
@@ -75,7 +75,7 @@
 <section class="section split">
 <div>
 <p class="kicker">五个证明门</p>
-<h2>行动前至少检查证据、权限、范围、失败代价和复核路线。</h2>
+<h2 id="part-3">行动前至少检查证据、权限、范围、失败代价和复核路线。</h2>
 </div>
 <div class="body-text">
 <p>证据门：当前动作依赖的事实是否有可追溯、可审计的记录？如果只是模型猜测，就不能进入高风险执行。</p>
@@ -88,7 +88,7 @@
 <section class="section split">
 <div>
 <p class="kicker">人性风险</p>
-<h2>最容易出事的时刻，是系统看起来很顺手的时候。</h2>
+<h2 id="part-4">最容易出事的时刻，是系统看起来很顺手的时候。</h2>
 </div>
 <div class="body-text">
 <p>人会天然奖励流畅、肯定、快速的回答。一个智能体如果总能给出下一步，团队很容易把它当成可靠同事，而不是需要边界的自动化系统。</p>
@@ -99,7 +99,7 @@
 <section class="section split">
 <div>
 <p class="kicker">我们的做法</p>
-<h2>把拒绝、降级和反例变成系统的一部分。</h2>
+<h2 id="part-5">把拒绝、降级和反例变成系统的一部分。</h2>
 </div>
 <div class="body-text">
 <p>Ouroboros Project 的公开路线把行动前证明拆成可检查字段：claim、supporting record、authority、scope、refusal reason、boundary update、counterexample route。</p>
@@ -110,7 +110,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">证据路线</p>
-<h2>这篇文章的每个硬主张，都必须能回到公开路线。</h2>
+<h2 id="part-6">这篇文章的每个硬主张，都必须能回到公开路线。</h2>
 <p>引用一项发现时，请先核对论文版本，再从证据地图查找数据与反例。</p>
 </div>
 <div aria-label="可靠 AI 智能体行动前需要什么证明 evidence routes" class="paper-table" role="table">
@@ -137,7 +137,7 @@
 <section class="section split">
 <div>
 <p class="kicker">边界</p>
-<h2>这篇文章不能证明什么。</h2>
+<h2 id="part-7">这篇文章不能证明什么。</h2>
 </div>
 <div class="body-text">
 <ul class="check-list">

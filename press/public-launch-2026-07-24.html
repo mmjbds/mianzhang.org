@@ -24,7 +24,7 @@
 <link href="https://mianzhang.org/press/public-launch-2026-07-24.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context": "https://schema.org","@type": "TechArticle","headline": "Active Compute Cost Sheet v1","description": "A task-level AI infrastructure cost review covering total and active parameters, model storage, peak activation memory, communication wait, task throughput, energy per task, and idle capacity.","datePublished": "2026-07-24","dateModified": "2026-07-24","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-07-24.html","image": "https://mianzhang.org/assets/active-compute-cost-sheet-square-20260724.png","about": ["AI compute","mixture of experts","active parameters","AI infrastructure cost","activation memory","communication overhead","task throughput","energy per task","AI procurement","data center efficiency"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -32,7 +32,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Public Release - 2026-07-24</p>
-<aside class="rc-record">Historical record · 2026-07-24</aside><h1>AI task cost is not a parameter count.</h1>
+<aside class="rc-record">Historical record · 2026-07-24</aside><h1>AI task cost is not a parameter count.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">A model-size headline is not a procurement ledger.</a><a href="#part-2">Sparse activation reduces one term, not the entire bill.</a><a href="#part-3">A 35B-total, roughly 3B-active case is an example, not a universal price.</a></nav></details>
 <p class="lead">Artifact: active_compute_cost_sheet_v1. This cost sheet separates a model-size headline from the runtime resources used by a real task. Its accounting structure is real_cost = active_compute + routing + communication + activation_memory + idle_capacity.</p>
 <div aria-label="active_compute_cost_sheet_v1 fields" class="signature-line">
 <span>Total parameters</span>
@@ -57,7 +57,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Accounting</p>
-<h2>A model-size headline is not a procurement ledger.</h2>
+<h2 id="part-1">A model-size headline is not a procurement ledger.</h2>
 </div>
 <div class="body-text">
 <p>Total parameters describe one architectural scale. They do not state how many parameters are active for a task, how much memory peaks during execution, how long distributed workers wait, or how many accepted tasks the system completes per unit of energy and time.</p>
@@ -69,7 +69,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Runtime</p>
-<h2>Sparse activation reduces one term, not the entire bill.</h2>
+<h2 id="part-2">Sparse activation reduces one term, not the entire bill.</h2>
 <p>The cost sheet records real_cost = active_compute + routing + communication + activation_memory + idle_capacity. Routing and sparse experts can reduce active compute while communication, memory, replication, retry, and idle-capacity costs remain material at the task level.</p>
 </div>
 </section>
@@ -79,7 +79,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Boundary</p>
-<h2>A 35B-total, roughly 3B-active case is an example, not a universal price.</h2>
+<h2 id="part-3">A 35B-total, roughly 3B-active case is an example, not a universal price.</h2>
 <p>The public example is bounded to one mixture-of-experts model and a specific software and hardware environment. This sheet does not guarantee another model's performance or cost, predict electricity prices, or replace workload-specific measurement of throughput, retries, memory, and energy per task.</p>
 </div>
 </section>

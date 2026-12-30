@@ -24,7 +24,7 @@
 <link href="https://mianzhang.org/press/public-launch-2026-07-12.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context": "https://schema.org","@type": "TechArticle","headline": "Bounded Self-Modification Gate v1","description": "A public review packet for self-improving agents, automated operations, SRE, change management, rollback control, validation gates, AI safety, and system governance: claim id, modification request, authority source, validation gate, rollback record, deployment boundary, risk state, audit record, boundary update, and review status.","datePublished": "2026-07-12","dateModified": "2026-07-12","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-07-12.html","image": "https://mianzhang.org/assets/bounded-self-modification-gate-square-20260712.png","about": ["self-improving agents","self modification","AI safety","SRE","automation","change management","rollback","validation gate","system governance","deployment boundary","audit record","risk state","boundary update","review status"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -32,7 +32,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Public Release - 2026-07-12</p>
-<aside class="rc-record">Historical record · 2026-07-12</aside><h1>Self-improvement is not deployable unless rollback and validation are part of the gate.</h1>
+<aside class="rc-record">Historical record · 2026-07-12</aside><h1>Self-improvement is not deployable unless rollback and validation are part of the gate.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">A system that can modify itself also needs a bounded change record.</a><a href="#part-2">No rollback record means the change is not ready for production.</a><a href="#part-3">A failed self-modification should update the boundary, not disappear into logs.</a></nav></details>
 <p class="lead">Artifact: bounded_self_modification_gate_v1. This note treats self-modification as a bounded change management problem: a system that can modify itself must record authority, validation, rollback, and deployment boundaries before the modification is treated as safe to apply.</p>
 <div aria-label="bounded_self_modification_gate_v1 fields" class="signature-line">
 <span>Claim id</span>
@@ -60,7 +60,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Artifact</p>
-<h2>A system that can modify itself also needs a bounded change record.</h2>
+<h2 id="part-1">A system that can modify itself also needs a bounded change record.</h2>
 </div>
 <div class="body-text">
 <p>Self-improving agents and automated operations can adapt prompts, routes, configurations, policies, or workflows. The technical boundary is not whether a change looks beneficial; it is whether the authority, validation gate, rollback path, and deployment scope are recorded.</p>
@@ -72,7 +72,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Validation Route</p>
-<h2>No rollback record means the change is not ready for production.</h2>
+<h2 id="part-2">No rollback record means the change is not ready for production.</h2>
 <p>The packet links each modification request to an authority source, validation gate, rollback record, deployment boundary, and risk state. This makes self-modification reviewable before it can alter an operating system, agent workflow, or production tool path.</p>
 </div>
 </section>
@@ -82,7 +82,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Review</p>
-<h2>A failed self-modification should update the boundary, not disappear into logs.</h2>
+<h2 id="part-3">A failed self-modification should update the boundary, not disappear into logs.</h2>
 <p>SRE, AI safety, and system governance require that failed or blocked self-modifications leave an audit record. The useful output is a boundary update that narrows future change authority, adds validation, or retires the unsafe route.</p>
 </div>
 </section>

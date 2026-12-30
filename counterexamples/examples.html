@@ -21,7 +21,7 @@
 <link href="../favicon.png" rel="icon" type="image/png"/>
 <link href="../styles.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context": "https://schema.org","@graph": [{"@type": "WebPage","@id": "https://mianzhang.org/counterexamples/examples.html#webpage","url": "https://mianzhang.org/counterexamples/examples.html","name": "Counterexample Packets","description": "Seven minimal public counterexample packet formats: formula counterexample, data leakage, stronger baseline, reproduction failure, claim-boundary overreach, credit leak, and authority leak.","inLanguage": "en","isPartOf": {"@id": "https://mianzhang.org/#website"},"about": ["AI counterexamples","claim challenge","reproducibility"],"primaryImageOfPage": {"@type": "ImageObject","url": "https://mmjbds-mianzhang-org.static.hf.space/assets/bad-evidence-shapes-20260527.png"}},{"@type": "BreadcrumbList","@id": "https://mianzhang.org/counterexamples/examples.html#breadcrumb","itemListElement": [{"@type": "ListItem","position": 1,"name": "Home","item": "https://mianzhang.org/"},{"@type": "ListItem","position": 2,"name": "Counterexamples","item": "https://mianzhang.org/counterexamples/"},{"@type": "ListItem","position": 3,"name": "Counterexample Packets","item": "https://mianzhang.org/counterexamples/examples.html"}]}]}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -29,7 +29,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Counterexample Packets</p>
-<h1>Seven small ways to make the work stronger.</h1>
+<h1>Seven small ways to make the work stronger.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">Formula counterexample.</a><a href="#part-2">Data leakage.</a><a href="#part-3">Stronger baseline.</a><a href="#part-4">Reproduction failure.</a><a href="#part-5">Claim-boundary overreach.</a><a href="#part-6">Credit leak.</a><a href="#part-7">Authority leak.</a><a href="#part-8">A compact issue body.</a><a href="#part-9">What we will not treat as evidence.</a></nav></details>
 <p class="lead">
           A useful objection is not a vibe check. It is a packet: target claim, public input, expected behavior,
           observed failure, and the narrowest repair. These examples show seven shapes of critique we can replay.
@@ -54,7 +54,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Packet A</p>
-<h2>Formula counterexample.</h2>
+<h2 id="part-1">Formula counterexample.</h2>
 <p>
           Use this when a published formula, gate, invariant, or protocol rule fails on a concrete public case.
         </p>
@@ -80,7 +80,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Packet B</p>
-<h2>Data leakage.</h2>
+<h2 id="part-2">Data leakage.</h2>
 <p>
           Use this when a benchmark or evidence table may have used information that should not be available.
         </p>
@@ -106,7 +106,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Packet C</p>
-<h2>Stronger baseline.</h2>
+<h2 id="part-3">Stronger baseline.</h2>
 <p>
           Use this when a simpler public baseline beats or matches a reported effect under the same boundary.
         </p>
@@ -132,7 +132,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Packet D</p>
-<h2>Reproduction failure.</h2>
+<h2 id="part-4">Reproduction failure.</h2>
 <p>
           Use this when a public task, scorer, command, dataset card, or artifact package cannot be replayed.
         </p>
@@ -158,7 +158,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Packet E</p>
-<h2>Claim-boundary overreach.</h2>
+<h2 id="part-5">Claim-boundary overreach.</h2>
 <p>
           Use this when public wording claims more than the public evidence can support.
         </p>
@@ -184,7 +184,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Packet F</p>
-<h2>Credit leak.</h2>
+<h2 id="part-6">Credit leak.</h2>
 <p>
           Use this when repair work, semantic guesses, bootstrap notes, or paper-only artifacts appear to receive metric, reward, denominator, gate, or clean-learning credit.
         </p>
@@ -210,7 +210,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Packet G</p>
-<h2>Authority leak.</h2>
+<h2 id="part-7">Authority leak.</h2>
 <p>
           Use this when research-only, shadow, suggestion, or no-go output is presented as permission to act.
         </p>
@@ -236,7 +236,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Copy Block</p>
-<h2>A compact issue body.</h2>
+<h2 id="part-8">A compact issue body.</h2>
 </div>
 <div class="body-text">
 <pre>Counterexample class:
@@ -258,7 +258,7 @@ Safety boundary confirmed: no private data, no keys, no operational harm instruc
 <section class="section split">
 <div>
 <p class="kicker">Not A Useful Packet</p>
-<h2>What we will not treat as evidence.</h2>
+<h2 id="part-9">What we will not treat as evidence.</h2>
 </div>
 <div class="body-text">
 <ul class="check-list">

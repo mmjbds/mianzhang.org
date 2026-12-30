@@ -60,16 +60,15 @@
 <meta content="Evidence-to-Action Permission Gate | Mian Zhang" name="twitter:title"/>
 <meta content="A local, inspectable checkpoint for agent decisions: an optional local model proposes an evidence packet, while a deterministic gate keeps ACT, WAIT, QUERY, and REFUSE explicit." name="twitter:description"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body class="gate-demo">
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header><main id="main-content">
 <header>
 <div class="eyebrow">Open prototype / offline / deterministic</div>
-<h1>Evidence-to-Action Permission Gate</h1>
+<h1>Evidence-to-Action Permission Gate</h1><details class="outline"><summary>On this page</summary><nav><a href="#why">The checkpoint</a><a href="#try">Run a synthetic case</a><a href="#local-model">Optional local evidence candidate</a><a href="#part-4">Public boundary</a></nav></details>
 <p class="lead">A small developer-facing checkpoint for the moment when an agent has to decide whether to act, wait, ask for a source, or refuse. The public prototype validates structure; it does not decide whether a claim is true.</p>
 <div class="links">
 <a class="link" href="https://github.com/mmjbds/proof-carrying-action/tree/main/verified-agent-operations">Source package</a>
-
 <a class="link" href="/">Mian Zhang</a>
 </div>
 </header>
@@ -108,7 +107,7 @@ validator:required-fields</textarea>
 <p class="note">This adapter is a local integration example for developers. It does not change the browser demo and does not authorize a real action.</p>
 </section>
 <div class="boundary">
-<h2>Public boundary</h2>
+<h2 id="part-4">Public boundary</h2>
 <p><strong>Not a production authorization service.</strong> This page contains no private prompts, customer data, provider receipts, credentials, unreleased weights, deployment thresholds, or real-world control path. It does not provide safety certification, SOTA evidence, or a guarantee that a claim is true.</p>
 <p>Code, synthetic fixtures, tests, and documentation are available under the stated open-source license. See the repository release boundary before adding an integration.</p>
 </div>

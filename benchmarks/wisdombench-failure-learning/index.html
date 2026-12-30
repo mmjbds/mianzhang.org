@@ -20,7 +20,7 @@
 <meta content="https://mianzhang.org/assets/code-share.jpg" name="twitter:image"/>
 <meta content="WisdomBench: Benchmarking Failure Learning | Mian Zhang" name="twitter:title"/>
 <meta content="A practical introduction to WisdomBench, a benchmark line for failure learning, recovery, repeated failures, and claim-bounded evaluation." name="twitter:description"/>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -28,7 +28,7 @@
 <section class="hero">
 <div class="hero-copy">
 <p class="kicker">Benchmark / Failure Learning</p>
-<h1>A benchmark should test what happens after the first failure.</h1>
+<h1>A benchmark should test what happens after the first failure.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">The search intent is not 'which model wins once' but 'which system learns from failure without cheating the evidence'.</a><a href="#part-2">Failure learning is not the same as first-try success.</a><a href="#part-3">A benchmark needs a failure standard and a credit boundary.</a><a href="#part-4">Where the claim can be checked.</a><a href="#part-5">What this page does not prove.</a></nav></details>
 <p class="lead">WisdomBench is framed here for readers searching for AI benchmarks, LLM evaluation, failure learning, and recovery under repeated feedback.</p>
 <div aria-label="Search terms" class="signature-line">
 <span>AI benchmark</span>
@@ -49,7 +49,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Search Intent</p>
-<h2>The search intent is not 'which model wins once' but 'which system learns from failure without cheating the evidence'.</h2>
+<h2 id="part-1">The search intent is not 'which model wins once' but 'which system learns from failure without cheating the evidence'.</h2>
 </div>
 <div class="body-text">
 <ul class="check-list">
@@ -63,7 +63,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Benchmark Target</p>
-<h2>Failure learning is not the same as first-try success.</h2>
+<h2 id="part-2">Failure learning is not the same as first-try success.</h2>
 </div>
 <div class="body-text">
 <p>Many benchmarks measure whether a model can answer or act successfully on first exposure. A failure-learning benchmark asks what happens after contradiction, correction, drift, and repeated repair.</p>
@@ -73,7 +73,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Evidence</p>
-<h2>A benchmark needs a failure standard and a credit boundary.</h2>
+<h2 id="part-3">A benchmark needs a failure standard and a credit boundary.</h2>
 </div>
 <div class="body-text">
 <p>The public boundary is explicit: a better score is not enough unless the evaluation states what counts as failure, repair, leakage, and unsupported transfer.</p>
@@ -83,7 +83,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Evidence Route</p>
-<h2>Where the claim can be checked.</h2>
+<h2 id="part-4">Where the claim can be checked.</h2>
 <p>This page is an entry point. The claim should be evaluated through DOI records, evidence maps, registries, GitHub/HF technical routes, and public counterexamples.</p>
 </div>
 <div aria-label="WisdomBench: Benchmarking Failure Learning evidence routes" class="paper-table" role="table">
@@ -116,7 +116,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Boundary</p>
-<h2>What this page does not prove.</h2>
+<h2 id="part-5">What this page does not prove.</h2>
 </div>
 <div class="body-text">
 <ul class="check-list">

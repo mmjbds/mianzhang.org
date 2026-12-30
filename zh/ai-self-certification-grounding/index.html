@@ -20,7 +20,7 @@
 <meta content="https://mianzhang.org/assets/archive-share.jpg" name="twitter:image"/>
 <meta content="怎样核对回答里的证据？ | 张勉" name="twitter:title"/>
 <meta content="读到一条很有把握的判断，我会先找到原文，核对作者讨论的对象、日期和条件。即使引文准确，也可能被用来支持另一件事。" name="twitter:description"/>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/zh/">张勉</a><nav aria-label="研究导航"><details><summary>目录</summary><div class="nav-list"><a href="/zh/#research">研究问题</a><a href="/zh/#portfolio">论文</a><a href="/zh/#field">现场</a><a href="/open-source/">开源</a><a href="/zh/community/">讨论</a><a href="/zh/archive/">目录</a></div></details><a href="/zh/#research">研究问题</a><a href="/zh/#portfolio">论文</a><a href="/zh/#field">现场</a><a href="/open-source/">开源</a><a href="/zh/community/">讨论</a><a href="/zh/archive/">目录</a><a href="/guides/ai-self-certification-grounding/">English</a></nav></header>
@@ -28,7 +28,7 @@
 <section class="hero">
 <div class="hero-copy">
 <p class="kicker">研究札记</p>
-<h1><span class="phrase">怎样核对</span><span class="phrase">回答里的证据？</span></h1>
+<h1><span class="phrase">怎样核对</span><span class="phrase">回答里的证据？</span></h1><details class="outline"><summary>本文目录</summary><nav><a href="#part-1">引文支持的是哪一句话？</a><a href="#part-2">问题不是“AI 会不会错”，而是“错了以后有没有证据路线”。</a><a href="#part-3">一个回答要从“像真的”变成“可检查”，至少要过五道门。</a><a href="#part-4">RAG、引用、长回答，都不自动等于可靠。</a><a href="#part-5">把自信回答改造成可审计记录。</a><a href="#part-6">这篇文章的每个硬主张，都必须能回到公开路线。</a><a href="#part-7">这篇文章不能证明什么。</a></nav></details>
 <p class="lead">读到一条很有把握的判断，我会先找到原文，核对作者讨论的对象、日期和条件。即使引文准确，也可能被用来支持另一件事。</p>
 <div aria-label="Search terms" class="signature-line">
 <span>AI 幻觉检查</span>
@@ -49,7 +49,7 @@
 <section class="section split">
 <div>
 <p class="kicker">中文问题入口</p>
-<h2>引文支持的是哪一句话？</h2>
+<h2 id="part-1">引文支持的是哪一句话？</h2>
 </div>
 <div class="body-text">
 <ul class="check-list">
@@ -64,7 +64,7 @@
 <section class="section split">
 <div>
 <p class="kicker">真实场景</p>
-<h2>问题不是“AI 会不会错”，而是“错了以后有没有证据路线”。</h2>
+<h2 id="part-2">问题不是“AI 会不会错”，而是“错了以后有没有证据路线”。</h2>
 </div>
 <div class="body-text">
 <p>一个模型说：这篇论文已经证明某个系统具备长期可靠行动能力。听起来很专业，但真正需要追问的不是它语气够不够确定，而是这句话能不能落到公开记录上：是哪篇论文，哪个 DOI，哪个实验边界，哪个失败状态，哪个反例入口。</p>
@@ -75,7 +75,7 @@
 <section class="section split">
 <div>
 <p class="kicker">判断公式</p>
-<h2>一个回答要从“像真的”变成“可检查”，至少要过五道门。</h2>
+<h2 id="part-3">一个回答要从“像真的”变成“可检查”，至少要过五道门。</h2>
 </div>
 <div class="body-text">
 <p>第一，主张要具体。比如“这个系统更可靠”太宽；“在证据缺失时会进入 no-action 状态”才是可以检查的主张。</p>
@@ -88,7 +88,7 @@
 <section class="section split">
 <div>
 <p class="kicker">常见误区</p>
-<h2>RAG、引用、长回答，都不自动等于可靠。</h2>
+<h2 id="part-4">RAG、引用、长回答，都不自动等于可靠。</h2>
 </div>
 <div class="body-text">
 <p>RAG 可以帮助模型接触外部材料，但它不能替代判断。检索到了材料，不代表材料支持当前主张；引用了网页，不代表网页证明了结论；列出很多链接，也不代表边界被检查过。</p>
@@ -99,7 +99,7 @@
 <section class="section split">
 <div>
 <p class="kicker">我们的做法</p>
-<h2>把自信回答改造成可审计记录。</h2>
+<h2 id="part-5">把自信回答改造成可审计记录。</h2>
 </div>
 <div class="body-text">
 <p>这里不要求读者相信某个权威判断，而是让每个判断回到证据地图、论文索引、注册表、反例入口和结论限制。</p>
@@ -110,7 +110,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">证据路线</p>
-<h2>这篇文章的每个硬主张，都必须能回到公开路线。</h2>
+<h2 id="part-6">这篇文章的每个硬主张，都必须能回到公开路线。</h2>
 <p>引用一项发现时，请先核对论文版本，再从证据地图查找数据与反例。</p>
 </div>
 <div aria-label="AI 为什么不能只靠自信回答 evidence routes" class="paper-table" role="table">
@@ -137,7 +137,7 @@
 <section class="section split">
 <div>
 <p class="kicker">边界</p>
-<h2>这篇文章不能证明什么。</h2>
+<h2 id="part-7">这篇文章不能证明什么。</h2>
 </div>
 <div class="body-text">
 <ul class="check-list">

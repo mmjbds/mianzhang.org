@@ -24,7 +24,7 @@
 <link href="https://mianzhang.org/press/public-launch-2026-07-11.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context": "https://schema.org","@type": "TechArticle","headline": "Fluent Hallucination Fallback v1","description": "A public review packet for AI hallucination, enterprise agents, automated support, ticket automation, tool calling, compliance, risk control, and agent governance: claim id, generated claim, evidence state, execution request, tool action, risk surface, hallucination trigger, fallback route, audit record, and review status.","datePublished": "2026-07-11","dateModified": "2026-07-11","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-07-11.html","image": "https://mianzhang.org/assets/fluent-hallucination-fallback-square-20260711.png","about": ["AI hallucination","AI safety","enterprise AI","AI agents","automated support","ticket automation","tool calling","compliance","risk control","agent governance","fallback route","hallucination trigger","audit record","execution safety"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -32,7 +32,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Public Release - 2026-07-11</p>
-<aside class="rc-record">Historical record · 2026-07-11</aside><h1>A hallucination changes risk class when it moves from text into execution.</h1>
+<aside class="rc-record">Historical record · 2026-07-11</aside><h1>A hallucination changes risk class when it moves from text into execution.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">A fluent answer is not an execution warrant.</a><a href="#part-2">The system must separate unsupported text from allowed action.</a><a href="#part-3">An incident record should preserve why the agent stopped.</a></nav></details>
 <p class="lead">Artifact: fluent_hallucination_fallback_v1. This note treats hallucination as an execution-safety problem once an agent can send emails, update tickets, invoke tools, or trigger operational workflows; the fallback route must be explicit before action continues.</p>
 <div aria-label="fluent_hallucination_fallback_v1 fields" class="signature-line">
 <span>Claim id</span>
@@ -60,7 +60,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Artifact</p>
-<h2>A fluent answer is not an execution warrant.</h2>
+<h2 id="part-1">A fluent answer is not an execution warrant.</h2>
 </div>
 <div class="body-text">
 <p>Text hallucination is already a quality problem. When the same answer can trigger an email, ticket update, API write, refund, operational workflow, or customer-facing response, it becomes an execution-safety problem with a different evidence threshold.</p>
@@ -72,7 +72,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Fallback Route</p>
-<h2>The system must separate unsupported text from allowed action.</h2>
+<h2 id="part-2">The system must separate unsupported text from allowed action.</h2>
 <p>The packet records the generated claim, evidence state, requested execution, tool action, and risk surface before action proceeds. If grounding is missing or conflicting, the system should enter a deterministic fallback route instead of continuing with fluent confidence.</p>
 </div>
 </section>
@@ -82,7 +82,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Review</p>
-<h2>An incident record should preserve why the agent stopped.</h2>
+<h2 id="part-3">An incident record should preserve why the agent stopped.</h2>
 <p>Automated support, ticket automation, enterprise agents, and tool-calling workflows need a reviewable audit record when the fallback gate fires. The useful object is not an apology; it is the trace that shows which claim failed, which action was blocked, and how the boundary changed.</p>
 </div>
 </section>

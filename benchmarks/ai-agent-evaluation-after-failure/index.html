@@ -20,7 +20,7 @@
 <meta content="https://mianzhang.org/assets/code-share.jpg" name="twitter:image"/>
 <meta content="AI Agent Evaluation After Failure | Mian Zhang" name="twitter:title"/>
 <meta content="A guide to evaluating AI agents after failure: recovery, boundary updates, repeated errors, grader drift, and evidence-backed improvement." name="twitter:description"/>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -28,7 +28,7 @@
 <section class="hero">
 <div class="hero-copy">
 <p class="kicker">Benchmarks / Failure Evaluation</p>
-<h1>The benchmark starts after the agent fails.</h1>
+<h1>The benchmark starts after the agent fails.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">The reader wants an evaluation method for failure learning, not a single score.</a><a href="#part-2">A useful score must record what changed.</a><a href="#part-3">The grader can drift too.</a><a href="#part-4">Failure learning is not the same as unlimited self-improvement.</a><a href="#part-5">Where the claim can be checked.</a><a href="#part-6">What this page does not prove.</a></nav></details>
 <p class="lead">Capability benchmarks often ask what the system can do once. Reliability evaluation asks what changes after failure, ambiguity, and correction.</p>
 <div aria-label="Search terms" class="signature-line">
 <span>AI agent evaluation after failure</span>
@@ -49,7 +49,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Search Intent</p>
-<h2>The reader wants an evaluation method for failure learning, not a single score.</h2>
+<h2 id="part-1">The reader wants an evaluation method for failure learning, not a single score.</h2>
 </div>
 <div class="body-text">
 <ul class="check-list">
@@ -63,7 +63,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Metric</p>
-<h2>A useful score must record what changed.</h2>
+<h2 id="part-2">A useful score must record what changed.</h2>
 </div>
 <div class="body-text">
 <p>If an agent repeats the same error after feedback, high first-pass fluency is not enough. The evaluation should track recovery, boundary update, repeated failure, and whether the system learned the right lesson.</p>
@@ -73,7 +73,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Drift</p>
-<h2>The grader can drift too.</h2>
+<h2 id="part-3">The grader can drift too.</h2>
 </div>
 <div class="body-text">
 <p>Evaluation needs stable criteria. If the grader changes standards between attempts, improvement may be an illusion.</p>
@@ -83,7 +83,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Boundary</p>
-<h2>Failure learning is not the same as unlimited self-improvement.</h2>
+<h2 id="part-4">Failure learning is not the same as unlimited self-improvement.</h2>
 </div>
 <div class="body-text">
 <p>The public claim should stay bounded: what failure class, what horizon, what evidence, and what unresolved cases remain.</p>
@@ -92,7 +92,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Evidence Route</p>
-<h2>Where the claim can be checked.</h2>
+<h2 id="part-5">Where the claim can be checked.</h2>
 <p>This page is an entry point, not a standalone proof. It routes the reader to evidence, DOI records, registries, public challenge paths, and explicit non-claims.</p>
 </div>
 <div aria-label="AI Agent Evaluation After Failure evidence routes" class="paper-table" role="table">
@@ -122,7 +122,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Boundary</p>
-<h2>What this page does not prove.</h2>
+<h2 id="part-6">What this page does not prove.</h2>
 </div>
 <div class="body-text">
 <ul class="check-list">

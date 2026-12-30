@@ -24,7 +24,7 @@
 <link href="https://mianzhang.org/press/public-launch-2026-05-27.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Evidence Has a Shape, 2026-05-27", "description": "A public note on claim-to-receipt evidence objects: provenance, assumptions, artifacts, replay paths, boundaries, failure cases, timestamps, and hashes.", "datePublished": "2026-05-27", "dateModified": "2026-05-27", "author": {"@type": "Person", "name": "Mian Zhang"}, "publisher": {"@type": "Organization", "name": "Ouroboros Project"}, "mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-05-27.html", "isPartOf": {"@type": "WebSite", "name": "Ouroboros Project", "url": "https://mianzhang.org"}, "image": "https://mianzhang.org/assets/evidence-shape-hero-20260527.png"}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -32,7 +32,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Public Release - 2026-05-27</p>
-<aside class="rc-record">Historical record · 2026-05-27</aside><h1>Evidence has a shape.</h1>
+<aside class="rc-record">Historical record · 2026-05-27</aside><h1>Evidence has a shape.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">A claim is a sentence. A receipt is an object.</a><a href="#part-2">The minimum shape of an evidence object.</a><a href="#part-3">Not every artifact is a receipt.</a><a href="#part-4">A claim should compile into a receipt.</a><a href="#part-5">The best challenge is a minimal failing receipt.</a><a href="#part-6">What this release does not claim.</a></nav></details>
 <p class="lead">
           Evidence is not a paragraph that supports a claim. For high-risk AI, evidence should be an inspectable
           object: provenance, assumptions, artifact, replay path, boundary, failure case, timestamp, and hash.
@@ -51,7 +51,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Definition</p>
-<h2>A claim is a sentence. A receipt is an object.</h2>
+<h2 id="part-1">A claim is a sentence. A receipt is an object.</h2>
 </div>
 <div class="body-text">
 <p>
@@ -67,7 +67,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Receipt Schema</p>
-<h2>The minimum shape of an evidence object.</h2>
+<h2 id="part-2">The minimum shape of an evidence object.</h2>
 </div>
 <figure class="inline-visual">
 <a href="../assets/receipt-schema-20260527.png"><img alt="Evidence receipt schema linking claim, assumption, artifact, and boundary objects." height="1024" loading="lazy" src="../assets/receipt-schema-20260527.png" width="1024"/></a>
@@ -130,7 +130,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Bad Evidence Shapes</p>
-<h2>Not every artifact is a receipt.</h2>
+<h2 id="part-3">Not every artifact is a receipt.</h2>
 <p>
           A screenshot without provenance is weak. A table without denominator is incomplete. A log without replay path
           is opaque. A claim without boundary is too large. A post-hoc explanation without timestamp can reward the
@@ -145,7 +145,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Minimal Interface</p>
-<h2>A claim should compile into a receipt.</h2>
+<h2 id="part-4">A claim should compile into a receipt.</h2>
 </div>
 <pre class="code-block"><code>{
   "claim_id": "agent_improves_after_failure_rounds",
@@ -165,7 +165,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Counterexample Route</p>
-<h2>The best challenge is a minimal failing receipt.</h2>
+<h2 id="part-5">The best challenge is a minimal failing receipt.</h2>
 <p>
           A useful counterexample is not a vague objection. It identifies the original claim, the receipt that should
           support it, the missing or broken field, and why that gap could lead to a wrong action.
@@ -181,7 +181,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Boundary</p>
-<h2>What this release does not claim.</h2>
+<h2 id="part-6">What this release does not claim.</h2>
 </div>
 <div aria-label="Evidence has a shape boundaries" class="paper-table" role="table">
 <div class="paper-row head" role="row">

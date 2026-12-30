@@ -24,7 +24,7 @@
 <link href="https://mianzhang.org/press/public-launch-2026-06-17.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context": "https://schema.org","@type": "Article","headline": "Same-Claim Baseline Intake v1","description": "A public review object for baseline comparison: target claim, candidate baseline, input boundary, metric, failure standard, reproduction route, and claim effect.","datePublished": "2026-06-17","dateModified": "2026-06-17","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-06-17.html","image": "https://mianzhang.org/assets/same-claim-baseline-intake-hero-20260617.png","about": ["same_claim","candidate_baseline","input_boundary","failure_standard","reproduction_route","claim_effect"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -32,7 +32,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Public Release - 2026-06-17</p>
-<aside class="rc-record">Historical record · 2026-06-17</aside><h1>Before a benchmark can win, it must answer the same claim.</h1>
+<aside class="rc-record">Historical record · 2026-06-17</aside><h1>Before a benchmark can win, it must answer the same claim.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">A stronger baseline is welcome only when it challenges the same claim.</a><a href="#part-2">Different input means different evidence.</a><a href="#part-3">The first gate is not score. It is comparability.</a><a href="#part-4">A changed failure rule can steal the conclusion.</a><a href="#part-5">Same-claim baseline intake fields.</a><a href="#part-6">A useful baseline leaves a match status.</a><a href="#part-7">Challenge one baseline comparison.</a></nav></details>
 <p class="lead">Artifact: Same-Claim Baseline Intake v1. This page defines public intake fields for baseline challenges so a stronger baseline can sharpen a claim without changing the question being tested.</p>
 <div aria-label="Same-Claim Baseline Intake fields" class="signature-line">
 <span>Target claim</span>
@@ -55,7 +55,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Artifact</p>
-<h2>A stronger baseline is welcome only when it challenges the same claim.</h2>
+<h2 id="part-1">A stronger baseline is welcome only when it challenges the same claim.</h2>
 </div>
 <div class="body-text">
 <p>This update defines a public intake object for baseline comparisons. A comparison may use real numbers and still fail as evidence if it changes the input, metric, budget, failure standard, or reproduction route.</p>
@@ -97,7 +97,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Comparison Boundary</p>
-<h2>Different input means different evidence.</h2>
+<h2 id="part-2">Different input means different evidence.</h2>
 </div>
 <div class="body-text">
 <p>A baseline with complete context cannot be directly used to defeat a method that received partial context unless the input boundary is stated. A system with repeated tool calls cannot be directly compared to a one-shot answer without recording the budget and route.</p>
@@ -110,7 +110,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Input Gate</p>
-<h2>The first gate is not score. It is comparability.</h2>
+<h2 id="part-3">The first gate is not score. It is comparability.</h2>
 <p>Before a score enters the evidence layer, the intake asks whether the baseline used the same target claim, input boundary, metric, failure standard, and reproduction route.</p>
 <p>If the answer is no, the result may remain in the registry as a lead. It should not be upgraded into a claim-level proof.</p>
 </div>
@@ -118,7 +118,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Failure Standard</p>
-<h2>A changed failure rule can steal the conclusion.</h2>
+<h2 id="part-4">A changed failure rule can steal the conclusion.</h2>
 </div>
 <div class="body-text">
 <p>The most common failure is not a fake number. It is a real number attached to the wrong conclusion. A demo that performs better under a friendlier task route does not automatically prove broader superiority.</p>
@@ -128,7 +128,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Matrix</p>
-<h2>Same-claim baseline intake fields.</h2>
+<h2 id="part-5">Same-claim baseline intake fields.</h2>
 </div>
 <div aria-label="Same-Claim Baseline Intake v1 matrix" class="paper-table" role="table">
 <div class="paper-row head" role="row">
@@ -163,7 +163,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Receipt</p>
-<h2>A useful baseline leaves a match status.</h2>
+<h2 id="part-6">A useful baseline leaves a match status.</h2>
 <p>The intake should end with a receipt: same claim, same input boundary, same metric, same failure standard, same reproduction route, or a specific mismatch.</p>
 <p>That receipt is the difference between a serious baseline challenge and a scoreboard that changed the rules mid-game.</p>
 </div>
@@ -171,7 +171,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Challenge</p>
-<h2>Challenge one baseline comparison.</h2>
+<h2 id="part-7">Challenge one baseline comparison.</h2>
 </div>
 <div class="body-text">
 <p>Point to any comparison where the input, metric, failure standard, or reproduction route changed while the conclusion was presented as a direct win.</p>

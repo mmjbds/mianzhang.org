@@ -20,7 +20,7 @@
 <meta content="https://mianzhang.org/assets/archive-share.jpg" name="twitter:image"/>
 <meta content="RAG Grounding vs AI Self-Certification | Mian Zhang" name="twitter:title"/>
 <meta content="A guide explaining why retrieval-augmented generation is not the same as proof, and why AI self-certification needs external grounding." name="twitter:description"/>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -28,7 +28,7 @@
 <section class="hero">
 <div class="hero-copy">
 <p class="kicker">Guide / RAG Grounding</p>
-<h1>Retrieval is not proof. Self-certification is not grounding.</h1>
+<h1>Retrieval is not proof. Self-certification is not grounding.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">The reader wants to know why RAG answers can still be wrong.</a><a href="#part-2">RAG answers the source-access problem, not the proof problem.</a><a href="#part-3">Grounded answers need record, relation, boundary, and status.</a><a href="#part-4">A good grounding system invites challenge.</a><a href="#part-5">Where the claim can be checked.</a><a href="#part-6">What this page does not prove.</a></nav></details>
 <p class="lead">RAG can fetch documents, but it does not guarantee that the documents support the claim. The missing layer is claim-to-evidence verification.</p>
 <div aria-label="Search terms" class="signature-line">
 <span>RAG grounding</span>
@@ -49,7 +49,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Search Intent</p>
-<h2>The reader wants to know why RAG answers can still be wrong.</h2>
+<h2 id="part-1">The reader wants to know why RAG answers can still be wrong.</h2>
 </div>
 <div class="body-text">
 <ul class="check-list">
@@ -63,7 +63,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Distinction</p>
-<h2>RAG answers the source-access problem, not the proof problem.</h2>
+<h2 id="part-2">RAG answers the source-access problem, not the proof problem.</h2>
 </div>
 <div class="body-text">
 <p>A retrieved passage can be irrelevant, outdated, contradicted, or too weak for the current claim. The model may cite a real source while making an unsupported inference.</p>
@@ -73,7 +73,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Checklist</p>
-<h2>Grounded answers need record, relation, boundary, and status.</h2>
+<h2 id="part-3">Grounded answers need record, relation, boundary, and status.</h2>
 </div>
 <div class="body-text">
 <p>The record is the source. The relation is the link between source and claim. The boundary states what the source does not prove. The status records whether the claim is supported, pending, downgraded, or failed.</p>
@@ -83,7 +83,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Counterexample</p>
-<h2>A good grounding system invites challenge.</h2>
+<h2 id="part-4">A good grounding system invites challenge.</h2>
 </div>
 <div class="body-text">
 <p>If a reader can show that a source does not support the claim, the system should update the boundary or status. That challenge path is a feature, not a reputational threat.</p>
@@ -92,7 +92,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Evidence Route</p>
-<h2>Where the claim can be checked.</h2>
+<h2 id="part-5">Where the claim can be checked.</h2>
 <p>This page is an entry point, not a standalone proof. It routes the reader to evidence, DOI records, registries, public challenge paths, and explicit non-claims.</p>
 </div>
 <div aria-label="RAG Grounding vs AI Self-Certification evidence routes" class="paper-table" role="table">
@@ -122,7 +122,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Boundary</p>
-<h2>What this page does not prove.</h2>
+<h2 id="part-6">What this page does not prove.</h2>
 </div>
 <div class="body-text">
 <ul class="check-list">

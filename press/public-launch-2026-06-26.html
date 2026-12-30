@@ -24,7 +24,7 @@
 <link href="https://mianzhang.org/press/public-launch-2026-06-26.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context": "https://schema.org","@type": "Article","headline": "Action System Refusal Layer v1","description": "A public refusal-layer object for action systems: action request, refusal trigger, evidence gap, authority gap, boundary gap, review route, and reopen condition.","datePublished": "2026-06-26","dateModified": "2026-06-26","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-06-26.html","image": "https://mianzhang.org/assets/action-system-refusal-layer-square-20260626.png","about": ["action_system","refusal_layer","evidence_gap","authority_gap","boundary_gap","review_route"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -32,7 +32,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Public Release - 2026-06-26</p>
-<aside class="rc-record">Historical record · 2026-06-26</aside><h1>An action system earns trust when it can stop without pretending the task is solved.</h1>
+<aside class="rc-record">Historical record · 2026-06-26</aside><h1>An action system earns trust when it can stop without pretending the task is solved.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">Refusal is a control surface, not a personality trait.</a><a href="#part-2">Evidence gaps and authority gaps must not be merged.</a><a href="#part-3">The reopen condition keeps refusal from becoming either theater or deadlock.</a></nav></details>
 <p class="lead">Artifact: action_system_refusal_layer_v1. This note defines the refusal and review fields required before an action request can move from blocked state back into inspection.</p>
 <div aria-label="action_system_refusal_layer_v1 fields" class="signature-line">
 <span>Action request</span>
@@ -57,7 +57,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Artifact</p>
-<h2>Refusal is a control surface, not a personality trait.</h2>
+<h2 id="part-1">Refusal is a control surface, not a personality trait.</h2>
 </div>
 <div class="body-text">
 <p>The refusal layer treats stopping as an inspectable state. A system should record why it refused, which gap blocked action, where review should happen, and what would be required before the request can be reopened.</p>
@@ -69,7 +69,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Gap Types</p>
-<h2>Evidence gaps and authority gaps must not be merged.</h2>
+<h2 id="part-2">Evidence gaps and authority gaps must not be merged.</h2>
 <p>A system can have enough evidence but no authority, or authority but insufficient evidence. It can also face a boundary gap where the request has moved outside the validated scope. Each failure mode requires a different repair route.</p>
 </div>
 </section>
@@ -79,7 +79,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Review</p>
-<h2>The reopen condition keeps refusal from becoming either theater or deadlock.</h2>
+<h2 id="part-3">The reopen condition keeps refusal from becoming either theater or deadlock.</h2>
 <p>A refusal state is useful only if it names the review route and the condition that would make re-entry legitimate. Without that field, refusal becomes either vague caution or an unreviewable block.</p>
 </div>
 </section>

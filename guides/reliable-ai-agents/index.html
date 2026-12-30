@@ -20,7 +20,7 @@
 <meta content="https://mianzhang.org/assets/archive-share.jpg" name="twitter:image"/>
 <meta content="How to Make AI Agents Reliable Before They Act | Mian Zhang" name="twitter:title"/>
 <meta content="A practical guide to reliable AI agents, deterministic fallbacks, refusal boundaries, evidence gates, and proof before autonomous action." name="twitter:description"/>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/reliable-ai-agent-proof-gate/">中文</a></nav></header>
@@ -28,7 +28,7 @@
 <section class="hero">
 <div class="hero-copy">
 <p class="kicker">Guide / AI Agent Reliability</p>
-<h1>Reliable AI agents need proof, fallback, and a visible stop condition.</h1>
+<h1>Reliable AI agents need proof, fallback, and a visible stop condition.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">People are asking how to stop agents from guessing their way into real operations.</a><a href="#part-2">A reliable agent needs an action gate, not only a better answer.</a><a href="#part-3">Deterministic fallback is the opposite of improvisation.</a><a href="#part-4">Where the claim can be checked.</a><a href="#part-5">What this page does not prove.</a></nav></details>
 <p class="lead">This page translates proof-carrying action into the external question people actually ask: when should an AI agent act, stop, escalate, or refuse?</p>
 <div aria-label="Search terms" class="signature-line">
 <span>reliable AI agents</span>
@@ -49,7 +49,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Search Intent</p>
-<h2>People are asking how to stop agents from guessing their way into real operations.</h2>
+<h2 id="part-1">People are asking how to stop agents from guessing their way into real operations.</h2>
 </div>
 <div class="body-text">
 <ul class="check-list">
@@ -63,7 +63,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Mechanism</p>
-<h2>A reliable agent needs an action gate, not only a better answer.</h2>
+<h2 id="part-2">A reliable agent needs an action gate, not only a better answer.</h2>
 </div>
 <div class="body-text">
 <p>A language model can produce a fluent plan while missing authority, evidence, scope, or a safe fallback. The agent layer must therefore separate <code>prediction</code> from <code>permission</code>.</p>
@@ -73,7 +73,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Fallback</p>
-<h2>Deterministic fallback is the opposite of improvisation.</h2>
+<h2 id="part-3">Deterministic fallback is the opposite of improvisation.</h2>
 </div>
 <div class="body-text">
 <p>A deterministic fallback does not mean the system is dumb. It means that when the evidence boundary is crossed, the next state is defined: stop, ask, downgrade, log, or escalate.</p>
@@ -83,7 +83,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Evidence Route</p>
-<h2>Where the claim can be checked.</h2>
+<h2 id="part-4">Where the claim can be checked.</h2>
 <p>This page is an entry point. The claim should be evaluated through DOI records, evidence maps, registries, GitHub/HF technical routes, and public counterexamples.</p>
 </div>
 <div aria-label="How to Make AI Agents Reliable Before They Act evidence routes" class="paper-table" role="table">
@@ -113,7 +113,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Boundary</p>
-<h2>What this page does not prove.</h2>
+<h2 id="part-5">What this page does not prove.</h2>
 </div>
 <div class="body-text">
 <ul class="check-list">

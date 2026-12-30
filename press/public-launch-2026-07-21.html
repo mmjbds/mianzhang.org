@@ -24,7 +24,7 @@
 <link href="https://mianzhang.org/press/public-launch-2026-07-21.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context": "https://schema.org","@type": "TechArticle","headline": "Benchmark Transfer Value Profile v1","description": "A public review packet for model benchmarks, task transfer, failure recovery, constraint retention, human review cost, and failure cost: benchmark score, task transfer, failure recovery, constraint retention, human review cost, and failure cost.","datePublished": "2026-07-21","dateModified": "2026-07-21","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-07-21.html","image": "https://mianzhang.org/assets/benchmark-transfer-value-profile-square-20260721.png","about": ["AI benchmarks","model leaderboard","model evaluation","enterprise AI","task transfer","failure recovery","constraint retention","human review cost","failure cost","AI procurement"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -32,7 +32,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Public Release - 2026-07-21</p>
-<aside class="rc-record">Historical record · 2026-07-21</aside><h1>A higher benchmark score is not a deployment certificate.</h1>
+<aside class="rc-record">Historical record · 2026-07-21</aside><h1>A higher benchmark score is not a deployment certificate.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">A leaderboard position is a filter, not a purchase order.</a><a href="#part-2">A clean test does not price recovery or review.</a><a href="#part-3">If failure cost is absent, the score is not decision-complete.</a></nav></details>
 <p class="lead">Artifact: reward_entropy_profile_v1. This note treats a benchmark score as one procurement input, not a business outcome: transfer to the operating task, recovery after failure, retained constraints, human review cost, and failure cost remain separate review fields.</p>
 <div aria-label="reward_entropy_profile_v1 fields" class="signature-line">
 <span>Benchmark score</span>
@@ -56,7 +56,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Artifact</p>
-<h2>A leaderboard position is a filter, not a purchase order.</h2>
+<h2 id="part-1">A leaderboard position is a filter, not a purchase order.</h2>
 </div>
 <div class="body-text">
 <p>Model rankings can narrow a candidate set, but an enterprise deploys a workflow on its own data, permissions, review capacity, and failure surface. The review object keeps the reported score separate from the evidence that the score transfers to that operating environment.</p>
@@ -68,7 +68,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Transfer</p>
-<h2>A clean test does not price recovery or review.</h2>
+<h2 id="part-2">A clean test does not price recovery or review.</h2>
 <p>Two models with similar benchmark scores can create different business value when one preserves constraints, exposes uncertainty, and recovers from failure with less human work. Task transfer, review cost, and failure cost therefore remain independent fields.</p>
 </div>
 </section>
@@ -78,7 +78,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Review</p>
-<h2>If failure cost is absent, the score is not decision-complete.</h2>
+<h2 id="part-3">If failure cost is absent, the score is not decision-complete.</h2>
 <p>A useful challenge should identify a missing field, an unsupported transfer claim, a hidden review burden, or a condition under which constraints fail to persist. The protocol does not certify a model, guarantee deployment value, or replace task-specific evaluation.</p>
 </div>
 </section>

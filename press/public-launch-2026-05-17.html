@@ -20,7 +20,7 @@
 <meta content="Anti-Interference Reliable Action, 2026-05-17 | Mian Zhang" name="twitter:title"/>
 <meta content="A daily public note on anti-interference reliable action: evidence gates, recovery protocols, counterfactual replay, and robust perception for real-world AI systems." name="twitter:description"/>
 <meta content="website" property="og:type"/>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -28,7 +28,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Daily Research Note - 2026-05-17</p>
-<aside class="rc-record">Historical record · 2026-05-17</aside><h1>Reliable AI starts where clean benchmarks break.</h1>
+<aside class="rc-record">Historical record · 2026-05-17</aside><h1>Reliable AI starts where clean benchmarks break.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">Detection is not enough. Recovery is the missing unit.</a><a href="#part-2">Use simulation to replay what the sensor missed.</a><a href="#part-3">Industrial reliability, not operational targeting.</a><a href="#part-4">This is a reliability thesis.</a></nav></details>
 <p class="lead">
           The real world is not a clean validation split. Smoke, rain, glare, occlusion, signal interference, stale maps,
           fast motion, and adversarial perturbations expose whether an AI system can recover after its representation
@@ -46,7 +46,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Core Pattern</p>
-<h2>Detection is not enough. Recovery is the missing unit.</h2>
+<h2 id="part-1">Detection is not enough. Recovery is the missing unit.</h2>
 </div>
 <div class="body-text">
 <p>
@@ -73,7 +73,7 @@
 </figure>
 <div>
 <p class="kicker">World-Model Role</p>
-<h2>Use simulation to replay what the sensor missed.</h2>
+<h2 id="part-2">Use simulation to replay what the sensor missed.</h2>
 <p>
           A reflexive world-model layer can help evaluate alternative explanations: did the target disappear, did the
           camera saturate, did the map become stale, did the track swap identity, or did an external perturbation break
@@ -90,7 +90,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Research Boundary</p>
-<h2>Industrial reliability, not operational targeting.</h2>
+<h2 id="part-3">Industrial reliability, not operational targeting.</h2>
 </div>
 <div aria-label="Reliable action boundaries" class="paper-table" role="table">
 <div class="paper-row head" role="row">
@@ -105,7 +105,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Claim Discipline</p>
-<h2>This is a reliability thesis.</h2>
+<h2 id="part-4">This is a reliability thesis.</h2>
 </div>
 <div class="body-text">
 <p>

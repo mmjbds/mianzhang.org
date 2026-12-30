@@ -24,7 +24,7 @@
 <link href="https://mianzhang.org/press/public-launch-2026-06-20.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context": "https://schema.org","@type": "Article","headline": "Diligence Digest State Taxonomy v1","description": "A public diligence taxonomy for separating resolved, partially resolved, unsupported, and externally unconfirmed AI claims.","datePublished": "2026-06-20","dateModified": "2026-06-20","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-06-20.html","image": "https://mianzhang.org/assets/diligence-digest-state-taxonomy-square-20260620.png","about": ["technical_due_diligence","claim_status","evidence_route","unsupported_part","external_confirmation","review_state"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -32,7 +32,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Public Release - 2026-06-20</p>
-<aside class="rc-record">Historical record · 2026-06-20</aside><h1>If every AI diligence answer looks complete, the risk is probably hiding in the format.</h1>
+<aside class="rc-record">Historical record · 2026-06-20</aside><h1>If every AI diligence answer looks complete, the risk is probably hiding in the format.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">Status is not decoration. It is the claim boundary.</a><a href="#part-2">Answered-looking text is not the same as answered risk.</a><a href="#part-3">The useful cell is the one that refuses to over-answer.</a><a href="#part-4">A claim that has no next review is already drifting.</a></nav></details>
 <p class="lead">Artifact: diligence_digest_state_taxonomy_v1. This note defines a public review object for question status, evidence route, unsupported part, external confirmation, owner, and next review.</p>
 <div aria-label="Diligence digest fields" class="signature-line">
 <span>question</span>
@@ -56,7 +56,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Artifact</p>
-<h2>Status is not decoration. It is the claim boundary.</h2>
+<h2 id="part-1">Status is not decoration. It is the claim boundary.</h2>
 </div>
 <div class="body-text">
 <p>This update defines <code>diligence_digest_state_taxonomy_v1</code>, a public review object for technical due diligence. Its purpose is to prevent polished AI progress language from collapsing unresolved items into apparent completion.</p>
@@ -101,7 +101,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">State Classes</p>
-<h2>Answered-looking text is not the same as answered risk.</h2>
+<h2 id="part-2">Answered-looking text is not the same as answered risk.</h2>
 <p>Roadmap, architecture, in progress, under review, partner conversations, and iterative improvement can be useful descriptions. They are not evidence states by themselves.</p>
 <p>A digest becomes inspectable only when each answer is placed into a state cell and linked to a route that a reader can open.</p>
 </div>
@@ -109,7 +109,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Unsupported Part</p>
-<h2>The useful cell is the one that refuses to over-answer.</h2>
+<h2 id="part-3">The useful cell is the one that refuses to over-answer.</h2>
 </div>
 <div class="body-text">
 <p>The field <code>unsupported_part</code> is the guardrail. It says what the current artifact does not prove, even when the surrounding system is technically serious.</p>
@@ -122,7 +122,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Review</p>
-<h2>A claim that has no next review is already drifting.</h2>
+<h2 id="part-4">A claim that has no next review is already drifting.</h2>
 <p>The <code>next_review</code> field keeps the digest alive. It names the next artifact, missing control, comparison, or external confirmation required before the status can change.</p>
 <p>That is the difference between a progress report and an evidence object.</p>
 </div>

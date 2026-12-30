@@ -1,0 +1,68 @@
+main.edition .r4bio{grid-template-columns:39% 55%;padding-block:48px 62px}
+main.edition #overview .aim{margin:22px 0;font-size:clamp(18px,1.6vw,24px)}
+.result{border-top:1px solid #82684a;padding-top:24px;margin-top:35px}
+.result strong{font:24px/1.4 Georgia,var(--song);color:#ecc28c}
+#overview .result p{font:17px/1.7 Georgia,var(--hei);color:#eadfcd;margin:12px 0}
+.atlas{margin:0;min-width:0;border:0;padding:0;color:#ecdec8;position:relative;font:14px/1.5 Georgia,var(--hei);--ink:#edb574}
+.atlas legend,.tracehead{font:13px Georgia,serif;letter-spacing:.12em;color:var(--ink);text-transform:uppercase}
+.ordinate,.abscissa{font:13px/1.4 system-ui,sans-serif;margin:18px 0 12px}
+.abscissa{text-align:right;margin:30px 0 12px}
+.plot{position:relative;margin:0 18px 0 36px;height:clamp(260px,23vw,350px);background:radial-gradient(#d6b37d40 .7px,transparent 1px) 0 0/2% 4%;isolation:isolate}
+.plot i,.plot b{position:absolute;font:12px/1 monospace;color:#c7b69e}
+.plot i{width:100%;border-top:1px solid #d6b37d40;text-indent:-31px;line-height:0}
+.plot b{height:100%;border-left:1px solid #d6b37d40;padding-top:calc(0px);color:transparent}
+.plot b:after{content:attr(data-value);position:absolute;top:calc(100% + 9px);left:-14px;color:#cabba7}
+.plot .pin{position:absolute;left:var(--x);top:var(--y);display:grid;place-items:center;transform:translate(-50%,-50%);cursor:pointer;width:44px;height:44px;color:#fff4db}
+.plot .pin input{appearance:none;background:#211913;border:2px solid #f4d3a9;border-radius:100%;width:13px;height:13px;margin:0;cursor:pointer;transition:box-shadow .24s}
+.plot .pin:hover input,.plot input:checked{background:var(--ink);box-shadow:0 0 0 7px #e6a65c31,0 0 0 8px #e6a65ca6,0 0 0 16px #e6a65c14}
+.plot .pin:has(:checked){color:var(--ink)}
+.pin span{position:absolute;white-space:nowrap;font:16px Georgia,var(--hei);left:42px}
+.p2 span{left:auto;right:44px}
+.p3 span{left:auto;top:45px}
+.plot:before,.plot:after{content:"";position:absolute;pointer-events:none}
+.plot:before{left:var(--a);height:100%;border-left:1px dashed #f3be82}
+.plot:after{top:var(--b);width:100%;border-top:1px dashed #f3be82;z-index:-1}
+.plot:has(.p0 :checked){--a:26.8%;--b:34.4%}
+.plot:has(.p1 :checked){--a:40%;--b:18.8%}
+.plot:has(.p2 :checked){--a:86.8%;--b:59.2%}
+.plot:has(.p3 :checked){--a:63.2%;--b:80%}
+.readout{display:none;grid-template-columns:42% 29% 29%;align-items:center;border-block:1px solid #8b7355;padding:12px 0;margin-bottom:9px}
+.readout span:first-child{font-size:clamp(17px,1.65vw,25px);color:#ffd7a1}
+.readout span+span{text-align:right;font:12px/1.5 system-ui,sans-serif}
+.readout strong{display:block;font:28px Georgia;color:#ffdbac;font-variant-numeric:tabular-nums}
+.atlas small{color:#c9bba6;font:13px system-ui,sans-serif}
+.atlas:has(.p0 :checked) .readout:nth-of-type(4),.atlas:has(.p1 :checked) .readout:nth-of-type(5),.atlas:has(.p2 :checked) .readout:nth-of-type(6),.atlas:has(.p3 :checked) .readout:nth-of-type(7){display:grid}
+#counts{margin:2rem auto;padding:clamp(16px,3vw,38px);background:#211b16;color:#f2e8d6;--ink:#f0c18c}
+main #counts :is(h3,p,a){color:#f2e8d6}
+#counts h3{margin:18px 0;font:28px Georgia,var(--song)}
+#counts p{font:16px/1.75 Georgia,var(--hei)}
+.ledger{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:12px;font:17px Georgia,var(--hei)}
+.ledger b{color:#f3c484}
+.cells{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin:14px 0 22px}
+.cells i{height:9px;background:#efbf83;border:1px solid #efbf83}
+.cells .empty{background:none;border-color:#918372}
+#counts .jump{width:100%;margin-bottom:0}
+@media(max-width:880px){
+main.edition .r4bio{display:flex;flex-direction:column;align-items:stretch;padding:24px 0 30px}
+#overview{display:contents}
+#overview h1{order:0}
+main.edition #overview .aim{order:1;font-size:17px!important;margin:12px 0 20px!important}
+.atlas{order:2}
+#overview .result{order:3;padding:0;border:none;margin-top:24px}
+#overview .r4links{order:4;margin-top:4px}
+.plot{height:245px;margin-left:28px}
+.plot .pin span{font-size:14px}
+.ordinate{margin-top:12px}
+.readout strong{font-size:23px}
+.readout{grid-template-columns:38% 31% 31%}
+.cells{gap:2px}
+}
+@media print{.atlas{display:none}#counts .cells i:not(.empty){border:4px solid black!important}}
+main .atlas .plot .pin span{width:max-content!important;max-width:none!important;white-space:nowrap!important;line-height:1.2!important;background:#181411;padding:1px 3px}
+main .atlas .p0 span{left:auto;right:40px}
+main .atlas .p3 span{top:42px}
+@media(max-width:420px){main .atlas .p0 span{right:auto;left:38px;top:29px}main .atlas .plot .pin span{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.plot .pin input{transition:none}}
+@media screen{html body main #counts p:not(.kicker){color:#f4e7d4!important;-webkit-text-fill-color:#f4e7d4!important;opacity:1!important}}
+@media(min-width:881px){main.edition #overview .aim{max-width:17em;text-wrap:balance}}
+@media print{main #counts .cells i:not(.empty){background:black!important;border:4px solid black!important}main #counts .cells .empty{border:1px solid #666!important}}

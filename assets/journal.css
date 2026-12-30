@@ -1,0 +1,35 @@
+html{scroll-padding-top:5rem}
+:lang(zh) main p{line-break:strict;text-wrap:pretty;letter-spacing:.012em}
+main :is(h1,h2,h3){text-wrap:balance}
+body :focus-visible{outline:2px solid currentColor;outline-offset:4px}
+main .method,main .outline{border-block:1px solid #a38a6566;margin:1rem 0;font:16px/1.75 system-ui,sans-serif}
+main summary{cursor:pointer;padding-block:.65rem}
+main summary:hover,.jump a:hover,.outline a:hover{text-decoration:underline;text-underline-offset:5px}
+main .method p,.r4plate .method p{font-size:16px;line-height:1.8;margin:0 0 1rem}
+main.edition .r4plate{align-items:center;grid-template-columns:43% 49%;padding-block:clamp(32px,4.2vw,70px)}
+main.edition .r4bio{padding-block:clamp(28px,3.2vw,48px)}
+main.edition .r4plate h2,html:lang(zh) main.edition .r4plate h2{font-size:clamp(27px,2.7vw,42px)!important;text-wrap:balance;margin-bottom:18px}
+.metric{border:none;display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;padding:0;margin:0 0 10px;min-width:0;font:15px/1.6 system-ui,sans-serif;color:#563720}
+.metric legend{float:left;padding:0;color:#795f43}
+.metric label{cursor:pointer;display:flex;align-items:center;gap:6px;min-height:44px}
+.metric input{accent-color:#85451f;margin:0;width:16px;height:16px}
+.comparison td{position:relative;font-variant-numeric:tabular-nums}
+.comparison td:after{content:"";position:absolute;inset:auto 0 3px auto;height:3px;background:#955124;width:var(--bar);transform:scaleX(0);transform-origin:right;transition:transform .22s ease}
+.comparison:has(label:first-of-type input:checked) td:last-child:after,.comparison:has(label:last-of-type input:checked) td:first-of-type:after{transform:scaleX(1)}
+.comparison:has(label:first-of-type input:checked) tr>:last-child,.comparison:has(label:last-of-type input:checked) tr>:nth-child(2){background:#ab793317}
+main .jump,.outline nav{display:flex;gap:6px 22px;flex-wrap:wrap;padding:12px 0;border-block:1px solid #a58b6659}
+main .jump{width:min(90%,1120px);margin:24px auto}
+main .folio .jump{width:100%}
+main .jump a,main .outline a{display:block;padding:9px 0;font:16px/1.6 system-ui,sans-serif;color:inherit;overflow-wrap:anywhere}
+main .outline{max-width:65ch;text-align:left}
+main .outline nav{display:grid;border:none;gap:0}
+main .lookup:not([hidden]){display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:38px 0 18px;font:17px/1.6 system-ui,sans-serif}
+.lookup input{background:transparent;border:1px solid #ac9166;color:inherit;font:inherit;padding:8px 12px;min-width:0;flex:1 1 210px}
+#catalog .leaf[hidden]{display:none!important}
+main :is(.body-text,.kdd-section,.prose) p{max-width:66ch;line-height:1.85}
+:lang(zh) main :is(.body-text,.kdd-section,.prose) p{max-width:36em}
+@media(max-width:850px){main.edition .r4plate{display:block}.r4plate .r4data{margin-top:28px}.metric legend{display:none}main.edition .r4plate p{font-size:16px;line-height:1.8}main .r4plate .rubric{margin-bottom:12px}.r4plate .r4links{margin-top:14px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{.metric,.lookup,.outline,.jump,header nav{display:none!important}details::details-content{display:block!important;content-visibility:visible!important}details>*{display:block!important}body,main,main *{background:white!important;color:black!important;overflow:visible!important}table,figure{break-inside:avoid}}
+
+main .lookup[hidden]{display:none!important}#field figure:has(noscript){min-height:210px}

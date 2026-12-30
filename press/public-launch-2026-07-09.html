@@ -24,7 +24,7 @@
 <link href="https://mianzhang.org/press/public-launch-2026-07-09.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context": "https://schema.org","@type": "TechArticle","headline": "Observation Action Split v1","description": "A public review packet for AI agents, API automation, payment actions, CRM workflows, tool calling, risk control, and agent governance: claim id, observation record, recommendation record, execution request, authority source, tool boundary, risk state, fallback route, audit record, and review status.","datePublished": "2026-07-09","dateModified": "2026-07-09","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-07-09.html","image": "https://mianzhang.org/assets/observation-action-split-square-20260709.png","about": ["AI agents","automation","API","payment actions","CRM workflows","tool calling","risk control","agent governance","security","permission management","observation action split","authority source","tool boundary","audit record"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -32,7 +32,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Public Release - 2026-07-09</p>
-<aside class="rc-record">Historical record · 2026-07-09</aside><h1>Observation, recommendation, and execution are three different authority states.</h1>
+<aside class="rc-record">Historical record · 2026-07-09</aside><h1>Observation, recommendation, and execution are three different authority states.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">Seeing a fact does not authorize an action.</a><a href="#part-2">A recommendation must not silently become execution.</a><a href="#part-3">High-impact actions need an audit record before the button is pressed.</a></nav></details>
 <p class="lead">Artifact: observation_action_split_v1. This note separates what an agent can observe, what it can recommend, and what it is authorized to execute when connected to APIs, payment flows, CRM systems, support desks, or other operational tools.</p>
 <div aria-label="observation_action_split_v1 fields" class="signature-line">
 <span>Claim id</span>
@@ -60,7 +60,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Artifact</p>
-<h2>Seeing a fact does not authorize an action.</h2>
+<h2 id="part-1">Seeing a fact does not authorize an action.</h2>
 </div>
 <div class="body-text">
 <p>When agents are connected to APIs, payments, CRM records, tickets, or backend tools, a common failure is to collapse observation, recommendation, and execution into one permission state. The review packet keeps those states separate.</p>
@@ -72,7 +72,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Authority Route</p>
-<h2>A recommendation must not silently become execution.</h2>
+<h2 id="part-2">A recommendation must not silently become execution.</h2>
 <p>The packet records the observed fact, the recommendation, the requested execution, and the authority source that permits or blocks the action. This prevents an automation workflow from using tool access as a substitute for decision authority.</p>
 </div>
 </section>
@@ -82,7 +82,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Review</p>
-<h2>High-impact actions need an audit record before the button is pressed.</h2>
+<h2 id="part-3">High-impact actions need an audit record before the button is pressed.</h2>
 <p>Payment flows, API writes, account changes, CRM updates, and customer-facing actions require a traceable split between recommendation and execution. If the risk state is unclear, the route should fall back to approval, dry run, downgrade, or abort.</p>
 </div>
 </section>

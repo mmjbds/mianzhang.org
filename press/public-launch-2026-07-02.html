@@ -24,7 +24,7 @@
 <link href="https://mianzhang.org/press/public-launch-2026-07-02.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context": "https://schema.org","@type": "TechArticle","headline": "Benchmark Reality Gap Review Packet v1","description": "A public review packet for separating benchmark scores from deployment evidence: claim id, benchmark context, test condition, real-world delta, failure distribution, accountability route, counterexample route, boundary update, and review status.","datePublished": "2026-07-02","dateModified": "2026-07-02","author": {"@type": "Person","name": "Mian Zhang"},"publisher": {"@type": "Organization","name": "Ouroboros Project"},"mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-07-02.html","image": "https://mianzhang.org/assets/benchmark-reality-gap-review-packet-square-20260702.png","about": ["AI evaluation","benchmark reality gap","model evaluation","deployment evidence","failure distribution","counterexample route","boundary update","agent deployment"],"isPartOf": {"@type": "WebSite","name": "Ouroboros Project Technical Evidence Mirror","url": "https://mianzhang.org"}}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -32,7 +32,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Public Release - 2026-07-02</p>
-<aside class="rc-record">Historical record · 2026-07-02</aside><h1>A benchmark score is evidence under a test condition. It is not deployment proof.</h1>
+<aside class="rc-record">Historical record · 2026-07-02</aside><h1>A benchmark score is evidence under a test condition. It is not deployment proof.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">Benchmark evidence must keep its test condition attached.</a><a href="#part-2">The deployment gap starts where benchmark conditions stop.</a><a href="#part-3">A strong score should open the counterexample route, not close it.</a></nav></details>
 <p class="lead">Artifact: benchmark_reality_gap_review_packet_v1. This note keeps model scores, demos, and leaderboard claims attached to their test conditions before they are treated as real-world evidence.</p>
 <div aria-label="benchmark_reality_gap_review_packet_v1 fields" class="signature-line">
 <span>Claim id</span>
@@ -59,7 +59,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Artifact</p>
-<h2>Benchmark evidence must keep its test condition attached.</h2>
+<h2 id="part-1">Benchmark evidence must keep its test condition attached.</h2>
 </div>
 <div class="body-text">
 <p>A model score is meaningful inside a benchmark distribution, task definition, scorer, sampling procedure, contamination control, and evaluation assumption. Removing those conditions turns evidence into a slogan. The review packet therefore records the score and the condition together.</p>
@@ -71,7 +71,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Reality Gap</p>
-<h2>The deployment gap starts where benchmark conditions stop.</h2>
+<h2 id="part-2">The deployment gap starts where benchmark conditions stop.</h2>
 <p>Production context adds permissions, latency, tool failures, adversarial inputs, dirty data, cost ceilings, legal ownership, maintenance, rollback, and edge cases. These are not footnotes. They are the conditions under which an AI system either becomes useful or automates the wrong thing.</p>
 </div>
 </section>
@@ -81,7 +81,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Review</p>
-<h2>A strong score should open the counterexample route, not close it.</h2>
+<h2 id="part-3">A strong score should open the counterexample route, not close it.</h2>
 <p>The claim becomes stronger when the failure distribution is visible, the accountability route is named, and counterexamples can force a boundary update. Without those fields, a leaderboard can become a procurement shortcut and an agent demo can become an unreviewed operating policy.</p>
 </div>
 </section>

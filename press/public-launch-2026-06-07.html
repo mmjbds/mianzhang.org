@@ -24,7 +24,7 @@
 <link href="https://mianzhang.org/press/public-launch-2026-06-07.html" rel="canonical"/>
 <meta content="index,follow" name="robots"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Upload Matrix Registry Validator v0, 2026-06-07", "description": "A public note introducing Upload Matrix Registry Validator v0: required fields and failure conditions for paper, claim, evidence, counterexample, boundary, freshness, DOI, and hash records.", "datePublished": "2026-06-07", "dateModified": "2026-06-07", "author": {"@type": "Person", "name": "Mian Zhang"}, "publisher": {"@type": "Organization", "name": "Ouroboros Project"}, "mainEntityOfPage": "https://mianzhang.org/press/public-launch-2026-06-07.html", "isPartOf": {"@type": "WebSite", "name": "Ouroboros Project", "url": "https://mianzhang.org"}, "image": "https://mianzhang.org/assets/registry-schema-validator-hero-20260607.png"}</script>
-<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/></head>
+<link href="/assets/reading.css" rel="stylesheet"/><link href="/assets/type.css" rel="stylesheet"/><link href="/assets/edition.css" rel="stylesheet"/><link rel="stylesheet" href="/assets/journal.css"/></head>
 <body>
 <div aria-hidden="true" class="site-texture"></div>
 <header class="folio-head"><a href="/">Mian Zhang</a><nav aria-label="Research"><details><summary>Menu</summary><div class="nav-list"><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a></div></details><a href="/#research">Questions</a><a href="/#portfolio">Papers</a><a href="/#field">Field notes</a><a href="/open-source/">Code</a><a href="/community/">Discussion</a><a href="/archive/">Index</a><a href="/zh/">中文</a></nav></header>
@@ -32,7 +32,7 @@
 <section class="hero article-hero">
 <div class="hero-copy">
 <p class="kicker">Public Release - 2026-06-07</p>
-<aside class="rc-record">Historical record · 2026-06-07</aside><h1>Without schema, paper evidence drifts.</h1>
+<aside class="rc-record">Historical record · 2026-06-07</aside><h1>Without schema, paper evidence drifts.</h1><details class="outline"><summary>On this page</summary><nav><a href="#part-1">The matrix needs records that can fail.</a><a href="#part-2">Minimum validation fields.</a><a href="#part-3">Identifiers hold versions together.</a><a href="#part-4">The output should be inspectable.</a><a href="#part-5">Challenge one registry field.</a><a href="#part-6">Validate public records, not private systems.</a></nav></details>
 <p class="lead">
           Artifact: Upload Matrix Registry Validator v0. If the 16-paper upload matrix has no registry schema, PDF,
           manifest, claim boundary, hash, and DOI/status records slowly drift across versions.
@@ -58,7 +58,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Validator</p>
-<h2>The matrix needs records that can fail.</h2>
+<h2 id="part-1">The matrix needs records that can fail.</h2>
 </div>
 <div class="body-text">
 <p>
@@ -108,7 +108,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Schema</p>
-<h2>Minimum validation fields.</h2>
+<h2 id="part-2">Minimum validation fields.</h2>
 </div>
 <div aria-label="Upload matrix registry validator fields" class="paper-table" role="table">
 <div class="paper-row head" role="row">
@@ -140,7 +140,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Drift Prevention</p>
-<h2>Identifiers hold versions together.</h2>
+<h2 id="part-3">Identifiers hold versions together.</h2>
 <p>
           The validator is not a trust badge. It is a way to stop version drift: a PDF changes but the manifest does
           not, a claim boundary moves but the claim_id stays vague, a hash is replaced but freshness is not updated,
@@ -155,7 +155,7 @@
 <section class="section portfolio">
 <div class="section-head">
 <p class="kicker">Validator Report</p>
-<h2>The output should be inspectable.</h2>
+<h2 id="part-4">The output should be inspectable.</h2>
 </div>
 <div aria-label="Upload matrix validator report states" class="paper-table" role="table">
 <div class="paper-row head" role="row">
@@ -178,7 +178,7 @@
 <section class="section split">
 <div>
 <p class="kicker">Challenge</p>
-<h2>Challenge one registry field.</h2>
+<h2 id="part-5">Challenge one registry field.</h2>
 </div>
 <div class="body-text">
 <p>
@@ -197,7 +197,7 @@
 </figure>
 <div class="body-text">
 <p class="kicker">Public / Private Boundary</p>
-<h2>Validate public records, not private systems.</h2>
+<h2 id="part-6">Validate public records, not private systems.</h2>
 <p>
           This validator must not become a back door into protected material. It excludes protected operational systems, customer
           data, account state, protected execution logs, sensitive instructions, protected orchestration, commercial schedulers,
