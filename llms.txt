@@ -1,4 +1,16 @@
 # Mian Zhang / Ouroboros Project
+张勉研究智能体如何行动、从失败中学习和验证判断。学术联系 / Research: hello@mianzhang.org
+https://mianzhang.org/zh/#extended
+https://mianzhang.org/#extended
+KDD 2026 non-archival workshops / 非存档工作坊
+https://mianzhang.org/papers/kdd-2026/
+Cognitive Immunity: 107/140 without memory vs 78/120 with memory after a low score. Pooled gap 11.43 percentage points. Matched difference −0.106 over 60 pairs. 连续低分未必同因。
+ReflexBench: 720 scored answers to written prompts, not field outcomes. 文字情境均分差约 −0.44。
+From Physical Failure to Verified Repair v1.0: https://doi.org/10.5281/zenodo.21389512
+1,024 constructed probe pairs, not hardware trials. 构造实验，不是实机验证。
+When Scientific Simulators Disagree: workshop position paper, simplified models. 630 and 2,525 episodes are separate.
+Classification run (unpublished local record): 4,400 fresh responses with retained review materials. 回答条数不是独立重跑次数。
+
 
 Public entry: https://mianzhang.org/
 Technical mirror: https://mmjbds-mianzhang-org.static.hf.space/
