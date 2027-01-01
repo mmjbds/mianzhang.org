@@ -1,0 +1,26 @@
+@media screen{
+::selection{background:#e4c99e;color:#211b15}
+.folio-head nav a[aria-current=page]{text-decoration:underline;text-decoration-color:#cca878;text-underline-offset:6px}
+body .folio-head .nav-list{max-height:75vh;max-height:75dvh;overflow:auto;overscroll-behavior:contain;box-shadow:0 12px 24px #170f0724}
+.folio-head .nav-list a{display:flex;align-items:center;min-height:44px;border-bottom:1px solid #ae916638}
+.folio-head .nav-list a:last-child{border:none}
+main .outline summary,main .r4archive summary{min-height:44px;align-content:center;cursor:pointer}
+main .outline nav{border-inline-start:1px solid #ae916675;padding-inline-start:18px}
+main .outline nav a+a{border-top:1px solid #ae916633}
+main :is(.outline a,.jump a):focus-visible{outline-offset:1px}
+main :is(.leaf,.entry,h2,h3):target{scroll-margin-block-start:24px}
+main :is(.leaf,.entry):is(:target,:focus-within){box-shadow:inset 3px 0 #b58c53;background-color:#bf985313}
+main .lookup input{min-height:46px;border-radius:2px;background:#b5955f0c}
+main .lookup input:focus{outline:2px solid #bc925e;outline-offset:2px}
+main .lookup output,main table{font-variant-numeric:tabular-nums lining-nums}
+main .lookup output{min-width:6ch}
+main .lookup-help{font:inherit;color:inherit;background:none;text-decoration:underline;text-underline-offset:4px;border:none;cursor:pointer;min-height:44px;padding:0}
+main .folio.sub h1,main .article-hero h1{text-wrap:balance}
+:lang(zh) main :is(.leaf,.article-hero,.entry) p{line-break:strict;text-wrap:pretty}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+main .outline nav a,.folio-head .nav-list a{transition:background-color .18s}
+main .outline nav a:hover,.folio-head .nav-list a:hover{background-color:#bc99551a}
+}
+@media(prefers-reduced-motion:reduce){.folio-head nav a,main .jump a,.loom .bundle rect{transition:none}}
+}
+@media print{.lookup-help{display:none}}
